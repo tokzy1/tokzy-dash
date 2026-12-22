@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>TOKZYSHOP</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{--bg:#070b18;--sec:rgba(19,27,48,.88);--txt:#f4f7ff;--hint:#94a3b8;--acc:#38bdf8;--ok:#22c55e;--err:#ef4444;--brd:rgba(148,163,184,.18)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;padding:14px 12px 96px;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:14px;min-height:100vh;overflow-x:hidden}
+.sky{position:fixed;left:0;right:0;top:0;height:260px;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 20% 0%,rgba(56,189,248,.38),transparent 55%),radial-gradient(ellipse at 82% 8%,rgba(168,85,247,.34),transparent 52%),radial-gradient(ellipse at 50% 28%,rgba(34,197,94,.22),transparent 58%),linear-gradient(180deg,#0b1533 0%,#091024 65%,#070b18 100%)}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+.snowcap{position:relative}
+.snowcap::before{content:"";position:absolute;left:12px;right:12px;top:-6px;height:11px;pointer-events:none;z-index:5;background:radial-gradient(13px 8px at 14px 7px,#fff 92%,transparent 96%) repeat-x,radial-gradient(10px 6px at 25px 6px,#e0f2fe 92%,transparent 96%) repeat-x;background-size:32px 11px,26px 11px;filter:drop-shadow(0 2px 5px rgba(186,230,253,.55))}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.brand{font-size:20px;font-weight:900;background:linear-gradient(90deg,#38bdf8,#a855f7,#4ade80);-webkit-background-clip:text;color:transparent}
+.pt{display:flex;align-items:center;gap:6px;background:var(--sec);border:1px solid rgba(56,189,248,.35);border-radius:99px;padding:4px 6px 4px 11px;font-size:12px;font-weight:800}
+.pt button{border:0;background:linear-gradient(135deg,#38bdf8,#6366f1);color:#fff;border-radius:99px;padding:5px 11px;font-size:11px;font-weight:800;cursor:pointer}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.nb{display:flex;align-items:center;background:var(--sec);border:1px solid var(--brd);border-radius:14px;padding:3px}
+.nb button{width:32px;height:32px;border:0;background:transparent;color:#fff;font-size:18px;font-weight:700;border-radius:10px;cursor:pointer}
+.nv,.din{flex:1;min-width:0;text-align:center;font-size:12px;font-weight:700;color:#fff;background:transparent;border:0;outline:none;font-family:inherit}
+.sh{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;color:#cbd5e1;margin:14px 2px 8px}
+.badge{background:rgba(56,189,248,.16);border:1px solid rgba(56,189,248,.32);border-radius:99px;padding:2px 9px;font-size:11px;color:#bae6fd}
+.cw{background:linear-gradient(180deg,rgba(30,41,78,.92),rgba(15,23,42,.92));border:1px solid rgba(99,102,241,.35);border-radius:18px;padding:14px 10px 10px}
+.tabs{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+.tab{background:rgba(255,255,255,.06);border:1px solid var(--brd);color:#cbd5e1;border-radius:99px;padding:6px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.tab.on{background:linear-gradient(135deg,#38bdf8,#6366f1);border-color:transparent;color:#fff}
+.tab.on-g{background:linear-gradient(135deg,#22c55e,#10b981);border-color:transparent;color:#fff}
+.ci{font-size:11px;color:#cbd5e1;margin-bottom:6px;display:flex;justify-content:space-between;gap:8px;font-weight:600}
+canvas#cv{width:100%;height:210px;display:block;touch-action:manipulation}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.c{border-radius:16px;padding:13px;border:1px solid var(--brd)}
+.cb{background:linear-gradient(135deg,rgba(56,189,248,.22),rgba(30,41,59,.9));border-color:rgba(56,189,248,.4)}
+.cg{background:linear-gradient(135deg,rgba(34,197,94,.28),rgba(20,45,38,.92));border-color:rgba(74,222,128,.55)}
+.cp{background:linear-gradient(135deg,rgba(168,85,247,.22),rgba(30,27,58,.9));border-color:rgba(192,132,252,.4)}
+.co{background:linear-gradient(135deg,rgba(245,158,11,.22),rgba(48,32,20,.9));border-color:rgba(251,191,36,.4)}
+.kl{font-size:11px;color:#cbd5e1;margin-bottom:4px;font-weight:700}
+.kv{font-size:21px;font-weight:900}.kv.b{color:#7dd3fc}.kv.g{color:#4ade80;font-size:23px}.kv.p{color:#d8b4fe}.kv.o{color:#fcd34d}
+.lst{display:flex;flex-direction:column;gap:8px}
+.it{background:var(--sec);border:1px solid var(--brd);border-radius:15px;padding:12px 13px}
+.itt{display:flex;justify-content:space-between;gap:10px;margin-bottom:4px}
+.itn{font-weight:700;font-size:13px;word-break:break-word}.its{font-weight:800;font-size:13px;color:#4ade80;white-space:nowrap}
+.itm{font-size:12px;color:var(--hint)}.okt{color:#4ade80;font-weight:700}.errt{color:#f87171;font-weight:700}
+.ans{margin-top:7px;padding:7px 9px;border-radius:10px;background:rgba(56,189,248,.14);font-size:12px;color:#bae6fd}
+.box{background:var(--sec);border:1px solid var(--brd);border-radius:16px;padding:22px;text-align:center;margin:14px 0}
+.sp{width:26px;height:26px;border:3px solid var(--brd);border-top-color:#38bdf8;border-radius:50%;animation:r .8s linear infinite;margin:0 auto 10px}
+@keyframes r{to{transform:rotate(360deg)}}
+.et{color:#f87171;font-weight:700;margin-bottom:10px}
+.btn{background:linear-gradient(135deg,#38bdf8,#6366f1);color:#fff;border:0;border-radius:10px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer}
+.bnav{position:fixed;left:14px;right:14px;bottom:14px;background:linear-gradient(180deg,rgba(24,36,68,.95),rgba(13,19,36,.96));backdrop-filter:blur(12px);border:1px solid rgba(147,197,253,.35);border-radius:22px;padding:6px;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;z-index:50}
+.bn{border:0;background:transparent;color:#94a3b8;border-radius:16px;padding:8px 4px;font-size:11px;font-weight:800;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.bn span{font-size:17px;line-height:1}.bn.on{background:linear-gradient(135deg,rgba(56,189,248,.28),rgba(168,85,247,.25));color:#fff}
+.hide{display:none!important}
+</style></head><body>
+<div class="sky"></div><canvas id="snow"></canvas>
+<div class="top"><div class="brand">❄️ TOKZYSHOP</div><div class="pt"><span id="topRev">0 ₽</span><button id="bTod" type="button">Сегодня</button></div></div>
+<div class="nav"><div class="nb"><button id="pD" type="button">‹</button><input class="din" id="dp" type="date"><button id="nD" type="button">›</button></div><div class="nb"><button id="pM" type="button">‹</button><div class="nv" id="mL">—</div><button id="nM" type="button">›</button></div></div>
+<div id="ld" class="box"><div class="sp"></div><div>Загрузка…</div></div>
+<div id="er" class="box hide"><div class="et" id="et"></div><button class="btn" id="bRet" type="button">Повторить</button></div>
+<div id="vHome" class="hide">
+  <div class="cw snowcap">
+    <div class="tabs"><button class="tab on" id="mMoney" type="button">💰 Выручка и прибыль</button><button class="tab" id="mSales" type="button">🔥 Продажи (шт.)</button></div>
+    <div class="ci"><span id="cTip">—</span><span id="cMax">—</span></div><canvas id="cv"></canvas>
+  </div>
+  <div class="sh"><span>За день</span><span class="badge" id="dL">—</span></div>
+  <div class="g"><div class="c cb"><div class="kl">Выручка</div><div class="kv b" id="dR">0 ₽</div></div><div class="c cg"><div class="kl">Прибыль</div><div class="kv g" id="dP">0 ₽</div></div><div class="c cp"><div class="kl">Продажи</div><div class="kv p" id="dN">0</div></div><div class="c co"><div class="kl">Средний чек</div><div class="kv o" id="dA">0 ₽</div></div></div>
+  <div class="sh"><span>За месяц</span><span class="badge" id="mL2">—</span></div>
+  <div class="g"><div class="c cb"><div class="kl">Выручка</div><div class="kv b" id="mR">0 ₽</div></div><div class="c cg"><div class="kl">Прибыль</div><div class="kv g" id="mP">0 ₽</div></div><div class="c cp"><div class="kl">Продажи</div><div class="kv p" id="mN">0</div></div><div class="c co"><div class="kl">Средний чек</div><div class="kv o" id="mA">0 ₽</div></div></div>
+</div>
+<div id="vOrd" class="hide"><div class="sh"><span>Заказы за день</span><span class="badge" id="oC">0</span></div><div class="lst" id="oL"></div></div>
+<div id="vRev" class="hide"><div class="sh"><span>Отзывы за день</span><span class="badge" id="rC">0</span></div><div class="tabs"><button class="tab on" id="rfAll" type="button">Все</button><button class="tab" id="rfPos" type="button">Позитивные</button><button class="tab" id="rfNeg" type="button">Негативные</button></div><div class="lst" id="rL"></div></div>
+<div class="bnav snowcap"><button class="bn on" id="tHome" type="button"><span>📊</span>Обзор</button><button class="bn" id="tOrd" type="button"><span>📦</span>Заказы</button><button class="bn" id="tRev" type="button"><span>⭐</span>Отзывы</button></div>
+<script>
+(function(){
+  const tg=window.Telegram&&window.Telegram.WebApp; if(tg){tg.ready();tg.expand();}
+  const M=["Янв","Фев","Мар","Апр","Май","Июн","Июл","Авг","Сен","Окт","Ноя","Дек"];
+  const $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,"0");
+  const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+  const pISO=s=>{const a=s.split("-").map(Number);return new Date(a[0],a[1]-1,a[2]);};
+  const rub=v=>Math.round(Number(v)||0).toLocaleString("ru-RU")+" ₽";
+  let cur=iso(new Date()), bars=[], last=null, view="home", mode="money", rFilt="all";
+  const sc=$("snow"), sx=sc.getContext("2d"); let sw=0,sh=0,fl=[];
+  function iS(){sw=sc.width=innerWidth;sh=sc.height=innerHeight;fl=Array.from({length:36},()=>({x:Math.random()*sw,y:Math.random()*sh,r:1.2+Math.random()*2.5,vy:.5+Math.random()*1,vx:(Math.random()-.5)*.4,a:.4+Math.random()*.5}));}
+  function tS(){sx.clearRect(0,0,sw,sh);fl.forEach(f=>{f.y+=f.vy;f.x+=f.vx;if(f.y>sh){f.y=-4;f.x=Math.random()*sw;}if(f.x<0)f.x=sw;if(f.x>sw)f.x=0;sx.fillStyle="rgba(230,245,255,"+f.a+")";sx.beginPath();sx.arc(f.x,f.y,f.r,0,6.28);sx.fill();});requestAnimationFrame(tS);}
+  iS(); tS();
+  function showV(){const ok=!!last;$("vHome").classList.toggle("hide",!ok||view!=="home");$("vOrd").classList.toggle("hide",!ok||view!=="ord");$("vRev").classList.toggle("hide",!ok||view!=="rev");$("tHome").classList.toggle("on",view==="home");$("tOrd").classList.toggle("on",view==="ord");$("tRev").classList.toggle("on",view==="rev");if(ok&&view==="home")draw(last.days||[],last.sel);}
+  function navUI(){$("dp").value=cur;const d=pISO(cur),mt=M[d.getMonth()]+" "+d.getFullYear();$("mL").textContent=mt;$("mL2").textContent=mt;$("dL").textContent=pad(d.getDate())+"."+pad(d.getMonth()+1)+"."+d.getFullYear();}
+  function kpi(p,r,pr,n){$(p+"R").textContent=rub(r);$(p+"P").textContent=rub(pr);$(p+"N").textContent=String(n);$(p+"A").textContent=rub(n>0?r/n:0);}
+  const fY=(v,s)=>s?String(Math.round(v)):(v>=1000?(Math.round(v/100)/10)+"к":String(Math.round(v)));
+  function draw(days,sel){
+    const cv=$("cv"),dpr=Math.min(devicePixelRatio||1,2),w=cv.clientWidth||320,h=210;
+    cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);const x=cv.getContext("2d");x.scale(dpr,dpr);x.clearRect(0,0,w,h);bars=[];
+    if(!days||!days.length)return;
+    const isS=mode==="sales", mx=Math.max(1,...days.map(z=>isS?(z.n||0):Math.max(z.rev||0,z.profit||0)));
+    $("cMax").textContent="Макс: "+(isS?(mx+" шт."):rub(mx));
+    const pL=34,pR=8,pT=18,pB=24,cw=w-pL-pR,ch=h-pT-pB,st=cw/days.length,bw=Math.max(4,Math.min(16,st*.68));
+    x.font="10px sans-serif";x.textAlign="right";x.strokeStyle="rgba(148,163,184,.16)";
+    for(let i=0;i<=3;i++){const y=pT+ch*i/3;x.beginPath();x.moveTo(pL,y);x.lineTo(w-pR,y);x.stroke();x.fillStyle="#94a3b8";x.fillText(fY(mx*(1-i/3),isS),pL-5,y+3);}
+    const tk=new Set([1,5,10,15,20,25,days.length]),pts=[];
+    days.forEach((z,i)=>{
+      const val=isS?(z.n||0):(z.rev||0),cx=pL+st*i+st/2,bh=Math.max(val>0?4:1,(val/mx)*ch),bx=cx-bw/2,by=pT+ch-bh,s=z.d===sel;
+      const g=x.createLinearGradient(0,by,0,pT+ch);
+      if(s){g.addColorStop(0,"#fde047");g.addColorStop(1,isS?"#f97316":"#38bdf8");}
+      else if(isS){g.addColorStop(0,"#4ade80");g.addColorStop(1,"#06b6d4");}
+      else{g.addColorStop(0,"#38bdf8");g.addColorStop(1,"#6366f1");}
+      x.fillStyle=g;x.fillRect(bx,by,bw,bh);
+      if(s){x.strokeStyle="#fff";x.lineWidth=1.5;x.strokeRect(bx,by,bw,bh);x.fillStyle="#fde047";x.font="bold 10px sans-serif";x.textAlign="center";x.fillText(isS?(z.n+" шт"):fY(z.rev,false),cx,Math.max(11,by-4));}
+      bars.push({x1:pL+st*i,x2:pL+st*(i+1),d:z.d});pts.push({x:cx,y:pT+ch-(Math.max(0,z.profit||0)/mx)*ch,p:z.profit||0,s});
+      if(s||(tk.has(z.d)&&Math.abs(z.d-sel)>1)){x.fillStyle=s?"#fde047":"#94a3b8";x.font=(s?"bold ":"")+"10px sans-serif";x.textAlign="center";x.fillText(String(z.d),cx,h-6);}
+    });
+    if(!isS){x.strokeStyle="#4ade80";x.lineWidth=3.2;x.lineJoin="round";x.beginPath();pts.forEach((p,i)=>i?x.lineTo(p.x,p.y):x.moveTo(p.x,p.y));x.stroke();pts.forEach(p=>{if(p.p>0||p.s){x.fillStyle=p.s?"#fff":"#4ade80";x.beginPath();x.arc(p.x,p.y,p.s?4.5:2.8,0,6.28);x.fill();}});}
+  }
+  function rOrd(arr){const b=$("oL");b.textContent="";$("oC").textContent=String(arr.length);if(!arr.length){const e=document.createElement("div");e.className="it itm";e.textContent="Нет заказов";b.appendChild(e);return;}arr.forEach(o=>{const el=document.createElement("div");el.className="it";const t=document.createElement("div");t.className="itt";const n=document.createElement("div");n.className="itn";n.textContent=o.title||"?";const s=document.createElement("div");s.className="its";s.textContent=rub(o.price);t.appendChild(n);t.appendChild(s);const m=document.createElement("div");m.className="itm";m.textContent=[o.t,o.buyer,o.profit!=null?"Прибыль: "+rub(o.profit):""].filter(Boolean).join(" • ");el.appendChild(t);el.appendChild(m);b.appendChild(el);});}
+  function rRev(arr){const pos=arr.filter(r=>(Number(r.v)||5)>=4),neg=arr.filter(r=>(Number(r.v)||5)<4);$("rfAll").textContent="Все "+arr.length;$("rfPos").textContent="Позитивные "+pos.length;$("rfNeg").textContent="Негативные "+neg.length;$("rC").textContent=String(arr.length);const list=rFilt==="pos"?pos:(rFilt==="neg"?neg:arr),b=$("rL");b.textContent="";if(!list.length){const e=document.createElement("div");e.className="it itm";e.textContent="Нет отзывов";b.appendChild(e);return;}list.forEach(r=>{const v=Math.max(1,Math.min(5,Number(r.v)||5)),el=document.createElement("div");el.className="it";const t=document.createElement("div");t.className="itt";const a=document.createElement("div");a.className="itn";a.textContent=r.a||"Покупатель";const tm=document.createElement("div");tm.className="itm";tm.textContent=r.t||"";t.appendChild(a);t.appendChild(tm);el.appendChild(t);const st=document.createElement("div");st.className="itm "+(v>=4?"okt":"errt");st.textContent=(v>=4?"Позитивный":"Негативный")+" ("+"★".repeat(v)+")";el.appendChild(st);if(r.c){const c=document.createElement("div");c.className="itm";c.textContent=r.c;el.appendChild(c);}if(r.ans){const an=document.createElement("div");an.className="ans";an.textContent="Ответ: "+r.ans;el.appendChild(an);}b.appendChild(el);});}
+  async function load(){navUI();$("ld").classList.remove("hide");$("er").classList.add("hide");try{if(!window._ghData||Date.now()-(window._ghTs||0)>15000){const res=await fetch("./data.json?t="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("Ошибка данных: "+res.status);window._ghData=await res.json();window._ghTs=Date.now();}const d=(window._ghData.by_date&&window._ghData.by_date[cur])||window._ghData.default||{sel:cur,days:[],m_rev:0,m_profit:0,m_n:0,orders:[],reviews:[]};last=d;const o=(d.days||[]).find(z=>z.d===d.sel)||{rev:0,profit:0,n:0};$("topRev").textContent=rub(o.rev);$("cTip").textContent="День "+d.sel+": "+rub(o.rev)+" • "+o.n+" шт.";kpi("d",o.rev,o.profit,o.n);kpi("m",d.m_rev||0,d.m_profit||0,d.m_n||0);rOrd(d.orders||[]);rRev(d.reviews||[]);$("ld").classList.add("hide");showV();}catch(e){$("ld").classList.add("hide");last=null;showV();$("et").textContent=e.message||"Ошибка";$("er").classList.remove("hide");}}
+  $("mMoney").onclick=()=>{mode="money";$("mMoney").className="tab on";$("mSales").className="tab";if(last)draw(last.days||[],last.sel);};
+  $("mSales").onclick=()=>{mode="sales";$("mSales").className="tab on-g";$("mMoney").className="tab";if(last)draw(last.days||[],last.sel);};
+  [["rfAll","all"],["rfPos","pos"],["rfNeg","neg"]].forEach(([i,f])=>$(i).onclick=()=>{rFilt=f;["rfAll","rfPos","rfNeg"].forEach(x=>$(x).classList.toggle("on",x===i));if(last)rRev(last.reviews||[]);});
+  $("tHome").onclick=()=>{view="home";showV();};$("tOrd").onclick=()=>{view="ord";showV();};$("tRev").onclick=()=>{view="rev";showV();};
+  $("cv").addEventListener("click",function(e){const rc=this.getBoundingClientRect(),x=e.clientX-rc.left,h=bars.find(b=>x>=b.x1&&x<=b.x2);if(h){cur=cur.slice(0,8)+pad(h.d);load();}});
+  $("pD").onclick=()=>{const d=pISO(cur);d.setDate(d.getDate()-1);cur=iso(d);load();};$("nD").onclick=()=>{const d=pISO(cur);d.setDate(d.getDate()+1);cur=iso(d);load();};
+  $("pM").onclick=()=>{const d=pISO(cur);d.setDate(1);d.setMonth(d.getMonth()-1);cur=iso(d);load();};$("nM").onclick=()=>{const d=pISO(cur);d.setDate(1);d.setMonth(d.getMonth()+1);cur=iso(d);load();};
+  $("bTod").onclick=()=>{cur=iso(new Date());load();};$("bRet").onclick=load;$("dp").onchange=e=>{if(e.target.value){cur=e.target.value;load();}};
+  addEventListener("resize",()=>{iS();if(last&&view==="home")draw(last.days||[],last.sel);});
+  load();
+})();
+</script></body></html>
