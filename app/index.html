@@ -766,6 +766,273 @@ html,body{
   filter:drop-shadow(0 0 8px rgba(var(--acc2-rgb),.75));
 }
 .bn:active{transform:scale(.93)}
+
+/* LIQUID_GLASS_CSS_START */
+/* === Full Apple Liquid Glass (iOS 26) Theme === */
+:root{
+  --lg-bg: rgba(14, 28, 38, .54);
+  --lg-bg-deep: rgba(7, 16, 24, .72);
+  --lg-border: rgba(160, 236, 255, .24);
+  --lg-border-hi: rgba(210, 248, 255, .48);
+  --lg-spec: rgba(255, 255, 255, .24);
+  --lg-glow: rgba(56, 218, 255, .20);
+}
+
+/* 1. Стеклянная верхняя шапка */
+.hdr{
+  background:
+    radial-gradient(120% 140% at 50% -40%, rgba(125,234,255,.14), transparent 65%),
+    linear-gradient(180deg, rgba(10,22,32,.78) 0%, rgba(7,15,23,.62) 100%) !important;
+  backdrop-filter:blur(26px) saturate(190%) !important;
+  -webkit-backdrop-filter:blur(26px) saturate(190%) !important;
+  border-bottom:1px solid var(--lg-border) !important;
+  box-shadow:inset 0 -1px 0 rgba(255,255,255,.08), 0 10px 30px rgba(0,0,0,.35) !important;
+}
+.bal-pill, .av-btn, .pill-badge{
+  background:
+    linear-gradient(165deg, rgba(255,255,255,.14) 0%, rgba(36,165,215,.12) 100%) !important;
+  backdrop-filter:blur(18px) saturate(190%) !important;
+  -webkit-backdrop-filter:blur(18px) saturate(190%) !important;
+  border:1px solid rgba(170,238,255,.32) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.34),
+    0 6px 18px rgba(0,0,0,.28),
+    0 0 14px rgba(56,216,255,.12) !important;
+}
+
+/* 2. Все карточки и блоки в стиле Liquid Glass */
+.hero, .kcard, .card, .ch-card, .chart-card, .ocard, .rcard, .pcard, .gcard, .pm-card,
+.rep-card, .rep-kpi, .theme-card, .datebar > button, .datebar > div{
+  background:
+    radial-gradient(110% 95% at 100% 0%, rgba(110,232,255,.13), transparent 58%),
+    linear-gradient(160deg, rgba(255,255,255,.09) 0%, var(--lg-bg) 48%, var(--lg-bg-deep) 100%) !important;
+  backdrop-filter:blur(22px) saturate(185%) !important;
+  -webkit-backdrop-filter:blur(22px) saturate(185%) !important;
+  border:1px solid var(--lg-border) !important;
+  box-shadow:
+    inset 0 1px 0 var(--lg-spec),
+    inset 0 -1px 0 rgba(56,214,255,.10),
+    0 12px 30px rgba(0,0,0,.34) !important;
+  transition:transform .18s cubic-bezier(.2,.8,.2,1), border-color .18s ease, box-shadow .18s ease;
+}
+.kcard:active, .rep-card:active, .ocard:active, .rcard:active, .datebar > button:active{
+  transform:scale(.982);
+  border-color:var(--lg-border-hi) !important;
+}
+
+/* 3. Стеклянные чипы фильтров (Все / Позитивные / Негативные и 2+ / 3+ / 4+ / 5+ / 10+) */
+.fchip, .rep-fb{
+  background:linear-gradient(165deg, rgba(255,255,255,.09), rgba(10,22,32,.62)) !important;
+  backdrop-filter:blur(16px) saturate(180%) !important;
+  -webkit-backdrop-filter:blur(16px) saturate(180%) !important;
+  border:1px solid rgba(150,232,255,.24) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 4px 12px rgba(0,0,0,.22) !important;
+  border-radius:14px !important;
+  transition:transform .15s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease !important;
+}
+.fchip:active, .rep-fb:active{transform:scale(.95)}
+.fchip.on, .rep-fb.on{
+  background:
+    radial-gradient(120% 100% at 50% 0%, rgba(190,248,255,.34), rgba(40,196,255,.18) 60%, rgba(10,32,46,.35) 100%) !important;
+  border-color:rgba(170,242,255,.65) !important;
+  color:#fff !important;
+  box-shadow:
+    inset 0 1.2px 0 rgba(255,255,255,.52),
+    0 6px 18px rgba(0,190,255,.26),
+    0 0 16px rgba(56,226,255,.20) !important;
+}
+
+/* 4. Нижняя панель навигации (Apple iOS 26 Liquid Glass Dock) */
+.lg-dock-wrap{
+  padding:8px 12px calc(12px + env(safe-area-inset-bottom,0px)) !important;
+  background:linear-gradient(180deg, rgba(4,10,16,0) 0%, rgba(4,10,16,.66) 65%, rgba(3,8,14,.92) 100%) !important;
+  pointer-events:none;
+}
+.lg-dock{
+  position:relative !important;
+  display:grid !important;
+  grid-template-columns:repeat(4,1fr) !important;
+  align-items:stretch !important;
+  padding:6px !important;
+  border-radius:32px !important;
+  background:
+    radial-gradient(120% 140% at 50% -30%, rgba(135,238,255,.18), transparent 62%),
+    linear-gradient(165deg, rgba(18,36,48,.62) 0%, rgba(7,15,22,.78) 100%) !important;
+  backdrop-filter:blur(30px) saturate(210%) brightness(1.07) !important;
+  -webkit-backdrop-filter:blur(30px) saturate(210%) brightness(1.07) !important;
+  border:1px solid rgba(155,238,255,.30) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.30),
+    inset 0 -1px 0 rgba(56,214,255,.18),
+    0 20px 44px rgba(0,0,0,.58),
+    0 0 30px rgba(20,198,255,.16) !important;
+  overflow:hidden !important;
+  touch-action:none !important;
+  user-select:none !important;
+  -webkit-user-select:none !important;
+  pointer-events:auto !important;
+  isolation:isolate;
+}
+.lg-dock::before,
+.lg-seg::before,
+.lg-utabs::before{
+  content:"";
+  position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:0;
+  background:linear-gradient(180deg, rgba(255,255,255,.15) 0%, rgba(255,255,255,.02) 34%, transparent 62%, rgba(56,220,255,.07) 100%);
+}
+.lg-dock > .lg-old-thumb,
+.lg-seg > .seg-thumb,
+.lg-seg > .lg-old-thumb{
+  display:none !important;
+}
+.lg-dock > button{
+  position:relative !important;
+  z-index:3 !important;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:4px !important;
+  height:60px !important;
+  padding:6px 2px !important;
+  border-radius:26px !important;
+  color:rgba(216,236,246,.56) !important;
+  -webkit-tap-highlight-color:transparent !important;
+  touch-action:none !important;
+  cursor:pointer;
+}
+.lg-dock > button svg{
+  width:22px !important;height:22px !important;
+  transform:scale(var(--lg-sc,1));
+  filter:drop-shadow(0 0 var(--lg-gl,0px) rgba(92,235,255,var(--lg-ga,0)));
+  transition:color .12s linear;
+  will-change:transform,filter;
+}
+.lg-dock > button, .lg-dock > button span{
+  font-weight:700 !important;
+  letter-spacing:.1px;
+}
+
+/* 5. Переключатели (За день / За месяц, Выручка / Продажи) и вкладки (.utabs) в стиле Liquid Glass */
+.lg-seg, .lg-utabs{
+  position:relative !important;
+  display:flex !important;
+  align-items:stretch !important;
+  gap:0 !important;
+  padding:4px !important;
+  border-radius:22px !important;
+  background:
+    radial-gradient(120% 140% at 50% -40%, rgba(130,236,255,.15), transparent 65%),
+    linear-gradient(165deg, rgba(16,32,44,.58) 0%, rgba(7,15,22,.76) 100%) !important;
+  backdrop-filter:blur(24px) saturate(195%) !important;
+  -webkit-backdrop-filter:blur(24px) saturate(195%) !important;
+  border:1px solid rgba(145,236,255,.26) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.24),
+    0 10px 24px rgba(0,0,0,.32) !important;
+  overflow:hidden !important;
+  touch-action:none !important;
+  user-select:none !important;
+  -webkit-user-select:none !important;
+  isolation:isolate;
+}
+.lg-utabs{
+  border-bottom:1px solid rgba(145,236,255,.26) !important;
+  margin-bottom:13px !important;
+}
+.lg-seg > button, .lg-utabs > button{
+  position:relative !important;
+  z-index:3 !important;
+  flex:1 1 0% !important;
+  min-width:0 !important;
+  height:36px !important;
+  padding:0 6px !important;
+  margin:0 !important;
+  border-radius:18px !important;
+  background:transparent !important;
+  border:0 !important;
+  font-size:12.5px !important;
+  font-weight:800 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:5px !important;
+  white-space:nowrap !important;
+  color:rgba(216,236,246,.60) !important;
+  -webkit-tap-highlight-color:transparent !important;
+  touch-action:none !important;
+}
+.lg-utabs > button::after{display:none !important;}
+.lg-utabs > button .ucnt{
+  background:rgba(255,255,255,.10) !important;
+  color:rgba(220,245,255,.88) !important;
+  border:1px solid rgba(255,255,255,.12);
+}
+
+/* 6. Жидкая стеклянная линза (общая для всех интерактивных панелей) */
+.lg-lens{
+  position:absolute;
+  top:6px;bottom:6px;left:0;
+  border-radius:26px;
+  z-index:1;
+  pointer-events:none;
+  will-change:transform,width;
+  transform-origin:center center;
+  background:
+    radial-gradient(135% 115% at var(--lx,50%) 0%, rgba(215,252,255,.42) 0%, rgba(56,212,255,.18) 46%, rgba(10,30,44,.22) 100%),
+    linear-gradient(180deg, rgba(255,255,255,.22) 0%, rgba(72,212,255,.09) 52%, rgba(255,255,255,.08) 100%);
+  backdrop-filter:blur(14px) saturate(240%) contrast(1.08) brightness(1.16);
+  -webkit-backdrop-filter:blur(14px) saturate(240%) contrast(1.08) brightness(1.16);
+  border:1px solid rgba(175,244,255,.55);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255,255,255,.68),
+    inset 0 -1px 1px rgba(56,220,255,.40),
+    inset 0 0 20px rgba(110,238,255,.20),
+    0 8px 24px rgba(0,185,255,.28),
+    0 0 20px rgba(45,226,255,.22);
+  transition:box-shadow .18s ease, border-color .18s ease;
+}
+.lg-seg .lg-lens, .lg-utabs .lg-lens{
+  top:4px;bottom:4px;
+  border-radius:18px;
+}
+.lg-lens::before{
+  content:"";
+  position:absolute;inset:1px 7px auto 7px;height:44%;
+  border-radius:22px 22px 50% 50%;
+  background:radial-gradient(82% 100% at var(--lx,50%) 0%, rgba(255,255,255,.58), rgba(145,242,255,.12) 65%, transparent 100%);
+  pointer-events:none;
+}
+.lg-lens::after{
+  content:"";
+  position:absolute;inset:0;border-radius:inherit;
+  background:radial-gradient(65% 55% at var(--lx,50%) 100%, rgba(56,236,255,.40), transparent 75%);
+  pointer-events:none;
+}
+.lg-lens.is-dragging{
+  border-color:rgba(210,250,255,.86);
+  box-shadow:
+    inset 0 2px 1.5px rgba(255,255,255,.82),
+    inset 0 -1.5px 1.5px rgba(64,230,255,.55),
+    inset 0 0 26px rgba(120,242,255,.32),
+    0 12px 32px rgba(0,205,255,.42),
+    0 0 28px rgba(56,232,255,.36);
+}
+.lg-ambient{
+  position:absolute;
+  top:-14px;bottom:-14px;left:0;
+  border-radius:999px;
+  z-index:0;
+  pointer-events:none;
+  will-change:transform,width;
+  background:radial-gradient(60% 60% at 50% 35%, rgba(64,225,255,.34), rgba(20,170,255,.10) 55%, transparent 78%);
+  filter:blur(10px);
+}
+/* LIQUID_GLASS_CSS_END */
+
 </style>
 </head>
 <body>
@@ -1852,6 +2119,377 @@ html,body{
   requestAnimationFrame(syncAllSliders);
   load(false,true);
 })();
+
+
+/* LIQUID_GLASS_JS_START */
+(function initLiquidGlassUI(){
+  function haptic(kind){
+    try{
+      const hf = window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.HapticFeedback;
+      if(!hf) return;
+      if(kind === "sel") hf.selectionChanged();
+      else hf.impactOccurred(kind || "light");
+    }catch(_){}
+  }
+
+  function attachLiquidGlass(container, buttons, opts){
+    if(!container || !buttons.length || container.dataset.lgInit) return;
+    container.dataset.lgInit = "1";
+    const pad = opts.pad || 6;
+    const isDock = !!opts.isDock;
+
+    Array.from(container.children).forEach(ch => {
+      if(ch.tagName !== "BUTTON" && !ch.classList.contains("lg-lens") && !ch.classList.contains("lg-ambient")){
+        ch.classList.add("lg-old-thumb");
+      }
+    });
+
+    const ambient = document.createElement("div");
+    ambient.className = "lg-ambient";
+    const lens = document.createElement("div");
+    lens.className = "lg-lens";
+    container.prepend(lens);
+    container.prepend(ambient);
+
+    const N = buttons.length;
+    let slotW = 0, trackW = 0;
+
+    function getActiveIdx(){
+      const idx = buttons.findIndex(b => b.classList.contains("on") || b.classList.contains("active"));
+      return idx >= 0 ? idx : 0;
+    }
+
+    let activeIdx = getActiveIdx();
+    let hoverIdx = activeIdx;
+    let posX = 0, targetX = 0, velX = 0;
+    let dragScale = 1, targetScale = 1;
+    let lxPct = 50;
+    let raf = 0;
+
+    let pointerId = null;
+    let startClientX = 0, startClientY = 0, startPosX = 0;
+    let lastClientX = 0, lastTime = 0, dragVel = 0;
+    let isDragging = false, canceled = false;
+    let suppressClickUntil = 0;
+
+    function measure(snap){
+      const rect = container.getBoundingClientRect();
+      if(rect.width < 10) return;
+      trackW = rect.width - pad * 2;
+      slotW = trackW / N;
+      lens.style.width = slotW + "px";
+      ambient.style.width = (slotW * 1.15) + "px";
+      targetX = pad + activeIdx * slotW;
+      if(snap){
+        posX = targetX;
+        velX = 0;
+        renderFrame();
+      }
+    }
+
+    function updateHighlights(curX){
+      if(slotW <= 0) return;
+      const lensCenter = curX + slotW * 0.5;
+      for(let i = 0; i < N; i++){
+        const btn = buttons[i];
+        const btnCenter = pad + (i + 0.5) * slotW;
+        const dist = Math.abs(lensCenter - btnCenter);
+        const p = Math.max(0, 1 - dist / (slotW * 0.92));
+        const eased = p * p * (3 - 2 * p);
+
+        if(isDock){
+          const alpha = (0.50 + eased * 0.50).toFixed(3);
+          const r = Math.round(188 + eased * 67);
+          const g = Math.round(212 + eased * 43);
+          const b = Math.round(226 + eased * 29);
+          btn.style.setProperty("color", `rgba(${r},${g},${b},${alpha})`, "important");
+          btn.style.setProperty("--lg-sc", (1 + eased * 0.10).toFixed(3));
+          btn.style.setProperty("--lg-gl", (eased * 10).toFixed(1) + "px");
+          btn.style.setProperty("--lg-ga", (eased * 0.80).toFixed(3));
+          const svg = btn.querySelector("svg");
+          if(svg){
+            const sr = Math.round(165 - eased * 62);
+            const sg = Math.round(196 + eased * 46);
+            const sb = Math.round(212 + eased * 43);
+            svg.style.color = `rgb(${sr},${sg},${sb})`;
+          }
+        }else{
+          const alpha = (0.58 + eased * 0.42).toFixed(3);
+          btn.style.setProperty("color", `rgba(255,255,255,${alpha})`, "important");
+          btn.style.textShadow = eased > 0.25 ? `0 0 ${(eased * 10).toFixed(1)}px rgba(115,238,255,${(eased * 0.58).toFixed(2)})` : "none";
+        }
+      }
+    }
+
+    function renderFrame(){
+      const speed = Math.abs(velX);
+      const stretch = Math.min(0.25, speed * 0.0115);
+      const sx = (dragScale + stretch).toFixed(4);
+      const sy = Math.max(0.83, dragScale - stretch * 0.44).toFixed(4);
+      const sk = Math.max(-6.5, Math.min(6.5, -velX * 0.16)).toFixed(2);
+
+      lens.style.setProperty("--lx", lxPct.toFixed(1) + "%");
+      lens.style.transform = `translate3d(${posX.toFixed(2)}px,0,0) scale(${sx},${sy}) skewX(${sk}deg)`;
+      const ambX = posX - slotW * 0.075;
+      ambient.style.transform = `translate3d(${ambX.toFixed(2)}px,0,0)`;
+      updateHighlights(posX);
+    }
+
+    function tick(){
+      raf = 0;
+      if(isDragging){
+        velX += (dragVel - velX) * 0.35;
+        dragScale += (targetScale - dragScale) * 0.28;
+        renderFrame();
+        raf = requestAnimationFrame(tick);
+        return;
+      }
+
+      const force = (targetX - posX) * 0.23;
+      velX = (velX + force) * 0.72;
+      posX += velX;
+      dragScale += (1 - dragScale) * 0.22;
+      lxPct += (50 - lxPct) * 0.14;
+
+      renderFrame();
+
+      if(Math.abs(targetX - posX) > 0.15 || Math.abs(velX) > 0.12 || Math.abs(1 - dragScale) > 0.005){
+        raf = requestAnimationFrame(tick);
+      }else{
+        posX = targetX;
+        velX = 0;
+        dragScale = 1;
+        lxPct = 50;
+        renderFrame();
+      }
+    }
+
+    function ensureTick(){ if(!raf) raf = requestAnimationFrame(tick); }
+
+    function selectIndex(idx, triggerNative){
+      idx = Math.max(0, Math.min(N - 1, idx));
+      const changed = idx !== activeIdx;
+      activeIdx = idx;
+      hoverIdx = idx;
+      targetX = pad + activeIdx * slotW;
+      ensureTick();
+      if(triggerNative){
+        suppressClickUntil = 0;
+        buttons[idx].click();
+      }
+      if(changed) haptic("sel");
+    }
+
+    container.addEventListener("click", (e) => {
+      if(Date.now() < suppressClickUntil){
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    }, true);
+
+    function onStart(clientX, clientY, pid){
+      measure(false);
+      pointerId = pid;
+      startClientX = clientX;
+      startClientY = clientY;
+      lastClientX = clientX;
+      lastTime = performance.now();
+      dragVel = 0;
+      isDragging = false;
+      canceled = false;
+
+      const rect = container.getBoundingClientRect();
+      const relX = clientX - rect.left;
+      const onLens = relX >= posX - 10 && relX <= posX + slotW + 10;
+      startPosX = onLens ? posX : Math.max(pad, Math.min(pad + (N - 1) * slotW, relX - slotW * 0.5));
+      targetScale = 1.055;
+      lens.classList.add("is-dragging");
+      ensureTick();
+    }
+
+    function onMove(clientX, clientY){
+      if(canceled) return;
+      const dx = clientX - startClientX;
+      const dy = clientY - startClientY;
+
+      if(!isDragging){
+        if(Math.abs(dy) > 14 && Math.abs(dy) > Math.abs(dx) * 1.25){
+          canceled = true;
+          lens.classList.remove("is-dragging");
+          targetScale = 1;
+          targetX = pad + activeIdx * slotW;
+          ensureTick();
+          return;
+        }
+        if(Math.abs(dx) >= 6){
+          isDragging = true;
+          haptic("light");
+        }else{
+          return;
+        }
+      }
+
+      const now = performance.now();
+      const dt = Math.max(8, now - lastTime);
+      dragVel = ((clientX - lastClientX) / dt) * 16;
+      lastClientX = clientX;
+      lastTime = now;
+
+      const minX = pad;
+      const maxX = pad + (N - 1) * slotW;
+      let nextX = startPosX + dx;
+
+      if(nextX < minX) nextX = minX - Math.pow(minX - nextX, 0.72) * 0.45;
+      else if(nextX > maxX) nextX = maxX + Math.pow(nextX - maxX, 0.72) * 0.45;
+
+      posX = nextX;
+
+      const rect = container.getBoundingClientRect();
+      const localX = clientX - rect.left - posX;
+      lxPct = Math.max(12, Math.min(88, (localX / Math.max(1, slotW)) * 100));
+
+      const curHover = Math.max(0, Math.min(N - 1, Math.round((posX - pad) / slotW)));
+      if(curHover !== hoverIdx){
+        hoverIdx = curHover;
+        haptic("sel");
+      }
+      ensureTick();
+    }
+
+    function onEnd(clientX){
+      lens.classList.remove("is-dragging");
+      targetScale = 1;
+
+      if(canceled){
+        pointerId = null;
+        isDragging = false;
+        targetX = pad + activeIdx * slotW;
+        ensureTick();
+        return;
+      }
+
+      if(isDragging){
+        isDragging = false;
+        suppressClickUntil = Date.now() + 260;
+        const projected = posX + dragVel * 5.2;
+        const targetIdx = Math.max(0, Math.min(N - 1, Math.round((projected - pad) / slotW)));
+        velX = dragVel * 0.85;
+        selectIndex(targetIdx, true);
+      }else{
+        const rect = container.getBoundingClientRect();
+        const relX = clientX - rect.left - pad;
+        const tapIdx = Math.max(0, Math.min(N - 1, Math.floor(relX / Math.max(1, slotW))));
+        suppressClickUntil = Date.now() + 220;
+        selectIndex(tapIdx, true);
+      }
+      pointerId = null;
+    }
+
+    if(window.PointerEvent){
+      container.addEventListener("pointerdown", (e) => {
+        if(e.button && e.button !== 0) return;
+        try{ container.setPointerCapture(e.pointerId); }catch(_){}
+        onStart(e.clientX, e.clientY, e.pointerId);
+      });
+      container.addEventListener("pointermove", (e) => {
+        if(pointerId !== e.pointerId) return;
+        onMove(e.clientX, e.clientY);
+      });
+      const stopP = (e) => {
+        if(pointerId !== e.pointerId) return;
+        try{ container.releasePointerCapture(e.pointerId); }catch(_){}
+        onEnd(e.clientX);
+      };
+      container.addEventListener("pointerup", stopP);
+      container.addEventListener("pointercancel", (e) => {
+        if(pointerId !== e.pointerId) return;
+        canceled = true;
+        onEnd(e.clientX);
+      });
+    }else{
+      container.addEventListener("touchstart", (e) => {
+        if(!e.touches[0]) return;
+        const t = e.touches[0];
+        onStart(t.clientX, t.clientY, t.identifier);
+      }, {passive:true});
+      container.addEventListener("touchmove", (e) => {
+        const t = Array.from(e.touches).find(x => x.identifier === pointerId);
+        if(!t) return;
+        onMove(t.clientX, t.clientY);
+        if(isDragging) e.preventDefault();
+      }, {passive:false});
+      container.addEventListener("touchend", (e) => {
+        const t = Array.from(e.changedTouches).find(x => x.identifier === pointerId);
+        if(!t) return;
+        onEnd(t.clientX);
+      });
+      container.addEventListener("touchcancel", () => {
+        canceled = true;
+        onEnd(lastClientX);
+      });
+    }
+
+    const mo = new MutationObserver(() => {
+      if(isDragging) return;
+      const idx = getActiveIdx();
+      if(idx !== activeIdx){
+        activeIdx = idx;
+        hoverIdx = idx;
+        targetX = pad + activeIdx * slotW;
+        ensureTick();
+      }
+    });
+    buttons.forEach(b => mo.observe(b, {attributes:true, attributeFilter:["class"]}));
+
+    window.addEventListener("resize", () => measure(true));
+    if(window.ResizeObserver){
+      new ResizeObserver(() => measure(true)).observe(container);
+    }
+    requestAnimationFrame(() => measure(true));
+    setTimeout(() => measure(true), 220);
+  }
+
+  function boot(){
+    // 1. Нижняя панель навигации
+    const tHome = document.getElementById("tHome");
+    const tOrd  = document.getElementById("tOrd");
+    const tRev  = document.getElementById("tRev");
+    const tProf = document.getElementById("tProf");
+    if(tHome && tOrd && tRev && tProf){
+      const dock = tHome.parentElement;
+      if(dock){
+        dock.classList.add("lg-dock");
+        if(dock.parentElement) dock.parentElement.classList.add("lg-dock-wrap");
+        attachLiquidGlass(dock, [tHome, tOrd, tRev, tProf], {pad:6, isDock:true});
+      }
+    }
+
+    // 2. Переключатели .seg (За день/За месяц и Выручка/Продажи)
+    ["segStat", "segChart"].forEach(id => {
+      const el = document.getElementById(id);
+      if(!el) return;
+      const btns = Array.from(el.querySelectorAll(":scope > button"));
+      if(btns.length >= 2){
+        el.classList.add("lg-seg");
+        attachLiquidGlass(el, btns, {pad:4, isDock:false});
+      }
+    });
+
+    // 3. Вкладки .utabs в Заказах и Отзывах
+    document.querySelectorAll(".utabs").forEach(el => {
+      const btns = Array.from(el.querySelectorAll(":scope > button"));
+      if(btns.length >= 2){
+        el.classList.add("lg-utabs");
+        attachLiquidGlass(el, btns, {pad:4, isDock:false});
+      }
+    });
+  }
+
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+/* LIQUID_GLASS_JS_END */
+
 </script>
 </body>
 </html>
