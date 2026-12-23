@@ -1621,7 +1621,7 @@ html,body{
     if(ordScope==="rep"){
       $("oC").textContent=repArr.length+" чел.";
       const b=$("oL");
-      if(!repArr.length){b.innerHTML=emptyHTML("Постоянных клиентов пока нет","Здесь появятся покупатели, которые оформили 2 и более заказов.","<circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5.5 21a6.5 6.5 0 0 1 13 0\"/>");return;}
+      if(!repArr.length){b.innerHTML=emptyHTML("Постоянных клиентов пока нет","Здесь появятся покупатели, которые оформили 2 и более заказов.","<circle cx='12' cy='7' r='4'/><path d='M5.5 21a6.5 6.5 0 0 1 13 0'/>");return;}
       const totSum=repArr.reduce((s,x)=>s+(Number(x.sum)||0),0);
       const totOrd=repArr.reduce((s,x)=>s+(Number(x.n)||0),0);
       const summary='<div class="rep-sum"><div class="rep-kpi"><div class="rep-kl">Постоянных (2+)</div><div class="rep-kv num">'+repArr.length+' чел. · '+totOrd+' шт.</div></div><div class="rep-kpi"><div class="rep-kl">Сумма от них</div><div class="rep-kv num">'+rub(totSum)+'</div></div></div>';
