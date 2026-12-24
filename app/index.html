@@ -939,6 +939,19 @@ html,body{
 }
 /* LIQUID_GLASS_CSS_END */
 
+
+/* ORD_PICS_CSS_START */
+.o-ic{overflow:hidden;position:relative;flex-shrink:0}
+.o-ic img.o-av-img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+.o-right{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:6px;flex-shrink:0}
+.o-thumb{
+  width:64px;height:46px;border-radius:10px;object-fit:cover;display:block;margin-top:4px;
+  border:1px solid rgba(var(--acc-rgb),.34);
+  box-shadow:0 4px 12px rgba(0,0,0,.38);
+  background:rgba(255,255,255,.04);
+}
+/* ORD_PICS_CSS_END */
+
 </style>
 </head>
 <body>
@@ -1839,20 +1852,29 @@ html,body{
     arr.forEach(o=>{const k=o.d||cur;if(!map[k]){map[k]=[];groups.push([k,map[k]]);}map[k].push(o);});
     b.innerHTML=groups.map(([ds,items])=>{
       const cards=items.map(o=>{
-        const cv=catVisual(o.title), wait=o.status==="confirmation";
+        const wait=o.status==="confirmation";
+        const bname=o.buyer||"Покупатель";
+        const avFallback='<span style="font-weight:800;font-size:14px;color:#fff">'+esc(initials(bname))+'</span>';
+        const avInner=o.bpic
+          ? '<img class="o-av-img" src="'+esc(o.bpic)+'" loading="lazy" onerror="this.remove()">'+avFallback
+          : avFallback;
+        const prodThumb=o.pic
+          ? '<img class="o-thumb" src="'+esc(o.pic)+'" loading="lazy" onerror="this.style.display=\'none\'">'
+          : '';
         return '<div class="ocard"><div class="o-row">'+
-          '<div class="o-ic" style="background:'+cv.bg+'">'+esc(cv.ch)+'</div>'+
+          '<div class="o-ic" style="background:'+hashGrad(bname)+';border-radius:50%">'+avInner+'</div>'+
           '<div class="o-mid">'+
             '<div class="o-title">'+esc(o.title||"?")+'</div>'+
             '<div class="o-meta">'+
               '<span class="st-tag '+(wait?"st-wait":"st-ok")+'"><i class="st-dot"></i>'+(wait?"Подтверждение":"Выполнен")+'</span>'+
-              '<span>'+esc(o.buyer||"Покупатель")+'</span>'+
+              '<span>'+esc(bname)+'</span>'+
               '<span class="num">'+esc(o.t||"")+'</span>'+
             '</div>'+
           '</div>'+
           '<div class="o-right">'+
-            '<div class="o-price num">'+rub(o.price)+'</div>'+
-            (o.profit!=null?'<div class="o-prof num">+'+rub(o.profit)+'</div>':'')+
+            '<div style="text-align:right"><div class="o-price num">'+rub(o.price)+'</div>'+
+            (o.profit!=null?'<div class="o-prof num">+'+rub(o.profit)+'</div>':'')+'</div>'+
+            prodThumb+
           '</div>'+
         '</div></div>';
       }).join("");
