@@ -952,6 +952,19 @@ html,body{
 }
 /* ORD_PICS_CSS_END */
 
+
+/* REV_PICS_CSS_START */
+.r-av .av{overflow:hidden;position:relative}
+.r-av-img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+.r-item{display:flex;align-items:center;gap:8px}
+.r-item-img{
+  width:42px;height:30px;border-radius:7px;object-fit:cover;flex-shrink:0;
+  border:1px solid rgba(var(--acc-rgb),.38);
+  box-shadow:0 2px 8px rgba(0,0,0,.35);
+  background:rgba(255,255,255,.04);
+}
+/* REV_PICS_CSS_END */
+
 </style>
 </head>
 <body>
@@ -1856,10 +1869,10 @@ html,body{
         const bname=o.buyer||"Покупатель";
         const avFallback='<span style="font-weight:800;font-size:14px;color:#fff">'+esc(initials(bname))+'</span>';
         const avInner=o.bpic
-          ? '<img class="o-av-img" src="'+esc(o.bpic)+'" loading="lazy" onerror="this.remove()">'+avFallback
+          ? '<img class="o-av-img" referrerpolicy="no-referrer" src="'+esc(o.bpic)+'" loading="lazy" onerror="this.remove()">'+avFallback
           : avFallback;
         const prodThumb=o.pic
-          ? '<img class="o-thumb" src="'+esc(o.pic)+'" loading="lazy" onerror="this.style.display=\'none\'">'
+          ? '<img class="o-thumb" referrerpolicy="no-referrer" src="'+esc(o.pic)+'" loading="lazy" onerror="this.style.display=\'none\'">'
           : '';
         return '<div class="ocard"><div class="o-row">'+
           '<div class="o-ic" style="background:'+hashGrad(bname)+';border-radius:50%">'+avInner+'</div>'+
@@ -1906,16 +1919,23 @@ html,body{
     b.innerHTML=list.map(r=>{
       const v=Math.max(1,Math.min(5,Number(r.v)||5)), isPos=v>=4, author=r.a||"Покупатель";
       let stars=""; for(let i=1;i<=5;i++) stars+=starSVG(i<=v);
+      const avFb='<span style="font-weight:800;font-size:14px;color:#fff">'+esc(initials(author))+'</span>';
+      const avIn=r.apic
+        ? '<img class="r-av-img" referrerpolicy="no-referrer" src="'+esc(r.apic)+'" loading="lazy" onerror="this.remove()">'+avFb
+        : avFb;
+      const itemIc=r.pic
+        ? '<img class="r-item-img" referrerpolicy="no-referrer" src="'+esc(r.pic)+'" loading="lazy" onerror="this.style.display=\'none\'">'
+        : '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/></svg>';
       return '<div class="rcard">'+
         '<div class="r-top">'+
-          '<div class="r-av"><div class="av" style="background:'+hashGrad(author)+';color:#fff">'+esc(initials(author))+'</div></div>'+
+          '<div class="r-av"><div class="av" style="background:'+hashGrad(author)+';color:#fff">'+avIn+'</div></div>'+
           '<div class="r-info">'+
             '<div class="r-head"><div class="r-name">'+esc(author)+'</div><div class="r-date num">'+esc(revScope==="month"?(r.dt||r.t):(r.t||""))+'</div></div>'+
             '<div class="r-rate"><span class="stars">'+stars+'</span><span class="r-badge '+(isPos?"pos":"neg")+'">'+(isPos?"Положительный":"Негативный")+'</span></div>'+
           '</div>'+
         '</div>'+
         (r.c?'<div class="r-text">'+esc(r.c)+'</div>':'')+
-        (r.item?'<div class="r-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/></svg><span>'+esc(r.item)+'</span></div>':'')+
+        ((r.item||r.pic)?'<div class="r-item">'+itemIc+'<span>'+esc(r.item||"Товар")+'</span></div>':'')+
         (r.ans?'<div class="r-ans"><b>Ответ магазина:</b> '+esc(r.ans)+'</div>':'')+
       '</div>';
     }).join("");
