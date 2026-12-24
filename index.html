@@ -1225,149 +1225,363 @@ body.pro-amoled .x-aurora,body.amoled .x-aurora{opacity:.22}
 .x2-track{height:6px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
 .x2-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--acc,#10b981),#34d399);transition:width .4s cubic-bezier(.22,1,.36,1)}
 /* X2_CSS_END */
-/* X3_CSS_START */
-:root{--x3-glow:.75}
-.x-aurora{opacity:var(--x3-glow,.75) !important}
-html.x3-fs-sm{font-size:14.5px}
-html.x3-fs-lg{font-size:17px}
-body.x3-compact .card,body.x3-compact .pro-card{padding:11px 12px !important;margin-top:8px !important}
-body.x3-compact .x3-card{padding:11px 12px;margin-top:8px}
-body.x3-nomotion *,body.x3-nomotion *::before,body.x3-nomotion *::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
-body.x3-zen .bnav-wrap,body.x3-zen .x-aurora,body.x3-zen #snow{opacity:0 !important;pointer-events:none !important}
-body.x3-zen .hdr{backdrop-filter:blur(22px) !important;-webkit-backdrop-filter:blur(22px) !important}
-
-#x3ScrollRail{position:fixed;top:0;left:0;height:2.5px;width:0%;z-index:155;pointer-events:none;background:linear-gradient(90deg,var(--acc,#10b981),#38bdf8,#a78bfa);box-shadow:0 0 10px color-mix(in srgb,var(--acc,#10b981) 70%,transparent);transition:width .08s linear}
-.hdr.x3-scrolled{box-shadow:0 10px 28px rgba(0,0,0,.32);border-bottom-color:rgba(255,255,255,.16) !important}
-
-.x3-card{margin-top:12px;border-radius:20px;padding:13px 14px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);position:relative;overflow:hidden}
-body.pro-amoled .x3-card,body.amoled .x3-card{background:rgba(12,12,16,.88);border-color:rgba(255,255,255,.09)}
-.x3-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
-.x3-ht{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:800;color:var(--txt,#fff)}
-.x3-dot{width:7px;height:7px;border-radius:50%;background:var(--acc,#10b981);box-shadow:0 0 10px var(--acc,#10b981);flex-shrink:0}
-.x3-pill{padding:4px 9px;border-radius:999px;font-size:10.5px;font-weight:700;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:var(--txt,#fff);cursor:pointer;white-space:nowrap}
-.x3-pill:active{transform:scale(.95)}
-.x3-pill.acc{background:color-mix(in srgb,var(--acc,#10b981) 20%,rgba(255,255,255,.05));border-color:color-mix(in srgb,var(--acc,#10b981) 42%,rgba(255,255,255,.12));color:var(--acc,#10b981)}
-
-/* B4 */
-.x3-ins-wrap{position:relative;overflow:hidden;border-radius:16px;padding:11px 12px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc,#10b981) 14%,rgba(255,255,255,.05)),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.11);cursor:pointer;min-height:54px;display:flex;align-items:center;gap:10px}
-.x3-ins-ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-size:18px;flex-shrink:0;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}
-.x3-ins-t{font-size:12px;font-weight:800;color:var(--txt,#fff);line-height:1.25}
-.x3-ins-s{font-size:10.5px;color:var(--mut,#9ca3af);margin-top:2px;line-height:1.25}
-.x3-ins-dots{display:flex;justify-content:center;gap:5px;margin-top:8px}
-.x3-ins-dot{width:5px;height:5px;border-radius:999px;background:rgba(255,255,255,.22);transition:all .25s ease}
-.x3-ins-dot.on{width:16px;background:var(--acc,#10b981)}
-
-/* B5 */
-.x3-pace-grid{display:grid;grid-template-columns:108px 1fr;gap:12px;align-items:center}
-.x3-gauge{position:relative;width:108px;height:78px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
-.x3-gauge svg{position:absolute;top:0;left:0;width:108px;height:78px;overflow:visible}
-.x3-g-val{font-size:18px;font-weight:900;color:var(--txt,#fff);line-height:1;font-variant-numeric:tabular-nums;margin-bottom:4px}
-.x3-g-lbl{font-size:9.5px;font-weight:700;color:var(--mut,#9ca3af);text-transform:uppercase;letter-spacing:.03em}
-.x3-p-stats{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.x3-p-box{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:7px 8px}
-.x3-p-l{font-size:9.5px;color:var(--mut,#9ca3af);font-weight:600}
-.x3-p-v{font-size:12px;font-weight:800;color:var(--txt,#fff);margin-top:2px;font-variant-numeric:tabular-nums}
-.x3-p-v.up{color:#34d399}.x3-p-v.dn{color:#fb7185}.x3-p-v.wn{color:#fbbf24}
-
-/* B6 */
-.x3-donut-grid{display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:center}
-.x3-donut-box{position:relative;width:112px;height:112px;display:grid;place-items:center}
-.x3-donut-box svg{width:112px;height:112px;transform:rotate(-90deg)}
-.x3-donut-mid{position:absolute;text-align:center;pointer-events:none}
-.x3-dm-v{font-size:14px;font-weight:900;color:var(--txt,#fff);font-variant-numeric:tabular-nums}
-.x3-dm-l{font-size:9px;color:var(--mut,#9ca3af);font-weight:600;margin-top:1px}
-.x3-dleg{display:flex;flex-direction:column;gap:5px}
-.x3-drow{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11px;padding:4px 7px;border-radius:9px;background:rgba(255,255,255,.035);cursor:pointer;transition:background .15s ease}
-.x3-drow:active{background:rgba(255,255,255,.1)}
-.x3-dl-l{display:flex;align-items:center;gap:6px;min-width:0;font-weight:700;color:var(--txt,#fff)}
-.x3-dl-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
-.x3-dl-nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.x3-dl-r{font-size:10.5px;color:var(--mut,#9ca3af);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
-
-/* B7 */
-.x3-cal-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:3px}
-.x3-cal-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,12px);grid-auto-columns:12px;gap:3.5px;width:max-content}
-.x3-cal-c{width:12px;height:12px;border-radius:3.5px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.04);cursor:pointer;transition:transform .12s ease}
-.x3-cal-c:active{transform:scale(1.25)}
-.x3-cal-c.l1{background:color-mix(in srgb,var(--acc,#10b981) 28%,rgba(255,255,255,.06))}
-.x3-cal-c.l2{background:color-mix(in srgb,var(--acc,#10b981) 52%,rgba(255,255,255,.06))}
-.x3-cal-c.l3{background:color-mix(in srgb,var(--acc,#10b981) 76%,rgba(255,255,255,.06))}
-.x3-cal-c.l4{background:var(--acc,#10b981);box-shadow:0 0 7px color-mix(in srgb,var(--acc,#10b981) 55%,transparent)}
-.x3-cal-c.sel{outline:1.5px solid #fff;outline-offset:1px}
-.x3-cal-info{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;font-size:10.5px;color:var(--mut,#9ca3af);font-weight:600}
-
-/* B8 */
-.x3-anom{margin:6px 0 10px;border-radius:16px;padding:10px 11px;background:rgba(251,113,133,.07);border:1px solid rgba(251,113,133,.24)}
-.x3-anom.ok{background:rgba(52,211,153,.06);border-color:rgba(52,211,153,.22)}
-.x3-anom-h{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:800;color:var(--txt,#fff);cursor:pointer}
-.x3-anom-list{display:flex;flex-direction:column;gap:5px;margin-top:8px}
-.x3-anom-it{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;padding:6px 8px;border-radius:10px;background:rgba(0,0,0,.22);color:var(--txt,#fff);cursor:pointer}
-.x3-anom-it:active{background:rgba(255,255,255,.1)}
-.x3-anom-tag{font-size:9.5px;font-weight:800;padding:2px 6px;border-radius:999px;flex-shrink:0}
-.x3-anom-tag.r{background:rgba(251,113,133,.22);color:#fda4af}
-.x3-anom-tag.y{background:rgba(251,191,36,.2);color:#fde68a}
-.x3-anom-tag.b{background:rgba(56,189,248,.2);color:#bae6fd}
-
-/* B9 */
-.x3-skins{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:4px;margin-bottom:10px}
-.x3-sk{border-radius:12px;padding:8px 5px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer;font-size:10px;font-weight:700;color:var(--txt,#fff)}
-.x3-sk.on{border-color:var(--acc,#10b981);background:color-mix(in srgb,var(--acc,#10b981) 14%,rgba(255,255,255,.04))}
-.x3-sk-dot{width:18px;height:18px;border-radius:50%;box-shadow:0 0 10px currentColor}
-.x3-ctrl-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-top:1px solid rgba(255,255,255,.07);font-size:11.5px;font-weight:700;color:var(--txt,#fff)}
-.x3-mini-seg{display:inline-flex;background:rgba(255,255,255,.06);border-radius:999px;padding:2px;gap:2px}
-.x3-mini-seg button{border:none;background:transparent;color:var(--mut,#9ca3af);font-size:10.5px;font-weight:700;padding:4px 8px;border-radius:999px;cursor:pointer}
-.x3-mini-seg button.on{background:var(--acc,#10b981);color:#04120d}
-.x3-rng{width:100%;accent-color:var(--acc,#10b981);margin:4px 0}
-
-/* B10 */
-.x3-fab-wrap{position:fixed;right:14px;bottom:calc(88px + env(safe-area-inset-bottom,0px));z-index:85;display:flex;flex-direction:column;align-items:flex-end;gap:8px;pointer-events:none}
-.x3-fab-menu{display:flex;flex-direction:column;align-items:flex-end;gap:7px;opacity:0;transform:translate3d(0,12px,0) scale(.92);pointer-events:none;transition:all .22s cubic-bezier(.22,1,.36,1)}
-.x3-fab-wrap.open .x3-fab-menu{opacity:1;transform:translate3d(0,0,0) scale(1);pointer-events:auto}
-.x3-fab-it{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(16,18,24,.92);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:#fff;font-size:12px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.42);cursor:pointer;white-space:nowrap}
-.x3-fab-it:active{transform:scale(.95)}
-.x3-fab-btn{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.24);background:linear-gradient(135deg,var(--acc,#10b981),color-mix(in srgb,var(--acc,#10b981) 60%,#0ea5e9));color:#04140e;box-shadow:0 10px 26px color-mix(in srgb,var(--acc,#10b981) 42%,rgba(0,0,0,.45));display:grid;place-items:center;font-size:22px;font-weight:900;cursor:pointer;pointer-events:auto;transition:transform .22s cubic-bezier(.22,1,.36,1)}
-.x3-fab-wrap.open .x3-fab-btn{transform:rotate(45deg)}
-.x3-fab-btn:active{transform:scale(.92)}
-
-/* B11 */
-.x3-back{position:fixed;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);z-index:160;opacity:0;transition:opacity .2s ease}
-.x3-back.open{opacity:1}
-.x3-sheet{position:fixed;left:0;right:0;bottom:0;max-height:84vh;overflow-y:auto;-webkit-overflow-scrolling:touch;z-index:165;background:rgba(14,17,24,.96);border-top:1px solid rgba(255,255,255,.16);border-radius:24px 24px 0 0;padding:10px 14px calc(18px + env(safe-area-inset-bottom,0px));transform:translate3d(0,104%,0);transition:transform .26s cubic-bezier(.22,1,.36,1);box-shadow:0 -18px 50px rgba(0,0,0,.55)}
-.x3-sheet.open{transform:translate3d(0,0,0)}
-.x3-modal{position:fixed;top:8vh;left:50%;transform:translate3d(-50%,-12px,0) scale(.96);width:calc(100% - 24px);max-width:460px;max-height:80vh;display:flex;flex-direction:column;z-index:165;background:rgba(14,17,24,.96);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:12px;opacity:0;transition:all .2s ease;box-shadow:0 24px 60px rgba(0,0,0,.62)}
-.x3-modal.open{opacity:1;transform:translate3d(-50%,0,0) scale(1)}
-.x3-handle{width:38px;height:4px;border-radius:999px;background:rgba(255,255,255,.22);margin:0 auto 10px}
-.x3-inp{width:100%;box-sizing:border-box;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:13px;padding:10px 12px;color:#fff;font-size:14px;font-weight:600;outline:none}
-.x3-inp:focus{border-color:var(--acc,#10b981)}
-.x3-ta{width:100%;box-sizing:border-box;min-height:145px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:10px 12px;color:#fff;font-size:12.5px;line-height:1.45;font-family:inherit;outline:none;resize:vertical}
-.x3-list{display:flex;flex-direction:column;gap:6px;overflow-y:auto;margin-top:9px;max-height:52vh}
-.x3-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 10px;border-radius:13px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);cursor:pointer;text-align:left}
-.x3-item:active{background:rgba(255,255,255,.1)}
-.x3-it-t{font-size:12px;font-weight:800;color:#fff;line-height:1.2}
-.x3-it-s{font-size:10.5px;color:var(--mut,#9ca3af);margin-top:2px}
-.x3-btn-p{width:100%;border:none;border-radius:14px;padding:11px;font-size:13px;font-weight:800;background:var(--acc,#10b981);color:#04140e;cursor:pointer;margin-top:10px}
-.x3-btn-p:active{transform:scale(.98)}
-.x3-btn-g{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:7px 10px;font-size:11px;font-weight:700;background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
-.x3-sim-row{margin-top:9px}
-.x3-sim-lbl{display:flex;justify-content:space-between;font-size:11.5px;font-weight:700;color:var(--mut,#9ca3af)}
-.x3-sim-lbl b{color:#fff;font-variant-numeric:tabular-nums}
-.x3-sim-res{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:11px;padding:10px;border-radius:15px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc,#10b981) 14%,rgba(255,255,255,.04)),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);text-align:center}
-.x3-fx-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-.x3-fx-box{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:13px;padding:8px 9px}
-.x3-fx-box label{display:flex;justify-content:space-between;font-size:10px;font-weight:700;color:var(--mut,#9ca3af);margin-bottom:4px}
-.x3-fx-box input{width:100%;box-sizing:border-box;background:transparent;border:none;color:#fff;font-size:16px;font-weight:800;outline:none;font-variant-numeric:tabular-nums}
-.x3-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.x3-tag{padding:5px 9px;border-radius:999px;font-size:11px;font-weight:700;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.11);color:var(--mut,#9ca3af);cursor:pointer}
-.x3-tag.on{background:var(--acc,#10b981);color:#04140e;border-color:transparent}
-.x3-note{display:flex;align-items:flex-start;gap:8px;padding:9px 10px;border-radius:13px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09)}
-.x3-note.done{opacity:.5;text-decoration:line-through}
-.x3-badge{display:inline-block;padding:2px 6px;border-radius:999px;font-size:9.5px;font-weight:800;background:color-mix(in srgb,var(--acc,#10b981) 18%,rgba(255,255,255,.06));color:var(--acc,#10b981)}
-.x3-badge.vip{background:rgba(251,191,36,.18);color:#fde68a}
-.x3-badge.slp{background:rgba(148,163,184,.18);color:#cbd5e1}
-.x3-badge.new{background:rgba(56,189,248,.18);color:#bae6fd}
-/* X3_CSS_END */
 
 
+
+
+/* X4_CSS_START */
+:root{
+  --x4-rad:22px;
+  --x4-blur:26px;
+  --x4-glass-a:.72;
+  --x4-sys-acc:#0A84FF;
+  --x4-bg:#000000;
+  --x4-surf:rgba(28,28,30,.78);
+  --x4-surf2:rgba(44,44,46,.76);
+  --x4-sep:rgba(84,84,88,.48);
+  --x4-fg:#FFFFFF;
+  --x4-fg2:rgba(235,235,245,.66);
+  --x4-fg3:rgba(235,235,245,.42);
+  --x4-spec:rgba(255,255,255,.16);
+}
+
+/* Native iOS Typography & Tactile Feel */
+html,body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",system-ui,sans-serif !important;
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+  letter-spacing:-0.011em;
+}
+html.x4-fs-sm{font-size:14.5px}
+html.x4-fs-lg{font-size:16.8px}
+#xConfetti{display:none !important}
+body.x4-hide-game #xHallCard{display:none !important}
+body.x4-compact .card,body.x4-compact .pro-card,body.x4-compact .x4-card{padding:11px 12px !important;margin-top:8px !important}
+
+/* Wallpapers */
+body.x4-wp-clean .x-aurora,body.x4-wp-clean #snow{opacity:0 !important;display:none !important}
+body.x4-wp-matte .x-aurora{opacity:0 !important}
+body.x4-wp-mesh .x-aurora{opacity:.48 !important;filter:saturate(130%)}
+body.x4-wp-aurora .x-aurora{opacity:.78 !important}
+body.x4-wp-clean.ios-dark,body.x4-wp-clean.ios-oled{background:#000000 !important}
+body.x4-wp-clean.ios-light{background:#F2F2F7 !important}
+body.x4-wp-clean.ios-titanium{background:#121110 !important}
+body.x4-wp-mesh.ios-light{background:radial-gradient(120% 60% at 10% -5%,color-mix(in srgb,var(--acc,#0A84FF) 16%,#F2F2F7),transparent 65%),radial-gradient(90% 50% at 95% 15%,rgba(175,82,222,.11),transparent 60%),#F2F2F7 !important}
+body.x4-wp-mesh.ios-dark,body.x4-wp-mesh.ios-oled{background:radial-gradient(120% 60% at 12% -6%,color-mix(in srgb,var(--acc,#0A84FF) 22%,#000000),transparent 62%),radial-gradient(90% 55% at 92% 18%,rgba(94,92,230,.15),transparent 60%),#000000 !important}
+body.x4-wp-mesh.ios-titanium{background:radial-gradient(120% 60% at 12% -6%,rgba(214,207,194,.16),transparent 60%),radial-gradient(90% 50% at 95% 22%,color-mix(in srgb,var(--acc,#0A84FF) 15%,transparent),transparent 62%),#121110 !important}
+
+/* Mode palettes */
+body.ios-oled{--x4-bg:#000000;--x4-surf:rgba(12,12,14,.84);--x4-surf2:rgba(24,24,28,.86);--x4-sep:rgba(84,84,88,.42);--x4-fg:#FFFFFF;--x4-fg2:rgba(235,235,245,.66);--x4-fg3:rgba(235,235,245,.40);--x4-spec:rgba(255,255,255,.14);background:#000 !important;color:#FFF !important}
+body.ios-dark{--x4-bg:#000000;--x4-surf:rgba(28,28,30,.78);--x4-surf2:rgba(44,44,46,.76);--x4-sep:rgba(84,84,88,.48);--x4-fg:#FFFFFF;--x4-fg2:rgba(235,235,245,.66);--x4-fg3:rgba(235,235,245,.42);--x4-spec:rgba(255,255,255,.16);background:#000 !important;color:#FFF !important}
+body.ios-titanium{--x4-bg:#121110;--x4-surf:rgba(34,32,29,.82);--x4-surf2:rgba(48,45,41,.82);--x4-sep:rgba(166,158,144,.28);--x4-fg:#F5F2EB;--x4-fg2:rgba(229,222,209,.68);--x4-fg3:rgba(229,222,209,.44);--x4-spec:rgba(255,248,235,.15);background:#121110 !important;color:#F5F2EB !important}
+body.ios-light{--x4-bg:#F2F2F7;--x4-surf:rgba(255,255,255,.88);--x4-surf2:rgba(242,242,247,.94);--x4-sep:rgba(60,60,67,.16);--x4-fg:#000000;--x4-fg2:rgba(60,60,67,.72);--x4-fg3:rgba(60,60,67,.48);--x4-spec:rgba(255,255,255,.95);--txt:#000000;--text:#000000;--fg:#000000;--mut:#6C6C70;--muted:#6C6C70;--dim:#8E8E93;--bg:#F2F2F7;--card:#FFFFFF;--brd:rgba(60,60,67,.14);--line:rgba(60,60,67,.14);background:#F2F2F7 !important;color:#000000 !important}
+
+/* Apply iOS radii, specular edge & blur globally */
+.card,.pro-card,.glist,.x4-card,.x2-vip,.x2-rep,.x4-dock-btn{
+  border-radius:var(--x4-rad) !important;
+  backdrop-filter:saturate(180%) blur(var(--x4-blur)) !important;
+  -webkit-backdrop-filter:saturate(180%) blur(var(--x4-blur)) !important;
+}
+body.x4-glass-edge .card,body.x4-glass-edge .pro-card,body.x4-glass-edge .glist,body.x4-glass-edge .x4-card,body.x4-glass-edge .x2-vip,body.x4-glass-edge .x2-rep{
+  box-shadow:inset 0 0.5px 0 var(--x4-spec),inset 0 -0.5px 0 rgba(255,255,255,.04),0 6px 24px rgba(0,0,0,.16) !important;
+}
+body.ios-light.x4-glass-edge .card,body.ios-light.x4-glass-edge .pro-card,body.ios-light.x4-glass-edge .glist,body.ios-light.x4-glass-edge .x4-card,body.ios-light.x4-glass-edge .x2-vip,body.ios-light.x4-glass-edge .x2-rep{
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 2px 14px rgba(0,0,0,.055) !important;
+}
+body.x4-hairline .card,body.x4-hairline .pro-card,body.x4-hairline .glist,body.x4-hairline .x4-card,body.x4-hairline .x2-vip,body.x4-hairline .x2-rep{
+  border-width:0.5px !important;
+  border-color:var(--x4-sep) !important;
+}
+
+/* Native iOS surface mapping */
+body.ios-dark .card,body.ios-dark .pro-card,body.ios-dark .glist,
+body.ios-oled .card,body.ios-oled .pro-card,body.ios-oled .glist,
+body.ios-titanium .card,body.ios-titanium .pro-card,body.ios-titanium .glist{
+  background:var(--x4-surf) !important;
+}
+body.ios-light .card,body.ios-light .pro-card,body.ios-light .glist,
+body.ios-light .x2-vip,body.ios-light .x2-rep,body.ios-light .x4-card{
+  background:var(--x4-surf) !important;
+  color:#000 !important;
+}
+body.ios-light .card.hero{
+  background:linear-gradient(155deg,rgba(255,255,255,.96),color-mix(in srgb,var(--acc,#0A84FF) 8%,#FFFFFF)) !important;
+}
+body.ios-light .kcard,body.ios-light .x-pchip,body.ios-light .x2-stat,body.ios-light .x2-vc,
+body.ios-light .x-ach,body.ios-light .pro-gbox,body.ios-light .pro-strip-box,body.ios-light .x4-tile,
+body.ios-light .x4-dock-btn,body.ios-light .x4-row{
+  background:rgba(242,242,247,.88) !important;
+  border-color:rgba(60,60,67,.12) !important;
+  color:#000 !important;
+}
+body.ios-light .hdr{
+  background:rgba(242,242,247,.78) !important;
+  border-bottom:0.5px solid rgba(60,60,67,.16) !important;
+  backdrop-filter:saturate(180%) blur(24px) !important;
+  -webkit-backdrop-filter:saturate(180%) blur(24px) !important;
+}
+body.ios-light .bnav{
+  background:rgba(255,255,255,.78) !important;
+  border-color:rgba(60,60,67,.16) !important;
+  box-shadow:0 8px 30px rgba(0,0,0,.1) !important;
+}
+body.ios-light .seg,body.ios-light .utabs,body.ios-light .x4-seg{
+  background:rgba(118,118,128,.12) !important;
+}
+body.ios-light .fchip,body.ios-light .icon-chip,body.ios-light .chip-btn,body.ios-light .pro-pill,body.ios-light .x4-pill,body.ios-light .bal-pill{
+  background:rgba(255,255,255,.88) !important;
+  border-color:rgba(60,60,67,.14) !important;
+  color:#000 !important;
+}
+body.ios-light .fchip.on,body.ios-light .x4-pill.on,body.ios-light .x4-chip.on{
+  background:var(--acc,#0A84FF) !important;
+  color:#FFF !important;
+  border-color:transparent !important;
+}
+body.ios-light .pro-sheet,body.ios-light .pro-modal,body.ios-light .x4-sheet{
+  background:rgba(242,242,247,.97) !important;
+  border-color:rgba(60,60,67,.16) !important;
+  color:#000 !important;
+}
+body.ios-light .x4-grp{background:#FFFFFF !important;border-color:rgba(60,60,67,.12) !important}
+body.ios-light .x4-inp,body.ios-light .x-inp,body.ios-light .x4-ta,body.ios-light #ordSearch,body.ios-light .din{
+  background:rgba(118,118,128,.10) !important;
+  color:#000 !important;
+  border-color:rgba(60,60,67,.12) !important;
+}
+body.ios-light .grow,body.ios-light .x4-grow{border-color:rgba(60,60,67,.12) !important}
+body.ios-light .gl-t,body.ios-light .hero-name,body.ios-light .kval,body.ios-light .pro-ht,
+body.ios-light .pro-gv,body.ios-light .x-pv,body.ios-light .x2-sv,body.ios-light .x2-vn,
+body.ios-light .x2-score,body.ios-light .x-ach-t,body.ios-light .x-wd-head,
+body.ios-light .hb-val,body.ios-light .hb-sub-v,body.ios-light .p-name,
+body.ios-light .bez-v,body.ios-light .bal-val,body.ios-light .dtxt,body.ios-light .x4-title,
+body.ios-light .x4-gt,body.ios-light .x4-pv,body.ios-light .x4-tv,body.ios-light .x4-row-t,
+body.ios-light .bnav button,body.ios-light .utab,body.ios-light .seg button,
+body.ios-light .ord,body.ios-light .rev,body.ios-light .brand-t,body.ios-light .x4-dtxt{
+  color:#000 !important;
+}
+body.ios-light .gl-s,body.ios-light .ksub,body.ios-light .klbl,body.ios-light .x-pl,
+body.ios-light .x2-sl,body.ios-light .x2-vcnt,body.ios-light .x2-sub,body.ios-light .x4-gs,
+body.ios-light .x4-row-s,body.ios-light .x4-tl,body.ios-light .hb-sub-l,body.ios-light .brand-s,
+body.ios-light .hero-hi,body.ios-light .bez-s,body.ios-light .ch-meta,body.ios-light .x4-muted{
+  color:rgba(60,60,67,.68) !important;
+}
+body.ios-light .sw:not(.on){background:rgba(120,120,128,.28) !important}
+body.ios-light .pro-handle,body.ios-light .x4-grab{background:rgba(60,60,67,.28) !important}
+body.ios-light .x4-home-ind{background:rgba(0,0,0,.35) !important}
+body.ios-light .x4-btn-g{background:rgba(118,118,128,.12) !important;color:#000 !important;border-color:transparent !important}
+body.ios-light .pro-bar-wrap{background:rgba(118,118,128,.16) !important}
+
+/* Authentic iOS Switches */
+.sw{
+  width:51px !important;height:31px !important;border-radius:999px !important;
+  transition:background .25s cubic-bezier(.32,.72,0,1) !important;
+  position:relative !important;flex-shrink:0 !important;
+}
+.sw.on{background:var(--acc,#30D158) !important}
+.sw::after{
+  width:27px !important;height:27px !important;top:2px !important;left:2px !important;
+  border-radius:50% !important;background:#FFF !important;
+  box-shadow:0 3px 8px rgba(0,0,0,.18),0 3px 1px rgba(0,0,0,.06) !important;
+  transition:transform .28s cubic-bezier(.32,1.25,.5,1) !important;
+}
+.sw.on::after{transform:translateX(20px) !important}
+
+/* Compact Header fit */
+.hdr-r{gap:5px !important}
+.hdr-r .icon-chip{width:32px !important;height:32px !important}
+.hdr.x4-scrolled{
+  backdrop-filter:saturate(180%) blur(28px) !important;
+  -webkit-backdrop-filter:saturate(180%) blur(28px) !important;
+  border-bottom:0.5px solid var(--x4-sep) !important;
+}
+
+/* Dynamic Island */
+body.x4-has-island .app{padding-top:34px !important}
+.x4-island{
+  position:fixed;top:max(6px,env(safe-area-inset-top,6px));left:50%;
+  transform:translateX(-50%);z-index:205;
+  background:#000000;color:#FFFFFF;
+  border:0.5px solid rgba(255,255,255,.14);
+  box-shadow:0 10px 30px rgba(0,0,0,.5);
+  border-radius:999px;
+  min-width:136px;max-width:calc(100vw - 24px);
+  height:29px;padding:0 12px;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  cursor:pointer;overflow:hidden;
+  transition:all .36s cubic-bezier(.22,1.22,.36,1);
+  user-select:none;
+}
+.x4-island.hide{display:none !important}
+.x4-island.exp{
+  width:min(388px,calc(100vw - 18px));height:auto;min-height:112px;
+  border-radius:28px;padding:12px 14px 13px;
+  flex-direction:column;align-items:stretch;gap:10px;
+}
+.x4-isl-dot{width:7px;height:7px;border-radius:50%;background:#30D158;box-shadow:0 0 8px #30D158;flex-shrink:0}
+.x4-isl-dot.warn{background:#FF9F0A;box-shadow:0 0 8px #FF9F0A}
+.x4-isl-dot.bad{background:#FF453A;box-shadow:0 0 8px #FF453A}
+.x4-isl-mini{display:flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.x4-island.exp .x4-isl-mini{display:none}
+.x4-isl-full{display:none;flex-direction:column;gap:9px;width:100%}
+.x4-island.exp .x4-isl-full{display:flex}
+.x4-isl-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.x4-isl-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}
+.x4-isl-kb{background:rgba(255,255,255,.08);border-radius:12px;padding:6px 4px}
+.x4-isl-kl{font-size:9.5px;color:rgba(235,235,245,.58);font-weight:600}
+.x4-isl-kv{font-size:12.5px;font-weight:800;margin-top:2px;font-variant-numeric:tabular-nums}
+.x4-isl-acts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.x4-isl-ab{background:rgba(255,255,255,.11);border:none;border-radius:12px;color:#FFF;font-size:10px;font-weight:700;padding:7px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.x4-isl-ab:active{transform:scale(.94);background:rgba(255,255,255,.2)}
+
+/* Home Indicator */
+.x4-home-ind{
+  position:fixed;bottom:5px;left:50%;transform:translateX(-50%);
+  width:132px;height:4.5px;border-radius:999px;
+  background:rgba(255,255,255,.32);z-index:120;pointer-events:none;
+}
+.x4-home-ind.hide{display:none !important}
+
+/* Practical Action Dock (Home) */
+.x4-dock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:11px}
+.x4-dock-btn{
+  background:var(--x4-surf);border:0.5px solid var(--x4-sep);
+  border-radius:18px;padding:10px 5px 9px;
+  display:flex;flex-direction:column;align-items:center;gap:5px;
+  cursor:pointer;position:relative;color:var(--x4-fg);
+  transition:transform .16s cubic-bezier(.32,.72,0,1),background .2s ease;
+}
+.x4-dock-btn:active{transform:scale(.93)}
+.x4-dock-ic{
+  width:34px;height:34px;border-radius:11px;display:grid;place-items:center;
+  font-size:17px;color:#FFF;
+}
+.x4-dock-ic.c1{background:linear-gradient(145deg,#30D158,#00A854)}
+.x4-dock-ic.c2{background:linear-gradient(145deg,#0A84FF,#0055D4)}
+.x4-dock-ic.c3{background:linear-gradient(145deg,#FF9F0A,#E06B00)}
+.x4-dock-ic.c4{background:linear-gradient(145deg,#8E8E93,#48484A)}
+.x4-dtxt{font-size:10.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.x4-badge-dot{
+  position:absolute;top:5px;right:7px;min-width:16px;height:16px;padding:0 4px;
+  border-radius:999px;background:#FF453A;color:#FFF;font-size:9.5px;font-weight:800;
+  display:grid;place-items:center;font-variant-numeric:tabular-nums;
+}
+
+/* Orders Quick Game & Sort Strip */
+.x4-qstrip{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:2px 0 8px;scrollbar-width:none}
+.x4-qstrip::-webkit-scrollbar{display:none}
+.x4-chip{
+  flex-shrink:0;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:700;
+  background:rgba(120,120,128,.16);border:0.5px solid var(--x4-sep);
+  color:var(--x4-fg);cursor:pointer;white-space:nowrap;
+  transition:transform .12s ease,background .18s ease;
+}
+.x4-chip:active{transform:scale(.95)}
+.x4-chip.on{background:var(--acc,#0A84FF);color:#FFF;border-color:transparent}
+
+/* iOS Sheets & Grouped Lists */
+.x4-back{position:fixed;inset:0;background:rgba(0,0,0,.46);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:210;opacity:0;transition:opacity .22s ease}
+.x4-back.open{opacity:1}
+.x4-back.hi{z-index:224}
+.x4-sheet{
+  position:fixed;left:0;right:0;bottom:0;z-index:215;
+  max-height:88vh;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  background:#1C1C1E;color:#FFF;
+  border-top:0.5px solid rgba(255,255,255,.16);
+  border-radius:30px 30px 0 0;
+  padding:8px 14px calc(22px + env(safe-area-inset-bottom,0px));
+  transform:translate3d(0,104%,0);
+  transition:transform .32s cubic-bezier(.24,1,.36,1);
+  box-shadow:0 -18px 50px rgba(0,0,0,.48);
+}
+.x4-sheet.hi{z-index:230}
+.x4-sheet.open{transform:translate3d(0,0,0)}
+.x4-sheet.dragging{transition:none !important}
+.x4-grab{width:38px;height:5px;border-radius:999px;background:rgba(235,235,245,.28);margin:0 auto 10px;touch-action:none}
+.x4-sh-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:11px;touch-action:none}
+.x4-title{font-size:17px;font-weight:800;letter-spacing:-0.02em;color:var(--x4-fg)}
+.x4-pill{padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:700;background:rgba(120,120,128,.22);border:0.5px solid var(--x4-sep);color:var(--x4-fg);cursor:pointer;white-space:nowrap}
+.x4-pill:active{transform:scale(.95)}
+.x4-pill.acc{background:var(--acc,#0A84FF);color:#FFF;border-color:transparent}
+
+.x4-seg{display:flex;background:rgba(118,118,128,.22);border-radius:10px;padding:2.5px;gap:2px;margin-bottom:10px}
+.x4-seg button{flex:1;border:none;background:transparent;color:var(--x4-fg2);font-size:12px;font-weight:700;padding:6px 4px;border-radius:8px;cursor:pointer;transition:all .2s ease}
+.x4-seg button.on{background:rgba(255,255,255,.18);color:#FFF;box-shadow:0 2px 6px rgba(0,0,0,.22)}
+body.ios-light .x4-seg button{color:rgba(60,60,67,.78)}
+body.ios-light .x4-seg button.on{background:#FFF;color:#000;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+
+.x4-grp{background:rgba(44,44,46,.72);border-radius:16px;overflow:hidden;border:0.5px solid var(--x4-sep);margin-bottom:12px}
+.x4-grow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-bottom:0.5px solid var(--x4-sep);min-height:44px;box-sizing:border-box}
+.x4-grow:last-child{border-bottom:none}
+.x4-gt{font-size:13.5px;font-weight:600;color:var(--x4-fg);line-height:1.2}
+.x4-gs{font-size:11px;color:var(--x4-fg2);margin-top:2px;line-height:1.25}
+.x4-sec-lbl{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--x4-fg2);padding:0 6px;margin:10px 0 6px}
+
+.x4-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:10px}
+.x4-tile{background:rgba(120,120,128,.16);border:0.5px solid var(--x4-sep);border-radius:14px;padding:8px 9px}
+.x4-tl{font-size:10px;color:var(--x4-fg2);font-weight:600}
+.x4-tv{font-size:13.5px;font-weight:800;color:var(--x4-fg);margin-top:2px;font-variant-numeric:tabular-nums}
+.x4-tv.g{color:#30D158}.x4-tv.r{color:#FF453A}.x4-tv.y{color:#FF9F0A}
+
+.x4-inp{width:100%;box-sizing:border-box;background:rgba(118,118,128,.18);border:0.5px solid var(--x4-sep);border-radius:12px;padding:9px 11px;color:var(--x4-fg);font-size:14px;font-weight:600;outline:none;font-family:inherit}
+.x4-inp:focus{border-color:var(--acc,#0A84FF)}
+.x4-ta{width:100%;box-sizing:border-box;min-height:84px;background:rgba(118,118,128,.18);border:0.5px solid var(--x4-sep);border-radius:12px;padding:9px 11px;color:var(--x4-fg);font-size:13px;font-family:inherit;outline:none;resize:vertical}
+
+.x4-list{display:flex;flex-direction:column;gap:7px;margin-top:8px}
+.x4-row{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 11px;border-radius:14px;background:rgba(120,120,128,.14);
+  border:0.5px solid var(--x4-sep);cursor:pointer;text-align:left;
+}
+.x4-row:active{transform:scale(.98)}
+.x4-row-t{font-size:12.5px;font-weight:700;color:var(--x4-fg);line-height:1.25}
+.x4-row-s{font-size:10.5px;color:var(--x4-fg2);margin-top:2px;font-variant-numeric:tabular-nums}
+.x4-pv{font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.x4-pv.g{color:#30D158}.x4-pv.r{color:#FF453A}.x4-pv.y{color:#FF9F0A}
+.x4-tag{display:inline-block;padding:2px 6px;border-radius:999px;font-size:9.5px;font-weight:800}
+.x4-tag.r{background:rgba(255,69,58,.18);color:#FF6961}
+.x4-tag.y{background:rgba(255,159,10,.18);color:#FFB340}
+.x4-tag.g{background:rgba(48,209,88,.18);color:#30D158}
+.x4-tag.b{background:rgba(10,132,255,.18);color:#409CFF}
+
+.x4-btn-p{width:100%;border:none;border-radius:14px;padding:12px;font-size:14px;font-weight:700;background:var(--acc,#0A84FF);color:#FFF;cursor:pointer}
+.x4-btn-p:active{transform:scale(.98);opacity:.9}
+.x4-btn-g{border:0.5px solid var(--x4-sep);border-radius:12px;padding:9px 12px;font-size:12.5px;font-weight:700;background:rgba(120,120,128,.2);color:var(--x4-fg);cursor:pointer}
+.x4-btn-g:active{transform:scale(.97)}
+.x4-muted{font-size:11px;color:var(--x4-fg2);line-height:1.35}
+.x4-rng{width:100%;accent-color:var(--acc,#0A84FF)}
+
+/* Mini iPhone Mode Cards */
+.x4-modes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.x4-mcard{border:1.5px solid transparent;border-radius:16px;padding:8px 4px;background:rgba(120,120,128,.14);display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer}
+.x4-mcard.on{border-color:var(--acc,#0A84FF);background:color-mix(in srgb,var(--acc,#0A84FF) 14%,rgba(120,120,128,.12))}
+.x4-phone{width:38px;height:62px;border-radius:10px;border:1.5px solid rgba(142,142,147,.5);padding:4px 3px;box-sizing:border-box;display:flex;flex-direction:column;gap:3px;position:relative;overflow:hidden}
+.x4-phone i{display:block;height:8px;border-radius:3px}
+.x4-phone b{position:absolute;top:2px;left:50%;transform:translateX(-50%);width:12px;height:3px;border-radius:999px;background:#000}
+.x4-phone.m-dark{background:#000}.x4-phone.m-dark i{background:#2C2C2E}
+.x4-phone.m-light{background:#F2F2F7}.x4-phone.m-light i{background:#FFF;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.x4-phone.m-titanium{background:#121110}.x4-phone.m-titanium i{background:#302D29}
+.x4-phone.m-oled{background:#000}.x4-phone.m-oled i{background:#141418;border:0.5px solid rgba(255,255,255,.12)}
+.x4-mlbl{font-size:10.5px;font-weight:700;color:var(--x4-fg)}
+
+.x4-colors{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;padding:6px 4px}
+.x4-col{aspect-ratio:1;border-radius:50%;border:2px solid transparent;cursor:pointer;box-shadow:inset 0 1px 2px rgba(255,255,255,.35)}
+.x4-col.on{border-color:var(--x4-fg);transform:scale(1.12)}
+
+/* Order Sheet Actions Injection */
+.x4-ord-acts{margin-top:12px;border-top:0.5px solid var(--x4-sep);padding-top:10px}
+.x4-act-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:7px}
+.x4-act-b{
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  padding:9px 8px;border-radius:12px;border:0.5px solid var(--x4-sep);
+  background:rgba(120,120,128,.16);color:var(--x4-fg);font-size:11.5px;font-weight:700;cursor:pointer;
+}
+.x4-act-b.pri{background:var(--acc,#0A84FF);color:#FFF;border-color:transparent}
+.x4-act-b:active{transform:scale(.96)}
+
+/* Order Quick Dupe Box */
+.x4-dupe-box{border-radius:14px;padding:9px 11px;background:rgba(255,159,10,.1);border:0.5px solid rgba(255,159,10,.3);margin-bottom:9px;font-size:11.5px}
+/* X4_CSS_END */
 
 </style>
 </head>
@@ -1400,7 +1614,7 @@ body.pro-amoled .x3-card,body.amoled .x3-card{background:rgba(12,12,16,.88);bord
       </div>
     </div>
     <div class="hdr-r">
-      <!-- PRO_PRIV_START --><button class="icon-chip" id="bPriv" type="button" title="Скрыть суммы" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex-shrink:0"><svg id="privIc" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button><!-- PRO_PRIV_END --><!-- X_HDR_START --><button class="icon-chip" id="bXCalc" type="button" title="Калькулятор маржи" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex-shrink:0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="3"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/><line x1="8" y1="19" x2="12" y2="19"/></svg></button><!-- X_HDR_END --><!-- X3_HDR_START --><button class="icon-chip" id="bX3Spot" type="button" title="Поиск" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex-shrink:0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><!-- X3_HDR_END --><button class="bal-pill" id="hdrBalBtn" type="button" title="Баланс">
+      <!-- PRO_PRIV_START --><button class="icon-chip" id="bPriv" type="button" title="Скрыть суммы" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex-shrink:0"><svg id="privIc" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button><!-- PRO_PRIV_END --><!-- X_HDR_START --><button class="icon-chip" id="bXCalc" type="button" title="Калькулятор маржи" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex-shrink:0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="3"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/><line x1="8" y1="19" x2="12" y2="19"/></svg></button><!-- X_HDR_END --><!-- X4_HDR_START --><button class="icon-chip" id="bX4Ios" type="button" title="Оформление iPhone" style="width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex-shrink:0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="9" cy="7" r="2.4" fill="currentColor"/><circle cx="15" cy="17" r="2.4" fill="currentColor"/></svg></button><!-- X4_HDR_END --><button class="bal-pill" id="hdrBalBtn" type="button" title="Баланс">
         <span class="bal-ic">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><path d="M16 13h2"/></svg>
         </span>
@@ -1614,9 +1828,11 @@ body.pro-amoled .x3-card,body.amoled .x3-card{background:rgba(12,12,16,.88);bord
 <div id="x2OrdBar" class="x2-bar hide"></div>
 <div id="x2VipBox" class="x2-vip hide"></div>
 <!-- X2_ORD_END -->
-<!-- X3_ORD_START -->
-<div id="x3AnomBox" class="x3-anom hide"></div>
-<!-- X3_ORD_END -->
+
+<!-- X4_ORD_START -->
+<div id="x4GameStrip" class="x4-qstrip"></div>
+<div id="x4SortStrip" class="x4-qstrip" style="padding-top:0;padding-bottom:6px"></div>
+<!-- X4_ORD_END -->
 <div id="oL"></div>
   </section>
 
@@ -1765,6 +1981,26 @@ body.pro-amoled .x3-card,body.amoled .x3-card{background:rgba(12,12,16,.88);bord
   </div>
 </div>
 <!-- PRO_PROF_END -->
+<!-- X4_PROF_START -->
+<div class="glist" style="margin-top:10px;margin-bottom:10px">
+  <div class="grow" id="rowX4Price" style="cursor:pointer">
+    <div class="gl-l"><span class="gl-ic">💰</span><div><div class="gl-t">Прайс, закупки и маржа</div><div class="gl-s">Аудит всех товаров, комиссия, /cost</div></div></div>
+    <span class="pro-pill" id="x4ProfMissC">Открыть</span>
+  </div>
+  <div class="grow" id="rowX4Cap" style="cursor:pointer">
+    <div class="gl-l"><span class="gl-ic">📦</span><div><div class="gl-t">Оборот и план закупки</div><div class="gl-s">Потребность в ₽ и USDT по играм</div></div></div>
+    <span class="pro-pill">Открыть</span>
+  </div>
+  <div class="grow" id="rowX4Tpl" style="cursor:pointer">
+    <div class="gl-l"><span class="gl-ic">💬</span><div><div class="gl-t">Шаблоны ответов</div><div class="gl-s">Выдача, отзывы, возвраты, споры</div></div></div>
+    <span class="pro-pill">Открыть</span>
+  </div>
+  <div class="grow" id="rowX4Ios" style="cursor:pointer">
+    <div class="gl-l"><span class="gl-ic">📱</span><div><div class="gl-t">Оформление iPhone</div><div class="gl-s">Темы iOS, стекло, цвета, Dynamic Island</div></div></div>
+    <span class="pro-pill">Настроить</span>
+  </div>
+</div>
+<!-- X4_PROF_END -->
 <!-- X2_PROF_START -->
 <div class="glist" style="margin-top:10px;margin-bottom:10px">
   <div class="grow">
@@ -1777,42 +2013,7 @@ body.pro-amoled .x3-card,body.amoled .x3-card{background:rgba(12,12,16,.88);bord
   </div>
 </div>
 <!-- X2_PROF_END -->
-<!-- X3_PROF_START -->
-<div class="x3-card" id="x3StudioCard">
-  <div class="x3-h">
-    <div class="x3-ht"><span class="x3-dot"></span>Студия интерфейса</div>
-    <button class="x3-pill acc" id="bX3Zen" type="button">Фокус</button>
-  </div>
-  <div class="x3-skins" id="x3SkinGrid"></div>
-  <div class="x3-ctrl-row">
-    <span>Плотность карточек</span>
-    <div class="x3-mini-seg" id="x3DensSeg">
-      <button type="button" data-d="std" class="on">Норм</button>
-      <button type="button" data-d="cmp">Компакт</button>
-    </div>
-  </div>
-  <div class="x3-ctrl-row">
-    <span>Размер шрифта</span>
-    <div class="x3-mini-seg" id="x3FsSeg">
-      <button type="button" data-f="sm">S</button>
-      <button type="button" data-f="md" class="on">M</button>
-      <button type="button" data-f="lg">L</button>
-    </div>
-  </div>
-  <div class="x3-ctrl-row" style="flex-direction:column;align-items:stretch;gap:3px">
-    <div style="display:flex;justify-content:space-between"><span>Свечение фона</span><span id="x3GlowVal" style="color:var(--mut,#9ca3af)">75%</span></div>
-    <input class="x3-rng" id="x3GlowRng" type="range" min="0" max="100" value="75">
-  </div>
-  <div class="x3-ctrl-row">
-    <span>Минимум анимаций</span>
-    <button class="sw" id="swX3Motion" type="button" aria-label="Анимации"></button>
-  </div>
-  <div class="x3-ctrl-row">
-    <span>Резервная копия настроек</span>
-    <button class="x3-pill" id="bX3BackupCfg" type="button">Копировать JSON</button>
-  </div>
-</div>
-<!-- X3_PROF_END -->
+
 <!-- X_PROF_START -->
 <div class="card pro-card x-hall-card" id="xHallCard">
   <div class="pro-h" style="margin-bottom:8px">
@@ -1835,118 +2036,207 @@ body.pro-amoled .x3-card,body.amoled .x3-card{background:rgba(12,12,16,.88);bord
 </div>
 
 <!-- PRO_MODALS_START -->
-<!-- X3_MODALS_START -->
-<div id="x3ScrollRail"></div>
-
-<div id="x3FabWrap" class="x3-fab-wrap">
-  <div class="x3-fab-menu" id="x3FabMenu">
-    <button type="button" class="x3-fab-it" data-x3a="spot">🔎 Быстрый поиск</button>
-    <button type="button" class="x3-fab-it" data-x3a="sim">🎛️ Симулятор цели</button>
-    <button type="button" class="x3-fab-it" data-x3a="crm">👥 База клиентов</button>
-    <button type="button" class="x3-fab-it" data-x3a="rep">📝 Сводка дня</button>
-    <button type="button" class="x3-fab-it" data-x3a="fx">💱 Курсы и наценка</button>
-    <button type="button" class="x3-fab-it" data-x3a="notes">📌 Заметки <span id="x3NoteCnt" class="x3-badge">0</span></button>
-  </div>
-  <button type="button" id="x3FabBtn" class="x3-fab-btn" aria-label="Меню">+</button>
-</div>
-
-<div id="x3Back" class="x3-back hide"></div>
-
-<div id="x3SpotModal" class="x3-modal hide" role="dialog" aria-label="Spotlight">
-  <div class="x3-h" style="margin-bottom:6px">
-    <div class="x3-ht"><span class="x3-dot"></span>Spotlight</div>
-    <button class="x3-pill" data-x3close="1" type="button">✕</button>
-  </div>
-  <input class="x3-inp" id="x3SpotIn" type="search" placeholder="Товар, ник, отзыв или команда…" autocomplete="off">
-  <div class="x3-list" id="x3SpotList"></div>
-</div>
-
-<div id="x3SimSheet" class="x3-sheet hide" role="dialog" aria-label="Sim">
-  <div class="x3-handle"></div>
-  <div class="x3-h"><div class="x3-ht"><span class="x3-dot"></span>Симулятор «Что если?»</div><button class="x3-pill" data-x3close="1" type="button">✕</button></div>
-  <div class="x3-sim-row"><div class="x3-sim-lbl"><span>Заказов в день</span><b id="x3sOrdV">12</b></div><input class="x3-rng" id="x3sOrd" type="range" min="1" max="60" value="12"></div>
-  <div class="x3-sim-row"><div class="x3-sim-lbl"><span>Средний чек</span><b id="x3sChkV">450 ₽</b></div><input class="x3-rng" id="x3sChk" type="range" min="50" max="3000" step="25" value="450"></div>
-  <div class="x3-sim-row"><div class="x3-sim-lbl"><span>Средняя маржа</span><b id="x3sMarV">28%</b></div><input class="x3-rng" id="x3sMar" type="range" min="5" max="75" value="28"></div>
-  <div class="x3-sim-row"><div class="x3-sim-lbl"><span>Дней работы в месяце</span><b id="x3sDayV">30</b></div><input class="x3-rng" id="x3sDay" type="range" min="5" max="31" value="30"></div>
-  <div class="x3-sim-res">
-    <div><div class="x3-p-l">Оборот / мес.</div><div class="x3-p-v pro-money" id="x3sRev">—</div></div>
-    <div><div class="x3-p-l">Чистыми / мес.</div><div class="x3-p-v up pro-money" id="x3sProf">—</div></div>
-    <div><div class="x3-p-l">К цели</div><div class="x3-p-v" id="x3sGap">—</div></div>
-  </div>
-  <div style="display:flex;gap:8px;margin-top:10px">
-    <button type="button" class="x3-btn-p" id="x3sApplyGoal" style="margin-top:0">Ставить как цель</button>
-    <button type="button" class="x3-btn-g" id="x3sCopy" style="white-space:nowrap">Копия</button>
+<!-- X4_MODALS_START -->
+<div id="x4Island" class="x4-island hide" role="button" aria-label="Dynamic Island">
+  <div class="x4-isl-mini"><span class="x4-isl-dot" id="x4IslDot"></span><span id="x4IslTxt">0 зак. · 0 ₽</span></div>
+  <div class="x4-isl-full">
+    <div class="x4-isl-top">
+      <div style="display:flex;align-items:center;gap:7px"><span class="x4-isl-dot" id="x4IslDot2"></span><b style="font-size:12px">TOKZY SHOP</b></div>
+      <span style="font-size:10.5px;color:rgba(235,235,245,.62)" id="x4IslRate">USDT 87.43 ₽</span>
+    </div>
+    <div class="x4-isl-kpis">
+      <div class="x4-isl-kb"><div class="x4-isl-kl">Оборот</div><div class="x4-isl-kv pro-money" id="x4IslRev">0 ₽</div></div>
+      <div class="x4-isl-kb"><div class="x4-isl-kl">Чистыми</div><div class="x4-isl-kv pro-money" id="x4IslProf" style="color:#30D158">0 ₽</div></div>
+      <div class="x4-isl-kb"><div class="x4-isl-kl">В работе</div><div class="x4-isl-kv" id="x4IslWait">0</div></div>
+    </div>
+    <div class="x4-isl-acts">
+      <button type="button" class="x4-isl-ab" data-x4ia="price"><span>💰</span>Прайс</button>
+      <button type="button" class="x4-isl-ab" data-x4ia="tpl"><span>💬</span>Ответы</button>
+      <button type="button" class="x4-isl-ab" data-x4ia="cap"><span>📦</span>Закуп</button>
+      <button type="button" class="x4-isl-ab" data-x4ia="ios"><span>📱</span>iOS</button>
+    </div>
   </div>
 </div>
 
-<div id="x3CrmSheet" class="x3-sheet hide" role="dialog" aria-label="CRM">
-  <div class="x3-handle"></div>
-  <div class="x3-h"><div class="x3-ht"><span class="x3-dot"></span>CRM клиентов</div><button class="x3-pill" data-x3close="1" type="button">✕</button></div>
-  <input class="x3-inp" id="x3CrmIn" type="search" placeholder="Найти покупателя или игру…" autocomplete="off">
-  <div class="x3-tags" id="x3CrmTags">
-    <button type="button" class="x3-tag on" data-ct="all">Все</button>
-    <button type="button" class="x3-tag" data-ct="vip">VIP</button>
-    <button type="button" class="x3-tag" data-ct="rep">Постоянники</button>
-    <button type="button" class="x3-tag" data-ct="slp">Спящие</button>
+<div id="x4HomeInd" class="x4-home-ind hide"></div>
+
+<div id="x4Back" class="x4-back hide"></div>
+<div id="x4BackHi" class="x4-back hi hide"></div>
+
+<!-- Price & Cost Audit Sheet -->
+<div id="x4PriceSheet" class="x4-sheet hide" role="dialog">
+  <div class="x4-grab"></div>
+  <div class="x4-sh-head">
+    <div class="x4-title">Прайс и закупки</div>
+    <button class="x4-pill" data-x4close="1" type="button">Готово</button>
   </div>
-  <div class="x3-list" id="x3CrmList"></div>
+  <div class="x4-kpis" id="x4PriceKpis"></div>
+  <div class="x4-sec-lbl" style="margin-top:4px">Комиссия площадки</div>
+  <div class="x4-qstrip" id="x4FeeStrip" style="padding-bottom:8px"></div>
+  <input class="x4-inp" id="x4PriceSearch" type="search" placeholder="Найти товар или игру..." autocomplete="off">
+  <div class="x4-qstrip" id="x4PriceFilt" style="padding-top:8px;padding-bottom:4px">
+    <button type="button" class="x4-chip on" data-pf="all">Все</button>
+    <button type="button" class="x4-chip" data-pf="nocost">Нет закупки</button>
+    <button type="button" class="x4-chip" data-pf="low">Маржа &lt;15%</button>
+    <button type="button" class="x4-chip" data-pf="neg">В минус</button>
+    <button type="button" class="x4-chip" data-pf="top">Топ прибыль</button>
+  </div>
+  <div id="x4DupeWarn"></div>
+  <div style="display:flex;gap:7px;margin:6px 0 8px">
+    <button type="button" class="x4-btn-g" id="x4CopyCostCsv" style="flex:1">Копия строк CSV</button>
+    <button type="button" class="x4-btn-g" id="x4CopyCostCmds" style="flex:1">Копия команд /cost</button>
+  </div>
+  <div class="x4-list" id="x4PriceList"></div>
 </div>
 
-<div id="x3RepSheet" class="x3-sheet hide" role="dialog" aria-label="Report">
-  <div class="x3-handle"></div>
-  <div class="x3-h"><div class="x3-ht"><span class="x3-dot"></span>Генератор сводки</div><button class="x3-pill" data-x3close="1" type="button">✕</button></div>
-  <div class="x3-tags" id="x3RepTabs">
-    <button type="button" class="x3-tag on" data-rt="short">Короткая</button>
-    <button type="button" class="x3-tag" data-rt="full">Подробная</button>
-    <button type="button" class="x3-tag" data-rt="pub">Для канала</button>
+<!-- Single Product Quick Cost/Price Editor -->
+<div id="x4ItemSheet" class="x4-sheet hi hide" role="dialog">
+  <div class="x4-grab"></div>
+  <div class="x4-sh-head">
+    <div class="x4-title" id="x4ItTitle" style="font-size:15px;line-height:1.2;max-width:78%">Товар</div>
+    <button class="x4-pill" id="x4ItClose" type="button">Закрыть</button>
   </div>
-  <div class="x3-tags" id="x3RepPer" style="margin-top:0">
-    <button type="button" class="x3-tag on" data-rp="day">За день</button>
-    <button type="button" class="x3-tag" data-rp="month">За месяц</button>
+  <div class="x4-seg" id="x4ItCurSeg">
+    <button type="button" data-c="RUB" class="on">Закупка в ₽</button>
+    <button type="button" data-c="USDT">Закупка в USDT</button>
   </div>
-  <textarea class="x3-ta" id="x3RepOut" readonly></textarea>
-  <button type="button" class="x3-btn-p" id="x3RepCopy">Скопировать текст</button>
-</div>
-
-<div id="x3FxSheet" class="x3-sheet hide" role="dialog" aria-label="FX">
-  <div class="x3-handle"></div>
-  <div class="x3-h"><div class="x3-ht"><span class="x3-dot"></span>Конвертер валют</div><button class="x3-pill" data-x3close="1" type="button">✕</button></div>
-  <div style="font-size:10.5px;color:var(--mut,#9ca3af);margin-bottom:4px">Курсы ориентировочные и редактируются вручную (сохраняются локально).</div>
-  <div class="x3-fx-grid">
-    <div class="x3-fx-box"><label><span>RUB (₽)</span><span>база</span></label><input id="x3fxRUB" type="number" inputmode="decimal" value="1000"></div>
-    <div class="x3-fx-box"><label><span>USDT ($)</span><span id="x3rUSDT">87.43</span></label><input id="x3fxUSDT" type="number" inputmode="decimal"></div>
-    <div class="x3-fx-box"><label><span>USD ($)</span><span id="x3rUSD">~87.43</span></label><input id="x3fxUSD" type="number" inputmode="decimal"></div>
-    <div class="x3-fx-box"><label><span>EUR (€)</span><span id="x3rEUR">~94.0</span></label><input id="x3fxEUR" type="number" inputmode="decimal"></div>
-    <div class="x3-fx-box"><label><span>TRY (₺)</span><span id="x3rTRY">~2.48</span></label><input id="x3fxTRY" type="number" inputmode="decimal"></div>
-    <div class="x3-fx-box"><label><span>Курс USDT ₽</span><span>изм.</span></label><input id="x3fxRate" type="number" inputmode="decimal" value="87.43"></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px">
+    <div><div class="x4-muted" style="margin-bottom:3px" id="x4ItBuyLbl">Закупка (₽)</div><input class="x4-inp" id="x4ItBuy" type="number" inputmode="decimal" placeholder="0"></div>
+    <div><div class="x4-muted" style="margin-bottom:3px">Цена продажи (₽)</div><input class="x4-inp" id="x4ItSell" type="number" inputmode="decimal" placeholder="0"></div>
   </div>
-  <div class="x3-tags" style="margin-top:10px">
-    <button type="button" class="x3-tag" data-x3rf="-1">−1 ₽</button>
-    <button type="button" class="x3-tag" data-x3rf="-0.5">−0.5 ₽</button>
-    <button type="button" class="x3-tag" data-x3rf="0.5">+0.5 ₽</button>
-    <button type="button" class="x3-tag" data-x3rf="1">+1 ₽</button>
-    <button type="button" class="x3-tag" data-x3preset="100">100 ₽</button>
-    <button type="button" class="x3-tag" data-x3preset="500">500 ₽</button>
-    <button type="button" class="x3-tag" data-x3preset="5000">5 000 ₽</button>
+  <div class="x4-kpis" id="x4ItRes"></div>
+  <div class="x4-qstrip" id="x4ItTargets" style="padding-bottom:6px">
+    <button type="button" class="x4-chip" data-tm="15">Под 15%</button>
+    <button type="button" class="x4-chip" data-tm="25">Под 25%</button>
+    <button type="button" class="x4-chip" data-tm="35">Под 35%</button>
+    <button type="button" class="x4-chip" data-tm="50">Под 50%</button>
+  </div>
+  <button type="button" class="x4-btn-p" id="x4ItSaveDraft" style="margin-bottom:8px">Сохранить в аудит</button>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px">
+    <button type="button" class="x4-btn-g" id="x4ItCopyBot">Команда /cost</button>
+    <button type="button" class="x4-btn-g" id="x4ItCopyCsv">Строка CSV</button>
+    <button type="button" class="x4-btn-g" id="x4ItFindOrd" style="grid-column:1/-1">Показать все заказы этого товара</button>
   </div>
 </div>
 
-<div id="x3NotesSheet" class="x3-sheet hide" role="dialog" aria-label="Notes">
-  <div class="x3-handle"></div>
-  <div class="x3-h"><div class="x3-ht"><span class="x3-dot"></span>Заметки продавца</div><button class="x3-pill" data-x3close="1" type="button">✕</button></div>
-  <div class="x3-tags" id="x3NoteTags">
-    <button type="button" class="x3-tag on" data-nt="Закупка">Закупка</button>
-    <button type="button" class="x3-tag" data-nt="Клиент">Клиент</button>
-    <button type="button" class="x3-tag" data-nt="Цена">Цена</button>
-    <button type="button" class="x3-tag" data-nt="Идея">Идея</button>
+<!-- Templates Sheet -->
+<div id="x4TplSheet" class="x4-sheet hide" role="dialog">
+  <div class="x4-grab"></div>
+  <div class="x4-sh-head">
+    <div class="x4-title">Шаблоны ответов</div>
+    <button class="x4-pill" data-x4close="1" type="button">Готово</button>
   </div>
-  <div style="display:flex;gap:7px">
-    <input class="x3-inp" id="x3NoteIn" type="text" placeholder="Новая заметка…">
-    <button class="x3-btn-g" id="x3NoteAdd" type="button" style="white-space:nowrap">+</button>
+  <div class="x4-seg" id="x4TplSeg">
+    <button type="button" data-tc="give" class="on">Выдача</button>
+    <button type="button" data-tc="rev">Отзыв</button>
+    <button type="button" data-tc="ret">Продление</button>
+    <button type="button" data-tc="disp">Спор</button>
   </div>
-  <div class="x3-list" id="x3NoteList"></div>
+  <div class="x4-list" id="x4TplList"></div>
+  <div class="x4-sec-lbl">Добавить свой шаблон</div>
+  <div class="x4-grp" style="padding:10px">
+    <input class="x4-inp" id="x4TplName" type="text" placeholder="Короткое название" style="margin-bottom:7px">
+    <textarea class="x4-ta" id="x4TplBody" placeholder="Текст ответа (можно {name}, {item}, {price})"></textarea>
+    <button type="button" class="x4-btn-p" id="x4TplAdd" style="margin-top:8px">Сохранить шаблон</button>
+  </div>
 </div>
-<!-- X3_MODALS_END -->
+
+<!-- Capital & Buyout Sheet -->
+<div id="x4CapSheet" class="x4-sheet hide" role="dialog">
+  <div class="x4-grab"></div>
+  <div class="x4-sh-head">
+    <div class="x4-title">Оборот и закуп</div>
+    <button class="x4-pill" data-x4close="1" type="button">Готово</button>
+  </div>
+  <div class="x4-seg" id="x4CapDays">
+    <button type="button" data-cd="7" class="on">7 дней</button>
+    <button type="button" data-cd="14">14 дней</button>
+    <button type="button" data-cd="30">30 дней</button>
+  </div>
+  <div class="x4-kpis" id="x4CapKpis"></div>
+  <div class="x4-grp">
+    <div class="x4-grow">
+      <div><div class="x4-gt">Курс USDT (₽)</div><div class="x4-gs">Для расчёта запаса в долларах</div></div>
+      <div style="display:flex;gap:6px;align-items:center">
+        <input class="x4-inp" id="x4CapRate" type="number" inputmode="decimal" style="width:86px;padding:6px 8px;text-align:right">
+        <button type="button" class="x4-pill acc" id="x4CopyUsdtCmd">/usdt</button>
+      </div>
+    </div>
+    <div class="x4-grow">
+      <div><div class="x4-gt">Резерв на 7 дней</div><div class="x4-gs">Нужно на балансе поставщика</div></div>
+      <div style="text-align:right"><div class="x4-pv g pro-money" id="x4CapResRub">0 ₽</div><div class="x4-gs pro-money" id="x4CapResUsdt">0 USDT</div></div>
+    </div>
+  </div>
+  <div class="x4-sec-lbl">Разбивка по играм</div>
+  <div class="x4-grp" id="x4CapGames"></div>
+  <div class="x4-sec-lbl">Сравнение темпа</div>
+  <div class="x4-grp" id="x4CapPace"></div>
+  <button type="button" class="x4-btn-p" id="x4CapCopyRep">Скопировать отчёт сверки</button>
+</div>
+
+<!-- iPhone Customization Sheet -->
+<div id="x4ThemeSheet" class="x4-sheet hide" role="dialog">
+  <div class="x4-grab"></div>
+  <div class="x4-sh-head">
+    <div class="x4-title">Оформление iPhone</div>
+    <button class="x4-pill" data-x4close="1" type="button">Готово</button>
+  </div>
+  <div class="x4-sec-lbl" style="margin-top:0">Режим экрана</div>
+  <div class="x4-modes" id="x4ModeGrid">
+    <button type="button" class="x4-mcard" data-m="dark"><div class="x4-phone m-dark"><b></b><i style="margin-top:6px"></i><i></i><i></i></div><span class="x4-mlbl">Тёмный</span></button>
+    <button type="button" class="x4-mcard" data-m="light"><div class="x4-phone m-light"><b></b><i style="margin-top:6px"></i><i></i><i></i></div><span class="x4-mlbl">Светлый</span></button>
+    <button type="button" class="x4-mcard" data-m="titanium"><div class="x4-phone m-titanium"><b></b><i style="margin-top:6px"></i><i></i><i></i></div><span class="x4-mlbl">Титан</span></button>
+    <button type="button" class="x4-mcard" data-m="oled"><div class="x4-phone m-oled"><b></b><i style="margin-top:6px"></i><i></i><i></i></div><span class="x4-mlbl">OLED</span></button>
+  </div>
+
+  <div class="x4-sec-lbl">Системный цвет iOS</div>
+  <div class="x4-grp"><div class="x4-colors" id="x4ColGrid"></div></div>
+
+  <div class="x4-sec-lbl">Обои и стекло</div>
+  <div class="x4-grp">
+    <div class="x4-grow" style="flex-direction:column;align-items:stretch;gap:7px">
+      <div class="x4-gt">Стиль фона</div>
+      <div class="x4-seg" id="x4WpSeg" style="margin-bottom:0">
+        <button type="button" data-w="clean">Чистый</button>
+        <button type="button" data-w="mesh">Mesh</button>
+        <button type="button" data-w="aurora">Аврора</button>
+        <button type="button" data-w="matte">Мат</button>
+      </div>
+    </div>
+    <div class="x4-grow" style="flex-direction:column;align-items:stretch;gap:7px">
+      <div class="x4-gt">Скругление карточек</div>
+      <div class="x4-seg" id="x4RadSeg" style="margin-bottom:0">
+        <button type="button" data-r="16">Классика</button>
+        <button type="button" data-r="22">iOS 18</button>
+        <button type="button" data-r="28">iOS 26</button>
+      </div>
+    </div>
+    <div class="x4-grow" style="flex-direction:column;align-items:stretch;gap:4px">
+      <div style="display:flex;justify-content:space-between"><span class="x4-gt">Размытие стекла</span><span class="x4-muted" id="x4BlurLbl">26px</span></div>
+      <input class="x4-rng" id="x4BlurRng" type="range" min="0" max="40" value="26">
+    </div>
+  </div>
+
+  <div class="x4-sec-lbl">Элементы iPhone</div>
+  <div class="x4-grp">
+    <div class="x4-grow"><div><div class="x4-gt">Dynamic Island</div><div class="x4-gs">Сводка дня сверху</div></div><button class="sw" id="swX4Isl" type="button"></button></div>
+    <div class="x4-grow"><div><div class="x4-gt">Home Indicator</div><div class="x4-gs">Нижняя полоска iPhone</div></div><button class="sw" id="swX4Home" type="button"></button></div>
+    <div class="x4-grow"><div><div class="x4-gt">Тонкие грани Hairline</div><div class="x4-gs">Разделители как в iOS</div></div><button class="sw" id="swX4Hair" type="button"></button></div>
+    <div class="x4-grow"><div><div class="x4-gt">Блики Liquid Glass</div><div class="x4-gs">Объёмная кромка карточек</div></div><button class="sw" id="swX4Edge" type="button"></button></div>
+    <div class="x4-grow"><div><div class="x4-gt">Компактные карточки</div><div class="x4-gs">Больше данных на экране</div></div><button class="sw" id="swX4Cmp" type="button"></button></div>
+    <div class="x4-grow"><div><div class="x4-gt">Скрыть ранги и ачивки</div><div class="x4-gs">Чистый деловой интерфейс</div></div><button class="sw" id="swX4NoGame" type="button"></button></div>
+    <div class="x4-grow">
+      <div class="x4-gt">Размер шрифта</div>
+      <div class="x4-seg" id="x4FsSeg" style="margin-bottom:0;width:132px">
+        <button type="button" data-f="sm">S</button>
+        <button type="button" data-f="md">M</button>
+        <button type="button" data-f="lg">L</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- X4_MODALS_END -->
+
 <!-- X_MODAL_START -->
 <div id="xCalcBack" class="pro-back hide"></div>
 <div id="xCalcSheet" class="pro-sheet hide" role="dialog" aria-label="Калькулятор маржи">
@@ -3791,800 +4081,860 @@ body.pro-amoled .x3-card,body.amoled .x3-card{background:rgba(12,12,16,.88);bord
 })();
 /* X2_JS_END */
 
-/* X3_JS_START */
-(function xUpgradePack3(){
+/* X4_JS_START */
+(function x4ProIos(){
   try{
-    const x3H = k => { try{ if(typeof proHaptic === "function") proHaptic(k || "light"); }catch(e){} };
-    const x3T = m => { try{ if(typeof showToast === "function") showToast(m); }catch(e){} };
-    const x3C = (t, m) => { try{ if(typeof proCopy === "function") proCopy(t, m); else if(navigator.clipboard) navigator.clipboard.writeText(t).then(()=>x3T(m)); }catch(e){} };
-    const x3Orders = () => { try{ return (typeof getAllPackOrders === "function") ? getAllPackOrders() : []; }catch(e){ return []; } };
-    const x3Goal = () => { try{ return (typeof getGoal === "function") ? (Number(getGoal()) || 30000) : 30000; }catch(e){ return 30000; } };
-    const x3OrderDate = o => String((o && (o.d || o.date)) || "");
-    const x3OrderTitle = o => String((o && (o.title || o.item || o.product)) || "Товар");
-    const x3OrderBuyer = o => String((o && (o.buyer || o.user)) || "").trim();
-    const x3OrderProfit = o => (o && o.profit != null && !isNaN(Number(o.profit))) ? Number(o.profit) : null;
-    const x3OrderCost = o => (o && o.cost != null && !isNaN(Number(o.cost))) ? Number(o.cost) : null;
+    const x4H = k => { try{ if(typeof proHaptic === "function") proHaptic(k || "light"); }catch(e){} };
+    const x4T = m => { try{ if(typeof showToast === "function") showToast(m); }catch(e){} };
+    function x4Copy(txt, msg){
+      try{
+        if(typeof proCopy === "function"){ proCopy(txt, msg); return; }
+      }catch(e){}
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(()=>x4T(msg || "Скопировано")).catch(()=>x4FbCopy(txt, msg));
+      } else { x4FbCopy(txt, msg); }
+    }
+    function x4FbCopy(txt, msg){
+      try{
+        const ta = document.createElement("textarea");
+        ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
+        x4T(msg || "Скопировано");
+      }catch(e){ x4T("Не удалось скопировать"); }
+    }
 
-    const X3_CATS = [
-      {k:"Brawl Stars", col:"#f59e0b", re:/brawl|бравл|гем|gem|spike|спайк|brawl\s*pass|бп|пин|\bpin\b/i},
-      {k:"Roblox", col:"#ef4444", re:/roblox|роблокс|robux|робукс|\brbx\b/i},
-      {k:"PUBG Mobile", col:"#38bdf8", re:/pubg|пабг|\buc\b|юси/i},
-      {k:"Free Fire", col:"#f97316", re:/free\s*fire|фри\s*фаер|алмаз|diamond|\bff\b/i},
-      {k:"Oxide", col:"#a855f7", re:/oxide|оксайд|коин/i},
-      {k:"Другое", col:"#10b981", re:/.*/}
+    const x4Store = {
+      get: function(k, d){ try{ const v = localStorage.getItem(k); return v !== null ? v : d; }catch(e){ return d; } },
+      set: function(k, v){ try{ localStorage.setItem(k, String(v)); }catch(e){} },
+      json: function(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+      setJson: function(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+    };
+
+    // --- Helpers for orders & normalization ---
+    const X4_CONFUSABLE = {"а":"a","е":"e","о":"o","р":"p","с":"c","х":"x","у":"y","к":"k","м":"m","н":"h","т":"t","в":"b"};
+    function x4Norm(s){
+      return String(s || "").trim().toLowerCase().replace(/\s+/g, " ");
+    }
+    function x4Canon(s){
+      let t = x4Norm(s).replace(/[^\wа-яё0-9]+/gi, "");
+      let out = "";
+      for(let i=0;i<t.length;i++) out += X4_CONFUSABLE[t[i]] || t[i];
+      return out;
+    }
+    const x4Title = o => String((o && (o.title || o.item || o.product)) || "").trim();
+    const x4Buyer = o => String((o && (o.buyer || o.user)) || "").trim();
+    const x4Date = o => String((o && (o.d || o.date)) || "");
+    const x4Time = o => String((o && (o.t || o.time)) || "");
+    const x4Price = o => Number((o && o.price) || 0) || 0;
+    const x4IsWait = o => {
+      if(!o) return false;
+      if(o.wait || o.pending) return true;
+      const st = String(o.status || o.state || "").toLowerCase();
+      return /wait|pend|paid|hold|подтвер|ожид|оплач|процес/.test(st);
+    };
+    const X4_GAMES = [
+      {id:"brawl", lbl:"Brawl", re:/brawl|бравл|гем|gem|spike|спайк|brawl\s*pass|бп|пин|\bpin\b/i},
+      {id:"roblox", lbl:"Roblox", re:/roblox|роблокс|robux|робукс|\brbx\b/i},
+      {id:"pubg", lbl:"PUBG", re:/pubg|пабг|\buc\b|юси/i},
+      {id:"ff", lbl:"Free Fire", re:/free\s*fire|фри\s*фаер|алмаз|diamond|\bff\b/i},
+      {id:"oxide", lbl:"Oxide", re:/oxide|оксайд|коин/i}
     ];
-    function x3CatOf(title){
-      const s = String(title || "");
-      for(let i=0;i<X3_CATS.length-1;i++){ if(X3_CATS[i].re.test(s)) return X3_CATS[i]; }
-      return X3_CATS[X3_CATS.length-1];
+    function x4GameOf(title){
+      const t = String(title || "");
+      for(let i=0;i<X4_GAMES.length;i++) if(X4_GAMES[i].re.test(t)) return X4_GAMES[i].lbl;
+      return "Другое";
+    }
+    function x4GetUsdt(){
+      const v = parseFloat(x4Store.get("tokzy_usdt_rate", "87.43"));
+      return (!isNaN(v) && v > 10) ? v : 87.43;
+    }
+    function x4GetFee(){
+      const v = parseFloat(x4Store.get("tokzy_x4_fee", "0"));
+      return (!isNaN(v) && v >= 0 && v < 60) ? v : 0;
+    }
+    function x4GetDrafts(){ return x4Store.json("tokzy_x4_cost_drafts", {}); }
+    function x4EffCost(o){
+      const d = x4GetDrafts();
+      const k = x4Norm(x4Title(o));
+      if(d[k] !== undefined && d[k] !== null && d[k] !== "") return Number(d[k]);
+      return (o && o.cost !== null && o.cost !== undefined && !isNaN(Number(o.cost))) ? Number(o.cost) : null;
+    }
+    function x4EffProfit(o){
+      const c = x4EffCost(o);
+      if(c === null) return null;
+      const fee = x4GetFee();
+      return x4Price(o) * (1 - fee/100) - c;
+    }
+    function x4AllOrders(){
+      const seen = {};
+      const out = [];
+      function push(o){
+        if(!o) return;
+        const key = (o.id || o.oid || "") + "|" + x4Date(o) + "|" + x4Time(o) + "|" + x4Buyer(o) + "|" + x4Title(o) + "|" + x4Price(o);
+        if(seen[key]) return;
+        seen[key] = 1;
+        out.push(o);
+      }
+      try{
+        if(typeof getAllPackOrders === "function") getAllPackOrders().forEach(push);
+      }catch(e){}
+      if(typeof proPack !== "undefined" && proPack && proPack.months){
+        Object.values(proPack.months).forEach(mb => (mb.orders || []).forEach(push));
+      }
+      if(typeof last !== "undefined" && last){
+        (last.month_orders || []).forEach(push);
+        (last.orders || []).forEach(push);
+      }
+      return out;
     }
 
-    // 1. Scroll rail & header depth
-    let x3SRaf = 0;
-    function x3UpdateScroll(){
-      x3SRaf = 0;
-      const doc = document.documentElement;
-      const max = Math.max(1, doc.scrollHeight - window.innerHeight);
-      const pct = Math.max(0, Math.min(100, (window.scrollY / max) * 100));
-      const rail = $("x3ScrollRail");
-      if(rail) rail.style.width = pct.toFixed(1) + "%";
-      const hdr = document.querySelector(".hdr");
-      if(hdr) hdr.classList.toggle("x3-scrolled", window.scrollY > 18);
+    // --- 1. iOS Customization Engine ---
+    const X4_APPLE_COLS = [
+      "#0A84FF","#30D158","#5E5CE6","#FF9F0A","#FF375F","#5AC8FA","#BF5AF2","#63E6E2"
+    ];
+    function x4SyncTgChrome(mode){
+      try{
+        const tg = window.Telegram && window.Telegram.WebApp;
+        if(!tg) return;
+        const bg = mode === "light" ? "#F2F2F7" : (mode === "titanium" ? "#121110" : "#000000");
+        if(tg.setHeaderColor) tg.setHeaderColor(bg);
+        if(tg.setBackgroundColor) tg.setBackgroundColor(bg);
+      }catch(e){}
     }
-    window.addEventListener("scroll", ()=>{ if(!x3SRaf) x3SRaf = requestAnimationFrame(x3UpdateScroll); }, {passive:true});
+    function x4ApplyIosPrefs(){
+      const mode = x4Store.get("tokzy_x4_mode", "dark");
+      const acc = x4Store.get("tokzy_x4_acc", "#0A84FF");
+      const wp = x4Store.get("tokzy_x4_wp", "mesh");
+      const rad = x4Store.get("tokzy_x4_rad", "22");
+      const blur = Number(x4Store.get("tokzy_x4_blur", "26"));
+      const isl = x4Store.get("tokzy_x4_isl", "1") === "1";
+      const hind = x4Store.get("tokzy_x4_hind", "1") === "1";
+      const hair = x4Store.get("tokzy_x4_hair", "1") === "1";
+      const edge = x4Store.get("tokzy_x4_edge", "1") === "1";
+      const cmp = x4Store.get("tokzy_x4_cmp", "0") === "1";
+      const nogame = x4Store.get("tokzy_x4_nogame", "1") === "1";
+      const fs = x4Store.get("tokzy_x4_fs", "md");
 
-    // 2. Modal manager
-    const X3_OVERLAYS = ["x3SpotModal","x3SimSheet","x3CrmSheet","x3RepSheet","x3FxSheet","x3NotesSheet"];
-    function x3CloseAll(){
-      const bk = $("x3Back");
-      X3_OVERLAYS.forEach(id=>{
-        const el = $(id);
-        if(el){ el.classList.remove("open"); setTimeout(()=>{ if(!el.classList.contains("open")) el.classList.add("hide"); }, 220); }
+      const b = document.body;
+      b.classList.remove("ios-dark","ios-light","ios-titanium","ios-oled","x4-wp-clean","x4-wp-mesh","x4-wp-aurora","x4-wp-matte");
+      b.classList.add("ios-" + mode, "x4-wp-" + wp);
+      b.classList.toggle("x4-has-island", isl);
+      b.classList.toggle("x4-hairline", hair);
+      b.classList.toggle("x4-glass-edge", edge);
+      b.classList.toggle("x4-compact", cmp);
+      b.classList.toggle("x4-hide-game", nogame);
+      if(mode === "oled") b.classList.add("pro-amoled");
+      else if(mode !== "dark") b.classList.remove("pro-amoled");
+
+      document.documentElement.classList.toggle("x4-fs-sm", fs === "sm");
+      document.documentElement.classList.toggle("x4-fs-lg", fs === "lg");
+      document.documentElement.style.setProperty("--x4-rad", rad + "px");
+      document.documentElement.style.setProperty("--x4-blur", blur + "px");
+      document.documentElement.style.setProperty("--acc", acc);
+      try{ if(typeof applyTheme === "function") applyTheme("custom", acc, false); }catch(e){}
+      document.documentElement.style.setProperty("--acc", acc);
+
+      const islEl = $("x4Island"); if(islEl) islEl.classList.toggle("hide", !isl);
+      const hiEl = $("x4HomeInd"); if(hiEl) hiEl.classList.toggle("hide", !hind);
+
+      // Sync settings UI
+      document.querySelectorAll("#x4ModeGrid .x4-mcard").forEach(el=>el.classList.toggle("on", el.dataset.m === mode));
+      document.querySelectorAll("#x4ColGrid .x4-col").forEach(el=>el.classList.toggle("on", el.dataset.c.toLowerCase() === acc.toLowerCase()));
+      document.querySelectorAll("#x4WpSeg button").forEach(el=>el.classList.toggle("on", el.dataset.w === wp));
+      document.querySelectorAll("#x4RadSeg button").forEach(el=>el.classList.toggle("on", el.dataset.r === rad));
+      document.querySelectorAll("#x4FsSeg button").forEach(el=>el.classList.toggle("on", el.dataset.f === fs));
+      if($("x4BlurRng")) $("x4BlurRng").value = String(blur);
+      if($("x4BlurLbl")) $("x4BlurLbl").textContent = blur + "px";
+      if($("swX4Isl")) $("swX4Isl").classList.toggle("on", isl);
+      if($("swX4Home")) $("swX4Home").classList.toggle("on", hind);
+      if($("swX4Hair")) $("swX4Hair").classList.toggle("on", hair);
+      if($("swX4Edge")) $("swX4Edge").classList.toggle("on", edge);
+      if($("swX4Cmp")) $("swX4Cmp").classList.toggle("on", cmp);
+      if($("swX4NoGame")) $("swX4NoGame").classList.toggle("on", nogame);
+      x4SyncTgChrome(mode);
+    }
+
+    // Build color swatches
+    if($("x4ColGrid")){
+      $("x4ColGrid").innerHTML = X4_APPLE_COLS.map(c=>'<button type="button" class="x4-col" data-c="'+c+'" style="background:'+c+'" aria-label="'+c+'"></button>').join("");
+      $("x4ColGrid").querySelectorAll(".x4-col").forEach(b=>b.addEventListener("click", function(){
+        x4Store.set("tokzy_x4_acc", this.dataset.c); x4ApplyIosPrefs(); x4H("light");
+      }));
+    }
+    document.querySelectorAll("#x4ModeGrid .x4-mcard").forEach(b=>b.addEventListener("click", function(){
+      x4Store.set("tokzy_x4_mode", this.dataset.m); x4ApplyIosPrefs(); x4H("medium");
+    }));
+    document.querySelectorAll("#x4WpSeg button").forEach(b=>b.addEventListener("click", function(){
+      x4Store.set("tokzy_x4_wp", this.dataset.w); x4ApplyIosPrefs(); x4H("light");
+    }));
+    document.querySelectorAll("#x4RadSeg button").forEach(b=>b.addEventListener("click", function(){
+      x4Store.set("tokzy_x4_rad", this.dataset.r); x4ApplyIosPrefs(); x4H("light");
+    }));
+    document.querySelectorAll("#x4FsSeg button").forEach(b=>b.addEventListener("click", function(){
+      x4Store.set("tokzy_x4_fs", this.dataset.f); x4ApplyIosPrefs(); x4H("light");
+    }));
+    if($("x4BlurRng")) $("x4BlurRng").addEventListener("input", function(){
+      x4Store.set("tokzy_x4_blur", this.value); x4ApplyIosPrefs();
+    });
+    [["swX4Isl","tokzy_x4_isl","1"],["swX4Home","tokzy_x4_hind","1"],["swX4Hair","tokzy_x4_hair","1"],
+     ["swX4Edge","tokzy_x4_edge","1"],["swX4Cmp","tokzy_x4_cmp","0"],["swX4NoGame","tokzy_x4_nogame","1"]].forEach(([id,k,def])=>{
+      const el = $(id);
+      if(el) el.addEventListener("click", function(){
+        const curV = x4Store.get(k, def) === "1";
+        x4Store.set(k, curV ? "0" : "1"); x4ApplyIosPrefs(); x4H("light");
       });
-      if(bk){ bk.classList.remove("open"); setTimeout(()=>{ if(!bk.classList.contains("open")) bk.classList.add("hide"); }, 220); }
-      const fw = $("x3FabWrap");
-      if(fw) fw.classList.remove("open");
+    });
+
+    // Apply immediately on load
+    x4ApplyIosPrefs();
+
+    // Header scroll hairline
+    window.addEventListener("scroll", ()=>{
+      const hdr = document.querySelector(".hdr");
+      if(hdr) hdr.classList.toggle("x4-scrolled", window.scrollY > 14);
+    }, {passive:true});
+
+    // --- 2. Sheet Manager + iOS Pull-to-Dismiss ---
+    const X4_SHEETS = ["x4PriceSheet","x4TplSheet","x4CapSheet","x4ThemeSheet"];
+    function x4CloseAll(){
+      const bk = $("x4Back");
+      x4CloseItemSheet();
+      X4_SHEETS.forEach(id=>{
+        const el = $(id);
+        if(el){ el.classList.remove("open"); el.style.transform = ""; setTimeout(()=>{ if(!el.classList.contains("open")) el.classList.add("hide"); }, 280); }
+      });
+      if(bk){ bk.classList.remove("open"); setTimeout(()=>{ if(!bk.classList.contains("open")) bk.classList.add("hide"); }, 260); }
+      const isl = $("x4Island"); if(isl) isl.classList.remove("exp");
     }
-    function x3Open(id){
-      x3CloseAll();
-      const el = $(id), bk = $("x3Back");
+    function x4Open(id){
+      x4CloseAll();
+      const el = $(id), bk = $("x4Back");
       if(!el || !bk) return;
-      x3H("light");
-      bk.classList.remove("hide"); el.classList.remove("hide");
+      x4H("light");
+      bk.classList.remove("hide"); el.classList.remove("hide"); el.style.transform = "";
       requestAnimationFrame(()=>{ bk.classList.add("open"); el.classList.add("open"); });
     }
-    if($("x3Back")) $("x3Back").addEventListener("click", x3CloseAll);
-    document.querySelectorAll("[data-x3close]").forEach(b=>b.addEventListener("click", x3CloseAll));
-    document.addEventListener("keydown", e=>{ if(e.key === "Escape") x3CloseAll(); });
+    function x4CloseItemSheet(){
+      const el = $("x4ItemSheet"), bk = $("x4BackHi");
+      if(el){ el.classList.remove("open"); el.style.transform = ""; setTimeout(()=>{ if(!el.classList.contains("open")) el.classList.add("hide"); }, 260); }
+      if(bk){ bk.classList.remove("open"); setTimeout(()=>{ if(!bk.classList.contains("open")) bk.classList.add("hide"); }, 260); }
+    }
+    function x4OpenItemSheet(){
+      const el = $("x4ItemSheet"), bk = $("x4BackHi");
+      if(!el || !bk) return;
+      bk.classList.remove("hide"); el.classList.remove("hide"); el.style.transform = "";
+      requestAnimationFrame(()=>{ bk.classList.add("open"); el.classList.add("open"); });
+    }
+    if($("x4Back")) $("x4Back").addEventListener("click", x4CloseAll);
+    if($("x4BackHi")) $("x4BackHi").addEventListener("click", x4CloseItemSheet);
+    if($("x4ItClose")) $("x4ItClose").addEventListener("click", x4CloseItemSheet);
+    document.querySelectorAll("[data-x4close]").forEach(b=>b.addEventListener("click", x4CloseAll));
 
-    // 3. Home injected cards
-    function x3EnsureHomeBlocks(){
+    // Real iOS drag-to-dismiss on sheet grabber/header
+    function x4BindDrag(sheetId, closeFn){
+      const sh = $(sheetId);
+      if(!sh) return;
+      let startY = 0, dy = 0, dragging = false;
+      function onStart(e){
+        const t = e.target;
+        if(!t || !t.closest || (!t.closest(".x4-grab") && !t.closest(".x4-sh-head"))) return;
+        if(t.closest("button")) return;
+        startY = e.touches ? e.touches[0].clientY : e.clientY;
+        dy = 0; dragging = true;
+        sh.classList.add("dragging");
+      }
+      function onMove(e){
+        if(!dragging) return;
+        const y = e.touches ? e.touches[0].clientY : e.clientY;
+        dy = Math.max(0, y - startY);
+        if(dy > 0) sh.style.transform = "translate3d(0," + dy + "px,0)";
+      }
+      function onEnd(){
+        if(!dragging) return;
+        dragging = false;
+        sh.classList.remove("dragging");
+        if(dy > 95){ sh.style.transform = ""; closeFn(); }
+        else sh.style.transform = "";
+      }
+      sh.addEventListener("touchstart", onStart, {passive:true});
+      sh.addEventListener("touchmove", onMove, {passive:true});
+      sh.addEventListener("touchend", onEnd, {passive:true});
+    }
+    X4_SHEETS.forEach(id=>x4BindDrag(id, x4CloseAll));
+    x4BindDrag("x4ItemSheet", x4CloseItemSheet);
+
+    // --- 3. Dynamic Island ---
+    function x4UpdateIsland(){
+      const isl = $("x4Island");
+      if(!isl) return;
+      let dRev = 0, dProf = 0, dN = 0, waitN = 0, missN = 0;
+      if(typeof last !== "undefined" && last){
+        const idx = (last.sel || 1) - 1;
+        const dObj = (last.days && last.days[idx]) || {rev:0, profit:0, n:0};
+        dRev = Number(dObj.rev || 0);
+        dProf = Number(dObj.profit || 0);
+        dN = Number(dObj.n || 0);
+        (last.orders || []).forEach(o=>{
+          if(x4IsWait(o)) waitN++;
+          if(x4EffCost(o) === null) missN++;
+        });
+      }
+      const txt = $("x4IslTxt");
+      if(txt) txt.textContent = dN + " зак. · +" + Math.round(dProf).toLocaleString("ru-RU") + " ₽";
+      if($("x4IslRev")) $("x4IslRev").textContent = rub(dRev);
+      if($("x4IslProf")) $("x4IslProf").textContent = (dProf >= 0 ? "+" : "") + rub(dProf);
+      if($("x4IslWait")) $("x4IslWait").textContent = String(waitN);
+      if($("x4IslRate")) $("x4IslRate").textContent = "USDT " + x4GetUsdt().toFixed(2) + " ₽";
+      const cls = dProf < 0 ? "bad" : ((waitN > 0 || missN > 0) ? "warn" : "");
+      ["x4IslDot","x4IslDot2"].forEach(id=>{
+        const el = $(id);
+        if(el){ el.classList.remove("warn","bad"); if(cls) el.classList.add(cls); }
+      });
+    }
+    const islEl = $("x4Island");
+    if(islEl){
+      islEl.addEventListener("click", function(e){
+        if(e.target && e.target.closest && e.target.closest("[data-x4ia]")) return;
+        this.classList.toggle("exp"); x4H("light"); x4UpdateIsland();
+      });
+      islEl.querySelectorAll("[data-x4ia]").forEach(b=>b.addEventListener("click", function(e){
+        e.stopPropagation();
+        const a = this.dataset.x4ia;
+        islEl.classList.remove("exp");
+        if(a === "price") x4OpenPrice();
+        else if(a === "tpl") x4OpenTpl();
+        else if(a === "cap") x4OpenCap();
+        else if(a === "ios") x4Open("x4ThemeSheet");
+      }));
+      document.addEventListener("click", e=>{ if(!islEl.contains(e.target)) islEl.classList.remove("exp"); });
+    }
+
+    // --- 4. Home Practical Quick Dock ---
+    function x4EnsureDock(){
       const vH = $("vHome");
-      if(!vH) return;
-      if(!$("x3InsCard")){
-        const hero = vH.querySelector(".card.hero");
-        const c = document.createElement("div");
-        c.id = "x3InsCard";
-        c.className = "x3-card";
-        c.innerHTML =
-          '<div class="x3-h" style="margin-bottom:7px"><div class="x3-ht"><span class="x3-dot"></span>Сводка и факты</div><button type="button" class="x3-pill" id="bX3InsNext">Далее →</button></div>' +
-          '<div class="x3-ins-wrap" id="x3InsWrap"><div class="x3-ins-ic" id="x3InsIc">✨</div><div style="min-width:0"><div class="x3-ins-t" id="x3InsT">—</div><div class="x3-ins-s" id="x3InsS">—</div></div></div>' +
-          '<div class="x3-ins-dots" id="x3InsDots"></div>';
-        if(hero) hero.insertAdjacentElement("afterend", c); else vH.prepend(c);
-        $("bX3InsNext").addEventListener("click", ()=>{ x3InsIdx++; x3RenderInsights(); x3H("light"); });
-        $("x3InsWrap").addEventListener("click", ()=>{ x3InsIdx++; x3RenderInsights(); x3H("light"); });
-      }
-      if(!$("x3PaceCard")){
-        const g = $("goalCard");
-        const c = document.createElement("div");
-        c.id = "x3PaceCard";
-        c.className = "x3-card";
-        c.innerHTML =
-          '<div class="x3-h"><div class="x3-ht"><span class="x3-dot"></span>Темп месяца</div><button type="button" class="x3-pill acc" id="bX3OpenSim">Симулятор</button></div>' +
-          '<div class="x3-pace-grid" id="x3PaceBody"></div>';
-        if(g) g.insertAdjacentElement("afterend", c); else vH.appendChild(c);
-        $("bX3OpenSim").addEventListener("click", ()=>{ x3OpenSim(); });
-      }
-      if(!$("x3DonutCard")){
-        const tp = $("topProdCard");
-        const c = document.createElement("div");
-        c.id = "x3DonutCard";
-        c.className = "x3-card";
-        c.innerHTML =
-          '<div class="x3-h"><div class="x3-ht"><span class="x3-dot"></span>Доля игр</div><button type="button" class="x3-pill" id="bX3DonutMode">Оборот</button></div>' +
-          '<div class="x3-donut-grid" id="x3DonutBody"></div>';
-        if(tp) tp.insertAdjacentElement("afterend", c); else vH.appendChild(c);
-        $("bX3DonutMode").addEventListener("click", function(){
-          x3DonutMode = x3DonutMode === "rev" ? "profit" : "rev";
-          this.textContent = x3DonutMode === "rev" ? "Оборот" : "Прибыль";
-          x3RenderDonut(); x3H("light");
-        });
-      }
-      if(!$("x3CalCard")){
-        const hc = $("heatCard");
-        const c = document.createElement("div");
-        c.id = "x3CalCard";
-        c.className = "x3-card";
-        c.innerHTML =
-          '<div class="x3-h"><div class="x3-ht"><span class="x3-dot"></span>Активность за 12 недель</div><span class="x3-pill" id="x3CalSum">—</span></div>' +
-          '<div class="x3-cal-scroll"><div class="x3-cal-grid" id="x3CalGrid"></div></div>' +
-          '<div class="x3-cal-info"><span id="x3CalPick">Нажми на ячейку дня</span><span style="display:flex;align-items:center;gap:3px">Меньше <i style="width:8px;height:8px;border-radius:2px;background:rgba(255,255,255,.07);display:inline-block"></i><i style="width:8px;height:8px;border-radius:2px;background:color-mix(in srgb,var(--acc,#10b981) 50%,#000);display:inline-block"></i><i style="width:8px;height:8px;border-radius:2px;background:var(--acc,#10b981);display:inline-block"></i> Больше</span></div>';
-        if(hc) hc.insertAdjacentElement("afterend", c); else vH.appendChild(c);
-      }
+      if(!vH || $("x4HomeDock")) return;
+      const hero = vH.querySelector(".card.hero");
+      const dock = document.createElement("div");
+      dock.id = "x4HomeDock";
+      dock.className = "x4-dock";
+      dock.innerHTML =
+        '<button type="button" class="x4-dock-btn" id="x4DBPrice"><span class="x4-dock-ic c1">💰</span><span class="x4-dtxt">Прайс</span><span class="x4-badge-dot hide" id="x4MissBadge">0</span></button>' +
+        '<button type="button" class="x4-dock-btn" id="x4DBTpl"><span class="x4-dock-ic c2">💬</span><span class="x4-dtxt">Ответы</span></button>' +
+        '<button type="button" class="x4-dock-btn" id="x4DBCap"><span class="x4-dock-ic c3">📦</span><span class="x4-dtxt">Закуп</span></button>' +
+        '<button type="button" class="x4-dock-btn" id="x4DBIos"><span class="x4-dock-ic c4">📱</span><span class="x4-dtxt">iPhone</span></button>';
+      if(hero) hero.insertAdjacentElement("afterend", dock); else vH.prepend(dock);
+      $("x4DBPrice").addEventListener("click", x4OpenPrice);
+      $("x4DBTpl").addEventListener("click", x4OpenTpl);
+      $("x4DBCap").addEventListener("click", x4OpenCap);
+      $("x4DBIos").addEventListener("click", ()=>x4Open("x4ThemeSheet"));
     }
 
-    // 4. Insights carousel
-    let x3InsIdx = 0, x3InsList = [];
-    function x3BuildInsights(){
-      const all = x3Orders();
-      const res = [];
-      if(!all.length){
-        res.push({ic:"✨", t:"Пока нет данных для анализа", s:"Как только появятся заказы, здесь соберутся авто-факты."});
-        return res;
-      }
-      const mRev = last ? Number(last.m_rev || 0) : 0;
-      const mProf = last ? Number(last.m_profit || 0) : 0;
-      const mN = last ? Number(last.m_n || 0) : 0;
-      if(mN > 0){
-        res.push({ic:"💰", t:"Средняя прибыль на заказ: " + rub(mProf / mN), s:"За выбранный месяц (" + mN + " зак., маржа " + (mRev>0?((mProf/mRev)*100).toFixed(1):"0") + "%)."});
-      }
-      const byGame = {};
-      const byBuyer = {};
-      const byHour = new Array(24).fill(0);
-      let noCost = 0;
-      for(const o of all){
-        const cat = x3CatOf(x3OrderTitle(o)).k;
-        byGame[cat] = (byGame[cat] || 0) + Number(o.price || 0);
-        const b = x3OrderBuyer(o);
-        if(b && b !== "—"){
-          const k = b.toLowerCase();
-          if(!byBuyer[k]) byBuyer[k] = {n:b, s:0, c:0};
-          byBuyer[k].s += Number(o.price || 0); byBuyer[k].c++;
-        }
-        const hm = String(o.t || o.time || "").match(/^(\d{1,2}):/);
-        if(hm){ const h = Number(hm[1]); if(h>=0 && h<24) byHour[h]++; }
-        if(x3OrderCost(o) == null) noCost++;
-      }
-      const topG = Object.entries(byGame).sort((a,b)=>b[1]-a[1])[0];
-      const totR = Object.values(byGame).reduce((a,b)=>a+b,0) || 1;
-      if(topG) res.push({ic:"🎮", t:"Лидер каталога: " + topG[0], s:Math.round((topG[1]/totR)*100) + "% всего оборота (" + rub(topG[1]) + ")."});
-      const topB = Object.values(byBuyer).sort((a,b)=>b.s-a.s)[0];
-      if(topB) res.push({ic:"👑", t:"Главный клиент: " + topB.n, s:topB.c + " зак. на сумму " + rub(topB.s) + "."});
-      let bestH = 0;
-      for(let h=1;h<24;h++) if(byHour[h] > byHour[bestH]) bestH = h;
-      if(byHour[bestH] > 0) res.push({ic:"⏰", t:"Пиковый час: " + pad(bestH) + ":00–" + pad((bestH+1)%24) + ":00", s:byHour[bestH] + " заказов приходится на это окно."});
-      const rep = Object.values(byBuyer).filter(x=>x.c>=2).length;
-      const totB = Object.keys(byBuyer).length || 1;
-      res.push({ic:"🔁", t:"Возвращаемость: " + Math.round((rep/totB)*100) + "%", s:rep + " из " + totB + " клиентов купили 2+ раза."});
-      if(noCost > 0) res.push({ic:"⚠️", t:"Без закупки: " + noCost + " поз.", s:"Добавь себестоимость в cost.csv, чтобы точнее видеть чистую прибыль."});
-      return res;
-    }
-    function x3RenderInsights(){
-      x3InsList = x3BuildInsights();
-      const idx = x3InsIdx % x3InsList.length;
-      const curI = x3InsList[idx];
-      if($("x3InsIc")) $("x3InsIc").textContent = curI.ic;
-      if($("x3InsT")) $("x3InsT").textContent = curI.t;
-      if($("x3InsS")) $("x3InsS").textContent = curI.s;
-      if($("x3InsDots")){
-        $("x3InsDots").innerHTML = x3InsList.map((_,i)=>'<span class="x3-ins-dot'+(i===idx?' on':'')+'"></span>').join("");
-      }
-    }
-    setInterval(()=>{
-      if(document.visibilityState === "visible" && !$("vHome").classList.contains("hide") && $("x3InsCard")){
-        x3InsIdx++; try{ x3RenderInsights(); }catch(e){}
-      }
-    }, 6500);
-
-    // 5. Monthly pacing gauge
-    function x3RenderPacing(){
-      const body = $("x3PaceBody");
-      if(!body || !last) return;
-      const goal = x3Goal();
-      const d = pISO(cur || iso(new Date()));
-      const daysInM = (last.days && last.days.length) || new Date(d.getFullYear(), d.getMonth()+1, 0).getDate();
-      const passed = Math.max(1, Math.min(daysInM, last.sel || d.getDate()));
-      const curP = Number(last.m_profit || 0);
-      const expected = (goal / daysInM) * passed;
-      const delta = curP - expected;
-      const pctGoal = Math.max(0, Math.min(100, (curP / Math.max(1, goal)) * 100));
-      const dailyAvg = curP / passed;
-      const leftDays = Math.max(0, daysInM - passed);
-      const needDay = (goal - curP) > 0 ? (goal - curP) / Math.max(1, leftDays) : 0;
-      const etaDay = (dailyAvg > 0 && curP < goal) ? Math.ceil(goal / dailyAvg) : (curP >= goal ? passed : 999);
-      const arcLen = 125.66;
-      const dash = arcLen * (1 - pctGoal / 100);
-      const cls = delta >= 0 ? "up" : (delta > -goal*0.1 ? "wn" : "dn");
-      const statusTxt = delta >= 0 ? "Опережение" : "Отставание";
-      body.innerHTML =
-        '<div class="x3-gauge">' +
-          '<svg viewBox="0 0 108 70">' +
-            '<path d="M14 60 A 40 40 0 0 1 94 60" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="9" stroke-linecap="round"/>' +
-            '<path d="M14 60 A 40 40 0 0 1 94 60" fill="none" stroke="var(--acc,#10b981)" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+arcLen+'" stroke-dashoffset="'+dash.toFixed(1)+'" style="transition:stroke-dashoffset .55s cubic-bezier(.22,1,.36,1)"/>' +
-          '</svg>' +
-          '<div class="x3-g-val">' + Math.round(pctGoal) + '%</div>' +
-          '<div class="x3-g-lbl">выполнено</div>' +
-        '</div>' +
-        '<div class="x3-p-stats">' +
-          '<div class="x3-p-box"><div class="x3-p-l">' + statusTxt + '</div><div class="x3-p-v ' + cls + ' pro-money">' + (delta>=0?'+':'') + rub(delta) + '</div></div>' +
-          '<div class="x3-p-box"><div class="x3-p-l">Темп / день</div><div class="x3-p-v pro-money">' + rub(dailyAvg) + '</div></div>' +
-          '<div class="x3-p-box"><div class="x3-p-l">Нужно / день</div><div class="x3-p-v pro-money">' + (needDay<=0?'Взята ✓':rub(needDay)) + '</div></div>' +
-          '<div class="x3-p-box"><div class="x3-p-l">Финиш плана</div><div class="x3-p-v">' + (curP>=goal?'Готово 🎉':(etaDay<=daysInM?'≈ '+etaDay+'-го':'В след. мес.')) + '</div></div>' +
-        '</div>';
-    }
-
-    // 6. Category Donut SVG
-    let x3DonutMode = "rev";
-    function x3RenderDonut(){
-      const body = $("x3DonutBody");
-      if(!body) return;
-      const src = (last && last.month_orders && last.month_orders.length) ? last.month_orders : x3Orders();
+    // --- 5. Product Catalog, Fee Profile, Cost Audit & RU/EN Dupe Checker ---
+    function x4BuildCatalog(){
+      const all = x4AllOrders();
       const map = {};
-      for(const o of src){
-        const cat = x3CatOf(x3OrderTitle(o));
-        if(!map[cat.k]) map[cat.k] = {k:cat.k, col:cat.col, rev:0, profit:0, n:0};
-        map[cat.k].rev += Number(o.price || 0);
-        const pf = x3OrderProfit(o);
-        if(pf != null) map[cat.k].profit += pf;
-        map[cat.k].n++;
-      }
-      const arr = Object.values(map).sort((a,b)=>Math.max(0,b[x3DonutMode]) - Math.max(0,a[x3DonutMode]));
-      const total = arr.reduce((s,x)=>s + Math.max(0, x[x3DonutMode]), 0);
-      if(!arr.length || total <= 0){
-        body.innerHTML = '<div style="grid-column:1/-1;font-size:11.5px;color:var(--mut,#9ca3af)">Недостаточно данных для разбивки по играм.</div>';
-        return;
-      }
-      const R = 42, C = 2 * Math.PI * R;
-      let off = 0;
-      const segs = arr.map(x=>{
-        const val = Math.max(0, x[x3DonutMode]);
-        const frac = val / total;
-        const len = Math.max(2, frac * C);
-        const s = '<circle cx="56" cy="56" r="'+R+'" fill="none" stroke="'+x.col+'" stroke-width="14" stroke-dasharray="'+len.toFixed(2)+' '+(C-len).toFixed(2)+'" stroke-dashoffset="'+(-off).toFixed(2)+'" stroke-linecap="butt"/>';
-        off += frac * C;
-        return s;
-      }).join("");
-      const leg = arr.slice(0,5).map(x=>{
-        const pct = Math.round((Math.max(0, x[x3DonutMode]) / total) * 100);
-        return '<div class="x3-drow" data-cat="'+esc(x.k)+'">' +
-          '<div class="x3-dl-l"><i class="x3-dl-dot" style="background:'+x.col+'"></i><span class="x3-dl-nm">'+esc(x.k)+'</span></div>' +
-          '<span class="x3-dl-r">'+pct+'% · <span class="pro-money">'+rub(x[x3DonutMode])+'</span></span></div>';
-      }).join("");
-      body.innerHTML =
-        '<div class="x3-donut-box"><svg viewBox="0 0 112 112">'+segs+'</svg>' +
-        '<div class="x3-donut-mid"><div class="x3-dm-v pro-money">'+Math.round(total/1000)+'k</div><div class="x3-dm-l">'+(x3DonutMode==='rev'?'оборот':'чистыми')+'</div></div></div>' +
-        '<div class="x3-dleg">'+leg+'</div>';
-      body.querySelectorAll(".x3-drow").forEach(el=>{
-        el.addEventListener("click", function(){
-          const cat = this.dataset.cat;
-          if(cat === "Другое"){ x3T("Фильтр доступен для основных игр"); return; }
-          const kw = cat.split(" ")[0];
-          const to = $("tOrd"); if(to) to.click();
-          const om = $("osMonth"); if(om) om.click();
-          setTimeout(()=>{
-            const inp = $("ordSearch");
-            if(inp){ inp.value = kw; inp.dispatchEvent(new Event("input",{bubbles:true})); }
-            x3H("light"); x3T("Фильтр: " + cat);
-          }, 120);
-        });
-      });
-    }
-
-    // 7. 12-week mini calendar heatmap
-    function x3RenderMiniCal(){
-      const grid = $("x3CalGrid");
-      if(!grid) return;
-      const dayMap = {};
-      if(proPack && proPack.months){
-        Object.entries(proPack.months).forEach(([ym, mb])=>{
-          (mb.days || []).forEach(dd=>{
-            const k = ym + "-" + pad(dd.d);
-            dayMap[k] = {rev:Number(dd.rev||0), profit:Number(dd.profit||0), n:Number(dd.n||0)};
-          });
-        });
-      }
-      const end = new Date();
-      const totalDays = 84;
-      const start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - (totalDays - 1));
-      let maxR = 1, activeDays = 0;
-      const cells = [];
-      for(let i=0;i<totalDays;i++){
-        const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
-        const ds = iso(d);
-        const rec = dayMap[ds] || {rev:0, profit:0, n:0};
-        if(rec.rev > maxR) maxR = rec.rev;
-        if(rec.n > 0 || rec.rev > 0) activeDays++;
-        cells.push({ds, rec});
-      }
-      grid.innerHTML = cells.map(({ds, rec})=>{
-        const r = rec.rev / maxR;
-        const lv = rec.rev <= 0 ? "" : (r < 0.25 ? "l1" : (r < 0.5 ? "l2" : (r < 0.78 ? "l3" : "l4")));
-        return '<div class="x3-cal-c '+lv+(ds===cur?' sel':'')+'" data-ds="'+ds+'" data-n="'+rec.n+'" data-rev="'+Math.round(rec.rev)+'" data-pf="'+Math.round(rec.profit)+'"></div>';
-      }).join("");
-      if($("x3CalSum")) $("x3CalSum").textContent = activeDays + "/" + totalDays + " дн.";
-      grid.querySelectorAll(".x3-cal-c").forEach(el=>{
-        el.addEventListener("click", function(){
-          const ds = this.dataset.ds, n = this.dataset.n, rev = Number(this.dataset.rev||0), pf = Number(this.dataset.pf||0);
-          if($("x3CalPick")) $("x3CalPick").textContent = ds + ": " + n + " зак. · " + rub(rev) + " (+" + rub(pf) + ")";
-          x3H("light");
-          const dp = $("dp");
-          if(dp){ dp.value = ds; dp.dispatchEvent(new Event("change", {bubbles:true})); }
-          grid.querySelectorAll(".x3-cal-c.sel").forEach(x=>x.classList.remove("sel"));
-          this.classList.add("sel");
-        });
-      });
-      const sc = grid.parentElement;
-      if(sc) sc.scrollLeft = sc.scrollWidth;
-    }
-
-    // 8. Anomaly detector on Orders tab
-    let x3AnomOpen = false;
-    function x3RenderAnomalies(){
-      const box = $("x3AnomBox");
-      if(!box || !last) return;
-      const arr = ordScope === "day" ? (last.orders || []) : (last.month_orders || []);
-      if(!arr.length){ box.classList.add("hide"); return; }
-      const avgP = arr.reduce((s,o)=>s+Number(o.price||0),0) / arr.length;
-      const found = [];
-      const seenDup = {};
-      for(const o of arr){
-        const ttl = x3OrderTitle(o);
-        const by = x3OrderBuyer(o);
-        const pr = Number(o.price || 0);
-        const c = x3OrderCost(o);
-        const pf = x3OrderProfit(o);
-        if(pf != null && pf < 0) found.push({cls:"r", tag:"МИНУС", txt:ttl, q:ttl, val:rub(pf)});
-        else if(c == null) found.push({cls:"y", tag:"НЕТ ЦЕНЫ", txt:ttl, q:ttl, val:rub(pr)});
-        else if(pr > 0 && pf != null && (pf/pr)*100 < 10) found.push({cls:"y", tag:"МАРЖА <10%", txt:ttl, q:ttl, val:((pf/pr)*100).toFixed(0)+"%"});
-        if(avgP > 0 && pr >= avgP * 2.4 && pr >= 500) found.push({cls:"b", tag:"КРУПНЫЙ", txt:by||ttl, q:by||ttl, val:rub(pr)});
-        const dk = x3OrderDate(o) + "|" + by.toLowerCase() + "|" + ttl.toLowerCase();
-        if(by && seenDup[dk]) found.push({cls:"y", tag:"ПОВТОР", txt:by+" · "+ttl, q:by, val:rub(pr)});
-        seenDup[dk] = true;
-      }
-      box.classList.remove("hide");
-      if(!found.length){
-        box.classList.add("ok");
-        box.innerHTML = '<div class="x3-anom-h"><span>✅ Аномалий не найдено</span><span class="x3-pill">Чисто</span></div>';
-        return;
-      }
-      box.classList.remove("ok");
-      const show = found.slice(0, 8);
-      box.innerHTML =
-        '<div class="x3-anom-h" id="x3AnomTog"><span>🛡️ Контроль потерь (' + found.length + ')</span><span class="x3-pill">' + (x3AnomOpen?'Скрыть':'Открыть') + '</span></div>' +
-        (x3AnomOpen ? ('<div class="x3-anom-list">' + show.map(f=>
-          '<div class="x3-anom-it" data-q="'+esc(f.q)+'">' +
-          '<div style="display:flex;align-items:center;gap:6px;min-width:0"><span class="x3-anom-tag '+f.cls+'">'+f.tag+'</span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(f.txt)+'</span></div>' +
-          '<b class="pro-money" style="flex-shrink:0">'+f.val+'</b></div>'
-        ).join("") + '</div>') : '');
-      const tgBtn = $("x3AnomTog");
-      if(tgBtn) tgBtn.addEventListener("click", ()=>{ x3AnomOpen = !x3AnomOpen; x3RenderAnomalies(); x3H("light"); });
-      box.querySelectorAll(".x3-anom-it").forEach(it=>{
-        it.addEventListener("click", function(){
-          const inp = $("ordSearch");
-          if(inp){ inp.value = this.dataset.q || ""; inp.dispatchEvent(new Event("input",{bubbles:true})); x3H("light"); }
-        });
-      });
-    }
-
-    // 9. Spotlight search
-    function x3RenderSpot(q){
-      const list = $("x3SpotList");
-      if(!list) return;
-      const s = String(q || "").trim().toLowerCase();
-      const actions = [
-        {ic:"🎛️", t:"Симулятор «Что если?»", s:"Подбор плана и маржи", fn:()=>x3OpenSim()},
-        {ic:"👥", t:"CRM клиентов", s:"Полная база, LTV, шаблоны", fn:()=>x3OpenCrm()},
-        {ic:"📝", t:"Сводка дня / месяца", s:"Готовый текст для Telegram", fn:()=>x3OpenRep()},
-        {ic:"💱", t:"Конвертер валют", s:"RUB / USDT / USD / EUR / TRY", fn:()=>x3OpenFx()},
-        {ic:"📌", t:"Заметки продавца", s:"Быстрый блокнот с тегами", fn:()=>x3OpenNotes()},
-        {ic:"🧮", t:"Калькулятор маржи", s:"Комиссия и наценка", fn:()=>{ x3CloseAll(); const b=$("bXCalc"); if(b) b.click(); }},
-        {ic:"👁️", t:"Режим приватности", s:"Скрыть / показать суммы", fn:()=>{ x3CloseAll(); const b=$("bPriv"); if(b) b.click(); }},
-        {ic:"🖤", t:"AMOLED режим", s:"Глубокий чёрный фон", fn:()=>{ x3CloseAll(); const b=$("swAmoled"); if(b) b.click(); }},
-        {ic:"🧘", t:"Режим «Фокус»", s:"Чистый экран без лишнего", fn:()=>{ x3CloseAll(); x3ToggleZen(); }},
-        {ic:"📊", t:"Экспорт CSV", s:"Скачать заказы месяца", fn:()=>{ x3CloseAll(); const b=$("rowX2Csv"); if(b) b.click(); }}
-      ];
-      const out = [];
-      actions.filter(a=>!s || (a.t+" "+a.s).toLowerCase().includes(s)).slice(0, s?5:10).forEach(a=>{
-        out.push({ic:a.ic, t:a.t, s:a.s, fn:a.fn});
-      });
-      if(s.length >= 2){
-        const ords = x3Orders();
-        ords.filter(o=>(x3OrderTitle(o)+" "+x3OrderBuyer(o)+" "+o.price).toLowerCase().includes(s)).slice(0, 10).forEach(o=>{
-          out.push({ic:"📦", t:x3OrderTitle(o), s:(x3OrderBuyer(o)||"—")+" · "+x3OrderDate(o)+" · "+rub(o.price), fn:()=>{
-            x3CloseAll();
-            const to=$("tOrd"); if(to) to.click();
-            const om=$("osMonth"); if(om) om.click();
-            setTimeout(()=>{ const inp=$("ordSearch"); if(inp){ inp.value=x3OrderBuyer(o)||x3OrderTitle(o); inp.dispatchEvent(new Event("input",{bubbles:true})); } }, 100);
-          }});
-        });
-        if(proPack && proPack.months){
-          Object.values(proPack.months).forEach(mb=>{
-            (mb.reviews||[]).filter(r=>String(r.text||r.comment||"").toLowerCase().includes(s)).slice(0,3).forEach(r=>{
-              out.push({ic:"⭐", t:String(r.text||r.comment||"").slice(0,48), s:(r.buyer||r.user||"Отзыв")+" · "+Number(r.rating||r.stars||5)+"★", fn:()=>{
-                x3CloseAll(); const tr=$("tRev"); if(tr) tr.click();
-              }});
-            });
-          });
+      const fee = x4GetFee();
+      const drafts = x4GetDrafts();
+      all.forEach(o=>{
+        const raw = x4Title(o);
+        if(!raw) return;
+        const k = x4Norm(raw);
+        if(!map[k]) map[k] = {key:k, title:raw, game:x4GameOf(raw), n:0, rev:0, lastPrice:0, lastCost:null, origCost:null, lastDate:""};
+        const it = map[k];
+        it.n++;
+        const pr = x4Price(o);
+        it.rev += pr;
+        const d = x4Date(o);
+        if(d >= it.lastDate){
+          it.lastDate = d;
+          it.lastPrice = pr;
+          if(o.cost !== null && o.cost !== undefined && !isNaN(Number(o.cost))) it.origCost = Number(o.cost);
+        } else if(it.origCost === null && o.cost !== null && o.cost !== undefined && !isNaN(Number(o.cost))){
+          it.origCost = Number(o.cost);
         }
-      }
-      if(!out.length){ list.innerHTML = '<div style="padding:14px;text-align:center;color:var(--mut,#9ca3af);font-size:12px">Ничего не найдено</div>'; return; }
-      list.innerHTML = out.map((x,i)=>'<div class="x3-item" data-si="'+i+'"><div style="display:flex;align-items:center;gap:9px;min-width:0"><span style="font-size:17px">'+x.ic+'</span><div style="min-width:0"><div class="x3-it-t" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(x.t)+'</div><div class="x3-it-s" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(x.s)+'</div></div></div><span style="color:var(--mut,#9ca3af)">→</span></div>').join("");
-      list.querySelectorAll(".x3-item").forEach(el=>{ el.addEventListener("click", ()=>out[Number(el.dataset.si)].fn()); });
+      });
+      return Object.values(map).map(it=>{
+        const avgPrice = it.n > 0 ? it.rev / it.n : it.lastPrice;
+        const hasDraft = drafts[it.key] !== undefined && drafts[it.key] !== null && drafts[it.key] !== "";
+        const cost = hasDraft ? Number(drafts[it.key]) : it.origCost;
+        const netRev = it.rev * (1 - fee/100);
+        const totProf = cost !== null ? netRev - cost * it.n : null;
+        const unitProf = cost !== null ? avgPrice * (1 - fee/100) - cost : null;
+        const marg = (avgPrice > 0 && unitProf !== null) ? (unitProf / avgPrice) * 100 : null;
+        return Object.assign({}, it, {avgPrice, cost, hasDraft, totProf, unitProf, marg, canon:x4Canon(it.title)});
+      });
     }
-    function x3OpenSpot(){ x3Open("x3SpotModal"); x3RenderSpot(""); setTimeout(()=>{ const i=$("x3SpotIn"); if(i){ i.value=""; i.focus(); } }, 160); }
-    if($("bX3Spot")) $("bX3Spot").addEventListener("click", x3OpenSpot);
-    if($("x3SpotIn")) $("x3SpotIn").addEventListener("input", function(){ x3RenderSpot(this.value); });
 
-    // 10. Simulator
-    function x3SimCalc(){
-      const o = Number($("x3sOrd").value || 10);
-      const chk = Number($("x3sChk").value || 400);
-      const mar = Number($("x3sMar").value || 25);
-      const d = Number($("x3sDay").value || 30);
-      $("x3sOrdV").textContent = o;
-      $("x3sChkV").textContent = rub(chk);
-      $("x3sMarV").textContent = mar + "%";
-      $("x3sDayV").textContent = d;
-      const rev = o * chk * d;
-      const pf = rev * (mar / 100);
-      const goal = x3Goal();
-      const gap = pf - goal;
-      $("x3sRev").textContent = rub(rev);
-      $("x3sProf").textContent = rub(pf);
-      $("x3sGap").textContent = (gap >= 0 ? "+" : "") + rub(gap);
-      $("x3sGap").style.color = gap >= 0 ? "#34d399" : "#fb7185";
-      return {o, chk, mar, d, rev, pf};
+    function x4FindDupes(cat){
+      const byC = {};
+      cat.forEach(it=>{
+        if(it.canon.length < 4) return;
+        if(!byC[it.canon]) byC[it.canon] = [];
+        byC[it.canon].push(it.title);
+      });
+      return Object.values(byC).filter(g => g.length >= 2);
     }
-    function x3OpenSim(){
-      const mN = (last && Number(last.m_n)) || 0;
-      const mR = (last && Number(last.m_rev)) || 0;
-      const mP = (last && Number(last.m_profit)) || 0;
-      const sel = (last && Number(last.sel)) || 1;
-      if(mN > 0){
-        $("x3sOrd").value = Math.max(1, Math.min(60, Math.round(mN / sel)));
-        $("x3sChk").value = Math.max(50, Math.min(3000, Math.round((mR / mN) / 25) * 25));
-        if(mR > 0) $("x3sMar").value = Math.max(5, Math.min(75, Math.round((mP / mR) * 100)));
-      }
-      x3SimCalc();
-      x3Open("x3SimSheet");
-    }
-    ["x3sOrd","x3sChk","x3sMar","x3sDay"].forEach(id=>{ if($(id)) $(id).addEventListener("input", x3SimCalc); });
-    if($("x3sApplyGoal")) $("x3sApplyGoal").addEventListener("click", ()=>{
-      const r = x3SimCalc();
-      const tgt = Math.max(1000, Math.round(r.pf / 500) * 500);
-      if(typeof setGoal === "function"){ setGoal(tgt); x3T("Цель обновлена: " + rub(tgt) + " 🎯"); try{ renderProHome(); }catch(e){} }
-      else x3T("План: " + rub(tgt));
-      x3CloseAll();
-    });
-    if($("x3sCopy")) $("x3sCopy").addEventListener("click", ()=>{
-      const r = x3SimCalc();
-      x3C("План TOKZY SHOP: " + r.o + " зак./день × " + rub(r.chk) + " × маржа " + r.mar + "% × " + r.d + " дн. = оборот " + rub(r.rev) + ", чистыми " + rub(r.pf), "Симуляция скопирована");
-    });
 
-    // 11. CRM sheet
-    let x3CrmTag = "all";
-    function x3BuildCrmData(){
-      const all = x3Orders();
-      const map = {};
-      const nowMs = Date.now();
-      for(const o of all){
-        const raw = x3OrderBuyer(o);
-        if(!raw || raw === "—") continue;
-        const k = raw.toLowerCase();
-        if(!map[k]) map[k] = {name:raw, n:0, sum:0, prof:0, last:"", cats:{}};
-        map[k].n++;
-        map[k].sum += Number(o.price || 0);
-        const pf = x3OrderProfit(o); if(pf != null) map[k].prof += pf;
-        const d = x3OrderDate(o); if(d > map[k].last) map[k].last = d;
-        const ck = x3CatOf(x3OrderTitle(o)).k;
-        map[k].cats[ck] = (map[k].cats[ck] || 0) + 1;
-      }
-      return Object.values(map).map(b=>{
-        const daysAgo = b.last ? Math.max(0, Math.floor((nowMs - pISO(b.last).getTime()) / 86400000)) : 999;
-        const fav = Object.entries(b.cats).sort((a,c)=>c[1]-a[1])[0];
-        const status = (b.sum >= 3000 || b.n >= 5) ? "vip" : ((b.n >= 2 && daysAgo >= 14) ? "slp" : (b.n >= 2 ? "rep" : "new"));
-        return {...b, daysAgo, fav: fav ? fav[0] : "—", status};
-      }).sort((a,b)=>b.sum - a.sum);
+    let x4PriceFilt = "all", x4EditItem = null, x4ItCur = "RUB";
+    function x4RenderFeeStrip(){
+      const st = $("x4FeeStrip");
+      if(!st) return;
+      const curFee = x4GetFee();
+      const presets = [{v:0,l:"TG 0%"},{v:5,l:"5%"},{v:8,l:"8%"},{v:10,l:"Playerok ~10%"},{v:12,l:"FunPay ~12%"},{v:15,l:"15%"}];
+      st.innerHTML = presets.map(p=>'<button type="button" class="x4-chip'+(Math.abs(curFee-p.v)<0.05?' on':'')+'" data-fv="'+p.v+'">'+p.l+'</button>').join("") +
+        '<button type="button" class="x4-chip" id="x4FeeCust">Своя ('+curFee+'%)</button>';
+      st.querySelectorAll("[data-fv]").forEach(b=>b.addEventListener("click", function(){
+        x4Store.set("tokzy_x4_fee", this.dataset.fv); x4RenderFeeStrip(); x4RenderPriceSheet(); x4H("light");
+      }));
+      const cb = $("x4FeeCust");
+      if(cb) cb.addEventListener("click", ()=>{
+        const v = prompt("Комиссия площадки, %", String(curFee));
+        if(v === null) return;
+        const n = parseFloat(v.replace(",", "."));
+        if(!isNaN(n) && n >= 0 && n < 60){
+          x4Store.set("tokzy_x4_fee", String(n)); x4RenderFeeStrip(); x4RenderPriceSheet(); x4T("Комиссия: " + n + "%");
+        }
+      });
     }
-    function x3RenderCrm(){
-      const list = $("x3CrmList");
+
+    function x4UpdateMissBadges(){
+      const cat = x4BuildCatalog();
+      const miss = cat.filter(x => x.cost === null).length;
+      const mb = $("x4MissBadge");
+      if(mb){ mb.textContent = String(miss); mb.classList.toggle("hide", miss === 0); }
+      const pm = $("x4ProfMissC");
+      if(pm) pm.textContent = miss > 0 ? ("Нет: " + miss) : "Всё OK";
+    }
+
+    function x4RenderPriceSheet(){
+      const cat = x4BuildCatalog();
+      const missArr = cat.filter(x=>x.cost===null);
+      const lowArr = cat.filter(x=>x.marg!==null && x.marg>=0 && x.marg<15);
+      const negArr = cat.filter(x=>x.marg!==null && x.marg<0);
+
+      if($("x4PriceKpis")){
+        $("x4PriceKpis").innerHTML =
+          '<div class="x4-tile"><div class="x4-tl">Товаров</div><div class="x4-tv">'+cat.length+'</div></div>' +
+          '<div class="x4-tile"><div class="x4-tl">Без закупки</div><div class="x4-tv '+(missArr.length?'r':'g')+'">'+missArr.length+'</div></div>' +
+          '<div class="x4-tile"><div class="x4-tl">Маржа &lt;15%</div><div class="x4-tv '+((lowArr.length+negArr.length)?'y':'g')+'">'+(lowArr.length+negArr.length)+'</div></div>';
+      }
+
+      const dw = $("x4DupeWarn");
+      if(dw){
+        const dupes = x4FindDupes(cat);
+        if(dupes.length){
+          dw.innerHTML = '<div class="x4-dupe-box"><b>Похожие RU/EN названия ('+dupes.length+'):</b> ' +
+            dupes.slice(0,3).map(g=>esc(g.join(" / "))).join(" · ") + '</div>';
+        } else dw.innerHTML = "";
+      }
+
+      const q = x4Norm(($("x4PriceSearch") && $("x4PriceSearch").value) || "");
+      let rows = cat.slice();
+      if(x4PriceFilt === "nocost") rows = rows.filter(x=>x.cost===null);
+      else if(x4PriceFilt === "low") rows = rows.filter(x=>x.marg!==null && x.marg>=0 && x.marg<15);
+      else if(x4PriceFilt === "neg") rows = rows.filter(x=>x.marg!==null && x.marg<0);
+      else if(x4PriceFilt === "top") rows.sort((a,b)=>(b.totProf||-9e9)-(a.totProf||-9e9));
+      if(x4PriceFilt !== "top") rows.sort((a,b)=>(a.cost===null?-1:1)-(b.cost===null?-1:1) || b.n-a.n);
+      if(q) rows = rows.filter(x=>(x.title+" "+x.game).toLowerCase().includes(q));
+
+      const list = $("x4PriceList");
       if(!list) return;
-      const q = ($("x3CrmIn") && $("x3CrmIn").value || "").trim().toLowerCase();
-      let arr = x3BuildCrmData();
-      if(x3CrmTag !== "all") arr = arr.filter(b=> x3CrmTag==="rep" ? b.n>=2 : b.status===x3CrmTag);
-      if(q) arr = arr.filter(b=>(b.name+" "+b.fav).toLowerCase().includes(q));
-      if(!arr.length){ list.innerHTML = '<div style="padding:14px;text-align:center;color:var(--mut,#9ca3af);font-size:12px">Клиенты не найдены</div>'; return; }
-      const lbl = {vip:["VIP","vip"], rep:["СВОЙ",""], slp:["СПИТ","slp"], new:["НОВЫЙ","new"]};
-      list.innerHTML = arr.slice(0, 60).map((b,i)=>{
-        const st = lbl[b.status] || ["",""];
-        return '<div class="x3-item" data-ci="'+i+'" style="flex-direction:column;align-items:stretch;gap:5px">' +
-          '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">' +
-            '<div style="display:flex;align-items:center;gap:6px;min-width:0"><b class="x3-it-t" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(b.name)+'</b><span class="x3-badge '+st[1]+'">'+st[0]+'</span></div>' +
-            '<b class="pro-money" style="font-size:12px;color:#34d399;flex-shrink:0">'+rub(b.sum)+'</b>' +
-          '</div>' +
-          '<div class="x3-it-s" style="display:flex;justify-content:space-between"><span>'+b.n+' зак. · '+esc(b.fav)+'</span><span>'+(b.daysAgo<900?b.daysAgo+' дн. назад':'—')+'</span></div>' +
-          '<div style="display:flex;gap:5px;margin-top:2px">' +
-            '<button type="button" class="x3-pill" data-cm="hi" data-nm="'+esc(b.name)+'">Привет</button>' +
-            '<button type="button" class="x3-pill" data-cm="back" data-nm="'+esc(b.name)+'">Возврат</button>' +
-            '<button type="button" class="x3-pill" data-cm="rev" data-nm="'+esc(b.name)+'">Отзыв</button>' +
-            '<button type="button" class="x3-pill acc" data-cm="flt" data-nm="'+esc(b.name)+'">Заказы</button>' +
-          '</div></div>';
+      if(!rows.length){ list.innerHTML = '<div class="x4-muted" style="text-align:center;padding:16px">Ничего не найдено</div>'; return; }
+      list.innerHTML = rows.slice(0,120).map((it,i)=>{
+        const badge = it.cost===null ? '<span class="x4-tag r">нет цены</span>'
+          : (it.marg<0 ? '<span class="x4-tag r">минус</span>'
+          : (it.marg<15 ? '<span class="x4-tag y">'+it.marg.toFixed(0)+'%</span>'
+          : '<span class="x4-tag g">'+it.marg.toFixed(0)+'%</span>'));
+        const dr = it.hasDraft ? ' <span class="x4-tag b">черн.</span>' : '';
+        return '<div class="x4-row" data-pi="'+i+'">' +
+          '<div style="min-width:0"><div class="x4-row-t" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(it.title)+'</div>' +
+          '<div class="x4-row-s">'+esc(it.game)+' · '+it.n+' шт. · ср. '+rub(it.avgPrice)+(it.cost!==null?' · зак. '+rub(it.cost):'')+dr+'</div></div>' +
+          '<div style="text-align:right;flex-shrink:0">'+badge+'<div class="x4-pv '+(it.totProf===null?'':(it.totProf>=0?'g':'r'))+' pro-money" style="margin-top:3px">'+(it.totProf!==null?((it.totProf>=0?'+':'')+rub(it.totProf)):'—')+'</div></div></div>';
       }).join("");
-      list.querySelectorAll("[data-cm]").forEach(btn=>{
-        btn.addEventListener("click", function(e){
-          e.stopPropagation();
-          const nm = this.dataset.nm || "", m = this.dataset.cm;
-          if(m==="hi") x3C("Привет, " + nm + "! Спасибо за покупку в TOKZY SHOP 💚 Если понадобится ещё — пиши в любое время!", "Приветствие скопировано");
-          else if(m==="back") x3C("Привет, " + nm + "! Давно не виделись 🙂 В TOKZY SHOP сейчас выгодные цены на пополнение — заглядывай, сделаю приятную скидку!", "Текст возврата скопирован");
-          else if(m==="rev") x3C("Привет, " + nm + "! Буду очень благодарен за пару слов в отзыве — это сильно помогает TOKZY SHOP ⭐", "Запрос отзыва скопирован");
-          else if(m==="flt"){ x3CloseAll(); const to=$("tOrd"); if(to) to.click(); const om=$("osMonth"); if(om) om.click(); setTimeout(()=>{ const inp=$("ordSearch"); if(inp){ inp.value=nm; inp.dispatchEvent(new Event("input",{bubbles:true})); } },100); }
-        });
+      list.querySelectorAll(".x4-row").forEach(el=>{
+        el.addEventListener("click", ()=>x4EditProduct(rows[Number(el.dataset.pi)]));
       });
     }
-    function x3OpenCrm(){ x3Open("x3CrmSheet"); x3RenderCrm(); }
-    if($("x3CrmIn")) $("x3CrmIn").addEventListener("input", x3RenderCrm);
-    if($("x3CrmTags")) $("x3CrmTags").querySelectorAll(".x3-tag").forEach(b=>{
-      b.addEventListener("click", function(){
-        $("x3CrmTags").querySelectorAll(".x3-tag").forEach(x=>x.classList.remove("on"));
-        this.classList.add("on"); x3CrmTag = this.dataset.ct; x3RenderCrm();
-      });
-    });
 
-    // 12. Report composer
-    let x3RepType = "short", x3RepPer = "day";
-    function x3BuildReport(){
-      if(!last) return "Нет данных.";
-      const isD = x3RepPer === "day";
-      const dObj = (last.days && last.days[(last.sel||1)-1]) || {rev:0,profit:0,n:0};
-      const rev = isD ? Number(dObj.rev||0) : Number(last.m_rev||0);
-      const prof = isD ? Number(dObj.profit||0) : Number(last.m_profit||0);
-      const cnt = isD ? Number(dObj.n||0) : Number(last.m_n||0);
-      const avg = cnt > 0 ? rev / cnt : 0;
-      const marg = rev > 0 ? (prof / rev) * 100 : 0;
-      const perLbl = isD ? (cur || "") : (cur || "").slice(0,7);
-      if(x3RepType === "pub"){
-        return "🔥 TOKZY SHOP — итоги " + (isD ? "за " + perLbl : "за месяц " + perLbl) + "\n\n" +
-          "✅ Выполнено заказов: " + cnt + "\n" +
-          "💎 Средний чек: " + rub(avg) + "\n" +
-          "⭐ Работаем быстро и безопасно!\n\n" +
-          "Заказы и пополнение — пишите @TT_TOKZY";
+    function x4CalcItemEditor(){
+      if(!x4EditItem) return;
+      const buy = parseFloat(($("x4ItBuy") && $("x4ItBuy").value) || "");
+      const sell = parseFloat(($("x4ItSell") && $("x4ItSell").value) || "0") || 0;
+      const fee = x4GetFee();
+      const rate = x4GetUsdt();
+      const costRub = isNaN(buy) ? null : (x4ItCur === "USDT" ? buy * rate : buy);
+      const prof = costRub !== null ? sell * (1 - fee/100) - costRub : null;
+      const marg = (sell > 0 && prof !== null) ? (prof / sell) * 100 : null;
+      if($("x4ItRes")){
+        $("x4ItRes").innerHTML =
+          '<div class="x4-tile"><div class="x4-tl">Закупка ₽</div><div class="x4-tv">'+(costRub!==null?rub(costRub):'—')+'</div></div>' +
+          '<div class="x4-tile"><div class="x4-tl">Чист. (-'+fee+'%)</div><div class="x4-tv '+(prof===null?'':(prof>=0?'g':'r'))+'">'+(prof!==null?((prof>=0?'+':'')+rub(prof)):'—')+'</div></div>' +
+          '<div class="x4-tile"><div class="x4-tl">Маржа</div><div class="x4-tv '+(marg===null?'':(marg>=20?'g':(marg>=0?'y':'r')))+'">'+(marg!==null?marg.toFixed(1)+'%':'—')+'</div></div>';
       }
-      if(x3RepType === "short"){
-        return "TOKZY SHOP · " + perLbl + "\n" +
-          "Заказов: " + cnt + " | Оборот: " + rub(rev) + "\n" +
-          "Чистыми: " + rub(prof) + " (" + marg.toFixed(1) + "%) | Ср. чек: " + rub(avg);
+      return {costRub, sell, prof, marg};
+    }
+
+    function x4EditProduct(it){
+      x4EditItem = it;
+      x4ItCur = "RUB";
+      if($("x4ItTitle")) $("x4ItTitle").textContent = it.title;
+      if($("x4ItBuy")) $("x4ItBuy").value = it.cost !== null ? String(Math.round(it.cost * 100) / 100) : "";
+      if($("x4ItSell")) $("x4ItSell").value = String(Math.round(it.avgPrice || it.lastPrice || 0));
+      if($("x4ItBuyLbl")) $("x4ItBuyLbl").textContent = "Закупка (₽)";
+      document.querySelectorAll("#x4ItCurSeg button").forEach(b=>b.classList.toggle("on", b.dataset.c==="RUB"));
+      x4CalcItemEditor();
+      x4OpenItemSheet();
+    }
+    ["x4ItBuy","x4ItSell"].forEach(id=>{ if($(id)) $(id).addEventListener("input", x4CalcItemEditor); });
+    document.querySelectorAll("#x4ItCurSeg button").forEach(b=>b.addEventListener("click", function(){
+      const next = this.dataset.c;
+      if(next === x4ItCur) return;
+      const v = parseFloat($("x4ItBuy").value);
+      const rate = x4GetUsdt();
+      if(!isNaN(v)){
+        $("x4ItBuy").value = next === "USDT" ? (v / rate).toFixed(2) : Math.round(v * rate).toString();
       }
-      const goal = x3Goal();
-      const pct = ((Number(last.m_profit||0) / Math.max(1, goal)) * 100).toFixed(0);
-      const arr = isD ? (last.orders||[]) : (last.month_orders||[]);
-      const tc = {};
-      arr.forEach(o=>{ const t = x3OrderTitle(o); tc[t] = (tc[t]||0)+1; });
-      const top = Object.entries(tc).sort((a,b)=>b[1]-a[1]).slice(0,3).map((x,i)=>(i+1)+". "+x[0]+" ("+x[1]+" шт.)").join("\n");
-      return "📊 Подробная сводка TOKZY SHOP (" + perLbl + ")\n\n" +
-        "• Заказов: " + cnt + "\n" +
-        "• Оборот: " + rub(rev) + "\n" +
-        "• Чистая прибыль: " + rub(prof) + "\n" +
-        "• Маржа: " + marg.toFixed(1) + "%\n" +
-        "• Средний чек: " + rub(avg) + "\n" +
-        "• План месяца: " + pct + "% от " + rub(goal) + "\n\n" +
-        (top ? "Топ продаж:\n" + top : "");
-    }
-    function x3OpenRep(){ if($("x3RepOut")) $("x3RepOut").value = x3BuildReport(); x3Open("x3RepSheet"); }
-    if($("x3RepTabs")) $("x3RepTabs").querySelectorAll(".x3-tag").forEach(b=>{
-      b.addEventListener("click", function(){
-        $("x3RepTabs").querySelectorAll(".x3-tag").forEach(x=>x.classList.remove("on"));
-        this.classList.add("on"); x3RepType = this.dataset.rt; $("x3RepOut").value = x3BuildReport();
-      });
+      x4ItCur = next;
+      $("x4ItBuyLbl").textContent = next === "USDT" ? "Закупка (USDT, курс " + rate.toFixed(2) + ")" : "Закупка (₽)";
+      document.querySelectorAll("#x4ItCurSeg button").forEach(x=>x.classList.toggle("on", x===this));
+      x4CalcItemEditor();
+    }));
+    document.querySelectorAll("#x4ItTargets button").forEach(b=>b.addEventListener("click", function(){
+      const r = x4CalcItemEditor();
+      if(!r || r.costRub === null){ x4T("Сначала введи закупку"); return; }
+      const tm = Number(this.dataset.tm || 25) / 100;
+      const denom = (1 - x4GetFee()/100) - tm;
+      if(denom > 0.05){
+        const rec = Math.ceil(r.costRub / denom);
+        $("x4ItSell").value = String(rec);
+        x4CalcItemEditor(); x4H("light");
+      }
+    }));
+    if($("x4ItSaveDraft")) $("x4ItSaveDraft").addEventListener("click", ()=>{
+      if(!x4EditItem) return;
+      const r = x4CalcItemEditor();
+      const drafts = x4GetDrafts();
+      if(r && r.costRub !== null) drafts[x4EditItem.key] = Math.round(r.costRub * 100) / 100;
+      else delete drafts[x4EditItem.key];
+      x4Store.setJson("tokzy_x4_cost_drafts", drafts);
+      x4H("success"); x4T("Сохранено в аудит");
+      x4CloseItemSheet(); x4RenderPriceSheet(); x4UpdateMissBadges();
     });
-    if($("x3RepPer")) $("x3RepPer").querySelectorAll(".x3-tag").forEach(b=>{
-      b.addEventListener("click", function(){
-        $("x3RepPer").querySelectorAll(".x3-tag").forEach(x=>x.classList.remove("on"));
-        this.classList.add("on"); x3RepPer = this.dataset.rp; $("x3RepOut").value = x3BuildReport();
-      });
+    if($("x4ItCopyBot")) $("x4ItCopyBot").addEventListener("click", ()=>{
+      if(!x4EditItem) return;
+      const r = x4CalcItemEditor();
+      if(!r || r.costRub === null){ x4T("Укажи закупку"); return; }
+      x4Copy("/cost " + x4EditItem.title + " " + (Math.round(r.costRub*100)/100), "Команда /cost скопирована");
     });
-    if($("x3RepCopy")) $("x3RepCopy").addEventListener("click", ()=>x3C($("x3RepOut").value, "Сводка скопирована 📝"));
-
-    // 13. Multi-currency FX converter
-    let x3FxLock = false;
-    function x3FxRates(){
-      const usdt = Math.max(1, parseFloat(($("x3fxRate") && $("x3fxRate").value) || localStorage.getItem("tokzy_usdt_rate") || "87.43") || 87.43);
-      localStorage.setItem("tokzy_usdt_rate", String(usdt));
-      return {RUB:1, USDT:usdt, USD:usdt, EUR:usdt*1.075, TRY:usdt/35.2};
-    }
-    function x3FxSync(src){
-      if(x3FxLock) return;
-      x3FxLock = true;
-      const r = x3FxRates();
-      const val = parseFloat(($("x3fx"+src) && $("x3fx"+src).value) || "0") || 0;
-      const inRub = val * r[src];
-      ["RUB","USDT","USD","EUR","TRY"].forEach(k=>{
-        if(k === src) return;
-        const el = $("x3fx"+k);
-        if(el) el.value = (inRub / r[k]).toFixed(k==="RUB"?0:2);
-      });
-      if($("x3rUSDT")) $("x3rUSDT").textContent = r.USDT.toFixed(2);
-      if($("x3rUSD")) $("x3rUSD").textContent = "~"+r.USD.toFixed(2);
-      if($("x3rEUR")) $("x3rEUR").textContent = "~"+r.EUR.toFixed(2);
-      if($("x3rTRY")) $("x3rTRY").textContent = "~"+r.TRY.toFixed(2);
-      x3FxLock = false;
-    }
-    function x3OpenFx(){
-      const saved = localStorage.getItem("tokzy_usdt_rate");
-      if(saved && $("x3fxRate")) $("x3fxRate").value = saved;
-      x3FxSync("RUB");
-      x3Open("x3FxSheet");
-    }
-    ["RUB","USDT","USD","EUR","TRY"].forEach(k=>{ if($("x3fx"+k)) $("x3fx"+k).addEventListener("input", ()=>x3FxSync(k)); });
-    if($("x3fxRate")) $("x3fxRate").addEventListener("input", ()=>x3FxSync("RUB"));
-    document.querySelectorAll("[data-x3rf]").forEach(b=>b.addEventListener("click", function(){
-      const d = parseFloat(this.dataset.x3rf||0);
-      $("x3fxRate").value = Math.max(10, (parseFloat($("x3fxRate").value)||87.43) + d).toFixed(2);
-      x3FxSync("RUB");
+    if($("x4ItCopyCsv")) $("x4ItCopyCsv").addEventListener("click", ()=>{
+      if(!x4EditItem) return;
+      const r = x4CalcItemEditor();
+      const c = (r && r.costRub !== null) ? (Math.round(r.costRub*100)/100) : "";
+      x4Copy(x4EditItem.title + ";" + c, "Строка CSV скопирована");
+    });
+    if($("x4ItFindOrd")) $("x4ItFindOrd").addEventListener("click", ()=>{
+      if(!x4EditItem) return;
+      const nm = x4EditItem.title;
+      x4CloseAll();
+      const to = $("tOrd"); if(to) to.click();
+      const om = $("osMonth"); if(om) om.click();
+      setTimeout(()=>{ const i = $("ordSearch"); if(i){ i.value = nm; i.dispatchEvent(new Event("input",{bubbles:true})); } }, 120);
+    });
+    if($("x4CopyCostCsv")) $("x4CopyCostCsv").addEventListener("click", ()=>{
+      const cat = x4BuildCatalog().filter(x => x.hasDraft || x.cost === null);
+      if(!cat.length){ x4T("Все закупки заполнены"); return; }
+      const txt = cat.map(x => x.title + ";" + (x.cost !== null ? x.cost : "")).join("\n");
+      x4Copy(txt, "Скопировано строк: " + cat.length);
+    });
+    if($("x4CopyCostCmds")) $("x4CopyCostCmds").addEventListener("click", ()=>{
+      const cat = x4BuildCatalog().filter(x => x.hasDraft && x.cost !== null);
+      if(!cat.length){ x4T("Сначала задай черновые закупки"); return; }
+      const txt = cat.map(x => "/cost " + x.title + " " + x.cost).join("\n");
+      x4Copy(txt, "Скопировано команд /cost: " + cat.length);
+    });
+    if($("x4PriceSearch")) $("x4PriceSearch").addEventListener("input", x4RenderPriceSheet);
+    if($("x4PriceFilt")) $("x4PriceFilt").querySelectorAll(".x4-chip").forEach(b=>b.addEventListener("click", function(){
+      $("x4PriceFilt").querySelectorAll(".x4-chip").forEach(x=>x.classList.remove("on"));
+      this.classList.add("on"); x4PriceFilt = this.dataset.pf; x4RenderPriceSheet();
     }));
-    document.querySelectorAll("[data-x3preset]").forEach(b=>b.addEventListener("click", function(){
-      $("x3fxRUB").value = this.dataset.x3preset; x3FxSync("RUB");
-    }));
+    function x4OpenPrice(){ x4RenderFeeStrip(); x4RenderPriceSheet(); x4Open("x4PriceSheet"); }
 
-    // 14. Persistent Notes
-    let x3NoteTag = "Закупка";
-    function x3LoadNotes(){ try{ return JSON.parse(localStorage.getItem("tokzy_x3_notes") || "[]"); }catch(e){ return []; } }
-    function x3SaveNotes(a){ try{ localStorage.setItem("tokzy_x3_notes", JSON.stringify(a)); }catch(e){} x3RenderNoteBadge(); }
-    function x3RenderNoteBadge(){
-      const b = $("x3NoteCnt");
-      if(!b) return;
-      const openCnt = x3LoadNotes().filter(n=>!n.done).length;
-      b.textContent = String(openCnt);
-    }
-    function x3RenderNotes(){
-      const list = $("x3NoteList");
-      if(!list) return;
-      const arr = x3LoadNotes();
-      if(!arr.length){ list.innerHTML = '<div style="padding:14px;text-align:center;color:var(--mut,#9ca3af);font-size:12px">Пока пусто. Запиши курс, обещание или идею.</div>'; return; }
-      list.innerHTML = arr.map((n,i)=>
-        '<div class="x3-note'+(n.done?' done':'')+'">' +
-        '<input type="checkbox" data-nc="'+i+'" '+(n.done?'checked':'')+' style="margin-top:3px;accent-color:var(--acc,#10b981)">' +
-        '<div style="flex:1;min-width:0"><span class="x3-badge" style="margin-bottom:3px">'+esc(n.tag||'Заметка')+'</span><div style="font-size:12px;color:#fff;word-break:break-word">'+esc(n.txt)+'</div></div>' +
-        '<button type="button" class="x3-pill" data-nd="'+i+'" style="padding:2px 7px">✕</button></div>'
-      ).join("");
-      list.querySelectorAll("[data-nc]").forEach(c=>c.addEventListener("change", function(){
-        const a = x3LoadNotes(); a[Number(this.dataset.nc)].done = this.checked; x3SaveNotes(a); x3RenderNotes();
-      }));
-      list.querySelectorAll("[data-nd]").forEach(b=>b.addEventListener("click", function(){
-        const a = x3LoadNotes(); a.splice(Number(this.dataset.nd),1); x3SaveNotes(a); x3RenderNotes(); x3H("light");
-      }));
-    }
-    function x3AddNote(){
-      const inp = $("x3NoteIn");
-      if(!inp) return;
-      const txt = inp.value.trim();
-      if(!txt) return;
-      const a = x3LoadNotes();
-      a.unshift({tag:x3NoteTag, txt, done:false, ts:Date.now()});
-      x3SaveNotes(a); inp.value = ""; x3RenderNotes(); x3H("success");
-    }
-    function x3OpenNotes(){ x3RenderNotes(); x3Open("x3NotesSheet"); }
-    if($("x3NoteAdd")) $("x3NoteAdd").addEventListener("click", x3AddNote);
-    if($("x3NoteIn")) $("x3NoteIn").addEventListener("keydown", e=>{ if(e.key==="Enter") x3AddNote(); });
-    if($("x3NoteTags")) $("x3NoteTags").querySelectorAll(".x3-tag").forEach(b=>b.addEventListener("click", function(){
-      $("x3NoteTags").querySelectorAll(".x3-tag").forEach(x=>x.classList.remove("on"));
-      this.classList.add("on"); x3NoteTag = this.dataset.nt;
-    }));
-    x3RenderNoteBadge();
-
-    // 15. Studio (skins + density + font + glow + motion + zen + backup)
-    const X3_SKINS = [
-      {id:"emerald", name:"Emerald", hex:"#10b981"},
-      {id:"cyan", name:"Cyan", hex:"#06b6d4"},
-      {id:"amethyst", name:"Amethyst", hex:"#a855f7"},
-      {id:"gold", name:"Gold", hex:"#f59e0b"},
-      {id:"rose", name:"Rose", hex:"#f43f5e"},
-      {id:"crimson", name:"Ruby", hex:"#ef4444"},
-      {id:"ice", name:"Ice", hex:"#38bdf8"},
-      {id:"sunset", name:"Sunset", hex:"#f97316"}
+    // --- 6. Message Templates ---
+    const X4_DEF_TPLS = [
+      {cat:"give", name:"Выдача готова", body:"Привет, {name}! Заказ «{item}» выполнен ✅ Проверяй и, если всё ок, подтверди пожалуйста заказ."},
+      {cat:"give", name:"Нужны данные", body:"Привет, {name}! Принял заказ «{item}». Пришли пожалуйста нужный ID/почту для быстрого пополнения ⚡"},
+      {cat:"rev", name:"Мягкий запрос", body:"Спасибо за покупку, {name}! Если всё понравилось — буду рад паре слов в отзыве ⭐ Это очень помогает магазину."},
+      {cat:"ret", name:"Возврат / акция", body:"Привет, {name}! Ты брал у меня «{item}». Сейчас хорошие цены на пополнение — напиши, если нужно, сделаю быстро 👌"},
+      {cat:"disp", name:"Проверка / пауза", body:"Привет, {name}! Вижу вопрос по заказу «{item}». Уже проверяю детали на своей стороне, отвечу в ближайшие минуты — не переживай."}
     ];
-    function x3ApplyPrefs(){
-      const dens = localStorage.getItem("tokzy_x3_dens") || "std";
-      document.body.classList.toggle("x3-compact", dens === "cmp");
-      if($("x3DensSeg")) $("x3DensSeg").querySelectorAll("button").forEach(b=>b.classList.toggle("on", b.dataset.d===dens));
-      const fs = localStorage.getItem("tokzy_x3_fs") || "md";
-      document.documentElement.classList.toggle("x3-fs-sm", fs === "sm");
-      document.documentElement.classList.toggle("x3-fs-lg", fs === "lg");
-      if($("x3FsSeg")) $("x3FsSeg").querySelectorAll("button").forEach(b=>b.classList.toggle("on", b.dataset.f===fs));
-      const glow = Number(localStorage.getItem("tokzy_x3_glow") ?? 75);
-      document.documentElement.style.setProperty("--x3-glow", String((glow/100).toFixed(2)));
-      if($("x3GlowRng")) $("x3GlowRng").value = String(glow);
-      if($("x3GlowVal")) $("x3GlowVal").textContent = glow + "%";
-      const nm = localStorage.getItem("tokzy_x3_nomotion") === "1";
-      document.body.classList.toggle("x3-nomotion", nm);
-      if($("swX3Motion")) $("swX3Motion").classList.toggle("on", nm);
+    let x4TplCat = "give";
+    function x4LoadTpls(){
+      const s = x4Store.json("tokzy_x4_tpls", null);
+      return Array.isArray(s) && s.length ? s : X4_DEF_TPLS.slice();
     }
-    function x3ToggleZen(){
-      const on = document.body.classList.toggle("x3-zen");
-      if($("bX3Zen")) $("bX3Zen").textContent = on ? "Выйти" : "Фокус";
-      x3T(on ? "Режим фокуса включён" : "Режим фокуса выключен");
+    function x4FillTpl(str, o){
+      const nm = (o && x4Buyer(o)) || "друг";
+      const it = (o && x4Title(o)) || "товар";
+      const pr = o ? rub(x4Price(o)) : "";
+      return String(str || "").replace(/\{name\}/g, nm).replace(/\{item\}/g, it).replace(/\{price\}/g, pr);
     }
-    function x3InitStudio(){
-      const g = $("x3SkinGrid");
-      const curHex = localStorage.getItem("tokzy_x3_skin_hex") || (activeTheme && activeTheme.hex) || "#10b981";
-      if(g){
-        g.innerHTML = X3_SKINS.map(s=>'<button type="button" class="x3-sk'+(curHex.toLowerCase()===s.hex.toLowerCase()?' on':'')+'" data-sid="'+s.id+'" data-shex="'+s.hex+'"><i class="x3-sk-dot" style="background:'+s.hex+';color:'+s.hex+'"></i><span>'+s.name+'</span></button>').join("");
-        g.querySelectorAll(".x3-sk").forEach(b=>b.addEventListener("click", function(){
-          const sid = this.dataset.sid, hex = this.dataset.shex;
-          localStorage.setItem("tokzy_x3_skin_hex", hex);
-          try{ if(typeof applyTheme === "function") applyTheme("custom", hex, false); }catch(e){}
-          document.documentElement.style.setProperty("--acc", hex);
-          g.querySelectorAll(".x3-sk").forEach(x=>x.classList.toggle("on", x===this));
-          x3H("success"); x3T("Тема: " + this.textContent.trim());
+    function x4RenderTpls(){
+      const list = $("x4TplList");
+      if(!list) return;
+      const arr = x4LoadTpls();
+      const filtered = arr.map((t, idx)=>({t, idx})).filter(x=>x.t.cat===x4TplCat);
+      if(!filtered.length){ list.innerHTML = '<div class="x4-muted" style="text-align:center;padding:12px">В этой категории пусто</div>'; return; }
+      list.innerHTML = filtered.map(({t,idx})=>
+        '<div class="x4-row" style="flex-direction:column;align-items:stretch;gap:5px">' +
+          '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">' +
+            '<b class="x4-row-t">'+esc(t.name)+'</b>' +
+            '<div style="display:flex;gap:5px"><button type="button" class="x4-pill acc" data-tcpy="'+idx+'">Копия</button>' +
+            '<button type="button" class="x4-pill" data-tdel="'+idx+'">✕</button></div>' +
+          '</div>' +
+          '<div class="x4-muted">'+esc(t.body)+'</div></div>'
+      ).join("");
+      list.querySelectorAll("[data-tcpy]").forEach(b=>b.addEventListener("click", function(){
+        const t = arr[Number(this.dataset.tcpy)];
+        x4Copy(t.body, "Шаблон скопирован"); x4H("success");
+      }));
+      list.querySelectorAll("[data-tdel]").forEach(b=>b.addEventListener("click", function(){
+        arr.splice(Number(this.dataset.tdel), 1);
+        x4Store.setJson("tokzy_x4_tpls", arr); x4RenderTpls(); x4H("light");
+      }));
+    }
+    document.querySelectorAll("#x4TplSeg button").forEach(b=>b.addEventListener("click", function(){
+      document.querySelectorAll("#x4TplSeg button").forEach(x=>x.classList.remove("on"));
+      this.classList.add("on"); x4TplCat = this.dataset.tc; x4RenderTpls();
+    }));
+    if($("x4TplAdd")) $("x4TplAdd").addEventListener("click", ()=>{
+      const nm = ($("x4TplName") && $("x4TplName").value || "").trim();
+      const bd = ($("x4TplBody") && $("x4TplBody").value || "").trim();
+      if(!nm || !bd){ x4T("Заполни название и текст"); return; }
+      const arr = x4LoadTpls();
+      arr.unshift({cat:x4TplCat, name:nm, body:bd});
+      x4Store.setJson("tokzy_x4_tpls", arr);
+      $("x4TplName").value = ""; $("x4TplBody").value = "";
+      x4RenderTpls(); x4H("success"); x4T("Шаблон сохранён");
+    });
+    function x4OpenTpl(){ x4RenderTpls(); x4Open("x4TplSheet"); }
+
+    // --- 7. Buyout & Working Capital Sheet ---
+    let x4CapWin = 7;
+    function x4RenderCap(){
+      const all = x4AllOrders();
+      const rate = x4GetUsdt();
+      const fee = x4GetFee();
+      if($("x4CapRate")) $("x4CapRate").value = String(rate);
+      const now = new Date();
+      const cutoff = iso(new Date(now.getFullYear(), now.getMonth(), now.getDate() - (x4CapWin - 1)));
+      const sub = all.filter(o => x4Date(o) >= cutoff);
+      let rev = 0, cogs = 0, prof = 0, known = 0, waitSum = 0, waitN = 0;
+      const byG = {};
+      sub.forEach(o=>{
+        const pr = x4Price(o);
+        const c = x4EffCost(o);
+        rev += pr;
+        if(x4IsWait(o)){ waitSum += pr; waitN++; }
+        const g = x4GameOf(x4Title(o));
+        if(!byG[g]) byG[g] = {g, n:0, rev:0, cogs:0, prof:0};
+        byG[g].n++; byG[g].rev += pr;
+        if(c !== null){
+          cogs += c; prof += pr * (1 - fee/100) - c; known++;
+          byG[g].cogs += c; byG[g].prof += pr * (1 - fee/100) - c;
+        }
+      });
+      const res7 = (cogs / Math.max(1, x4CapWin)) * 7;
+      if($("x4CapKpis")){
+        $("x4CapKpis").innerHTML =
+          '<div class="x4-tile"><div class="x4-tl">Оборот ('+x4CapWin+'д)</div><div class="x4-tv pro-money">'+rub(rev)+'</div></div>' +
+          '<div class="x4-tile"><div class="x4-tl">Чистыми (-'+fee+'%)</div><div class="x4-tv '+(prof>=0?'g':'r')+' pro-money">'+rub(prof)+'</div></div>' +
+          '<div class="x4-tile"><div class="x4-tl">В холде ('+waitN+')</div><div class="x4-tv y pro-money">'+rub(waitSum)+'</div></div>';
+      }
+      if($("x4CapResRub")) $("x4CapResRub").textContent = rub(res7);
+      if($("x4CapResUsdt")) $("x4CapResUsdt").textContent = (res7 / rate).toFixed(1) + " USDT";
+
+      const gs = Object.values(byG).sort((a,b)=>b.rev-a.rev);
+      if($("x4CapGames")){
+        $("x4CapGames").innerHTML = gs.length ? gs.map(x=>{
+          const m = x.rev > 0 ? Math.round((x.prof / x.rev) * 100) : 0;
+          return '<div class="x4-grow"><div><div class="x4-gt">'+esc(x.g)+' · '+x.n+' шт.</div><div class="x4-gs">Закуп: <span class="pro-money">'+rub(x.cogs)+'</span> ('+(x.cogs/rate).toFixed(1)+' USDT)</div></div>' +
+            '<div style="text-align:right"><div class="x4-pv '+(x.prof>=0?'g':'r')+' pro-money">+'+rub(x.prof)+'</div><div class="x4-gs">маржа '+m+'%</div></div></div>';
+        }).join("") : '<div class="x4-grow"><span class="x4-muted">Нет заказов за период</span></div>';
+      }
+
+      // Today vs Yesterday vs Avg
+      const todayIso = iso(now);
+      const yestIso = iso(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1));
+      const tArr = all.filter(o=>x4Date(o)===todayIso);
+      const yArr = all.filter(o=>x4Date(o)===yestIso);
+      const tR = tArr.reduce((s,o)=>s+x4Price(o),0);
+      const yR = yArr.reduce((s,o)=>s+x4Price(o),0);
+      const aR = rev / Math.max(1, x4CapWin);
+      if($("x4CapPace")){
+        $("x4CapPace").innerHTML =
+          '<div class="x4-grow"><div class="x4-gt">Сегодня</div><div class="x4-pv pro-money">'+rub(tR)+' · '+tArr.length+' шт.</div></div>' +
+          '<div class="x4-grow"><div class="x4-gt">Вчера</div><div class="x4-pv pro-money">'+rub(yR)+' · '+yArr.length+' шт.</div></div>' +
+          '<div class="x4-grow"><div class="x4-gt">Среднее / день ('+x4CapWin+'д)</div><div class="x4-pv pro-money">'+rub(aR)+'</div></div>';
+      }
+      return {rev, cogs, prof, res7, rate, fee, waitN, waitSum, gs};
+    }
+    document.querySelectorAll("#x4CapDays button").forEach(b=>b.addEventListener("click", function(){
+      document.querySelectorAll("#x4CapDays button").forEach(x=>x.classList.remove("on"));
+      this.classList.add("on"); x4CapWin = Number(this.dataset.cd || 7); x4RenderCap(); x4H("light");
+    }));
+    if($("x4CapRate")) $("x4CapRate").addEventListener("input", function(){
+      const v = parseFloat(this.value);
+      if(!isNaN(v) && v > 10){ x4Store.set("tokzy_usdt_rate", String(v)); x4RenderCap(); x4UpdateIsland(); }
+    });
+    if($("x4CopyUsdtCmd")) $("x4CopyUsdtCmd").addEventListener("click", ()=>{
+      x4Copy("/usdt " + x4GetUsdt().toFixed(2), "Команда /usdt скопирована");
+    });
+    if($("x4CapCopyRep")) $("x4CapCopyRep").addEventListener("click", ()=>{
+      const d = x4RenderCap();
+      const lines = [
+        "Сверка TOKZY SHOP (" + x4CapWin + " дн.)",
+        "Оборот: " + rub(d.rev) + " | Закуп: " + rub(d.cogs) + " (" + (d.cogs/d.rate).toFixed(1) + " USDT)",
+        "Чистыми (-" + d.fee + "%): " + rub(d.prof),
+        "В подтверждении: " + d.waitN + " шт. (" + rub(d.waitSum) + ")",
+        "Резерв на 7 дн.: " + rub(d.res7) + " (" + (d.res7/d.rate).toFixed(1) + " USDT)"
+      ];
+      x4Copy(lines.join("\n"), "Отчёт сверки скопирован");
+    });
+    function x4OpenCap(){ x4RenderCap(); x4Open("x4CapSheet"); }
+
+    // --- 8. Orders Quick Game Filter & Sort ---
+    let x4GameF = "all", x4SortM = "def";
+    function x4RenderOrdStrips(){
+      const gs = $("x4GameStrip"), ss = $("x4SortStrip");
+      if(gs){
+        const items = [{id:"all",lbl:"Все игры"}].concat(X4_GAMES.map(g=>({id:g.lbl,lbl:g.lbl}))).concat([{id:"Другое",lbl:"Другое"}]);
+        gs.innerHTML = items.map(x=>'<button type="button" class="x4-chip'+(x4GameF===x.id?' on':'')+'" data-gf="'+x.id+'">'+x.lbl+'</button>').join("");
+        gs.querySelectorAll("[data-gf]").forEach(b=>b.addEventListener("click", function(){
+          x4GameF = this.dataset.gf; x4RenderOrdStrips(); x4H("light");
+          try{ if(typeof rOrd === "function") rOrd(); }catch(e){}
         }));
       }
-      if($("x3DensSeg")) $("x3DensSeg").querySelectorAll("button").forEach(b=>b.addEventListener("click", function(){
-        localStorage.setItem("tokzy_x3_dens", this.dataset.d); x3ApplyPrefs(); x3H("light");
-      }));
-      if($("x3FsSeg")) $("x3FsSeg").querySelectorAll("button").forEach(b=>b.addEventListener("click", function(){
-        localStorage.setItem("tokzy_x3_fs", this.dataset.f); x3ApplyPrefs(); x3H("light");
-      }));
-      if($("x3GlowRng")) $("x3GlowRng").addEventListener("input", function(){
-        localStorage.setItem("tokzy_x3_glow", this.value); x3ApplyPrefs();
-      });
-      if($("swX3Motion")) $("swX3Motion").addEventListener("click", function(){
-        const curM = localStorage.getItem("tokzy_x3_nomotion") === "1";
-        localStorage.setItem("tokzy_x3_nomotion", curM ? "0" : "1");
-        x3ApplyPrefs(); x3H("light");
-      });
-      if($("bX3Zen")) $("bX3Zen").addEventListener("click", x3ToggleZen);
-      if($("bX3BackupCfg")) $("bX3BackupCfg").addEventListener("click", ()=>{
-        const dump = {};
-        for(let i=0;i<localStorage.length;i++){
-          const k = localStorage.key(i);
-          if(k && k.startsWith("tokzy_")) dump[k] = localStorage.getItem(k);
+      if(ss){
+        const sorts = [{id:"def",l:"Новые"},{id:"price",l:"Дороже ↓"},{id:"prof",l:"Прибыль ↓"},{id:"marg",l:"Маржа ↓"}];
+        ss.innerHTML = sorts.map(x=>'<button type="button" class="x4-chip'+(x4SortM===x.id?' on':'')+'" data-sm="'+x.id+'">'+x.l+'</button>').join("") +
+          '<button type="button" class="x4-chip" id="x4CopyListBtn">Копия списка</button>';
+        ss.querySelectorAll("[data-sm]").forEach(b=>b.addEventListener("click", function(){
+          x4SortM = this.dataset.sm; x4RenderOrdStrips(); x4H("light");
+          try{ if(typeof rOrd === "function") rOrd(); }catch(e){}
+        }));
+        const cp = $("x4CopyListBtn");
+        if(cp) cp.addEventListener("click", ()=>{
+          if(typeof last === "undefined" || !last) return;
+          const base = ordScope === "day" ? (last.orders||[]) : (last.month_orders||[]);
+          const arr = (typeof filterOrderArr === "function") ? filterOrderArr(base) : base;
+          const txt = arr.slice(0,100).map(o=>x4Date(o)+" | "+x4Buyer(o)+" | "+x4Title(o)+" | "+rub(x4Price(o))).join("\n");
+          x4Copy(txt || "Пусто", "Скопировано заказов: " + arr.length);
+        });
+      }
+    }
+    if(typeof filterOrderArr === "function"){
+      const _x4OrigFOA = filterOrderArr;
+      filterOrderArr = function(arr){
+        let res = _x4OrigFOA(arr);
+        if(x4GameF !== "all") res = res.filter(o => x4GameOf(x4Title(o)) === x4GameF);
+        if(x4SortM !== "def"){
+          res = res.slice().sort((a,b)=>{
+            if(x4SortM === "price") return x4Price(b) - x4Price(a);
+            if(x4SortM === "prof") return (x4EffProfit(b) || -9e9) - (x4EffProfit(a) || -9e9);
+            if(x4SortM === "marg"){
+              const ma = x4Price(a)>0 && x4EffProfit(a)!==null ? x4EffProfit(a)/x4Price(a) : -9;
+              const mb = x4Price(b)>0 && x4EffProfit(b)!==null ? x4EffProfit(b)/x4Price(b) : -9;
+              return mb - ma;
+            }
+            return 0;
+          });
         }
-        x3C(JSON.stringify(dump, null, 2), "Настройки скопированы в JSON");
+        return res;
+      };
+    }
+
+    // --- 9. Smart Order Sheet Actions (hook openOrderSheet) ---
+    function x4EnhanceOrderSheet(o){
+      const body = $("ordSheetBody");
+      if(!body || !o) return;
+      const old = $("x4OrdActs");
+      if(old) old.remove();
+      const box = document.createElement("div");
+      box.id = "x4OrdActs";
+      box.className = "x4-ord-acts";
+      const tpls = x4LoadTpls();
+      const give = (tpls.find(t=>t.cat==="give") || X4_DEF_TPLS[0]).body;
+      const rev = (tpls.find(t=>t.cat==="rev") || X4_DEF_TPLS[2]).body;
+      const ret = (tpls.find(t=>t.cat==="ret") || X4_DEF_TPLS[3]).body;
+      const cost = x4EffCost(o);
+      box.innerHTML =
+        '<div class="x4-sec-lbl" style="padding:0;margin:0 0 4px">Быстрые действия</div>' +
+        '<div class="x4-act-grid">' +
+          '<button type="button" class="x4-act-b pri" id="x4OaGive">Выдать (текст)</button>' +
+          '<button type="button" class="x4-act-b" id="x4OaRev">Запрос отзыва</button>' +
+          '<button type="button" class="x4-act-b" id="x4OaRet">Напомнить</button>' +
+          '<button type="button" class="x4-act-b" id="x4OaCalc">В калькулятор</button>' +
+          '<button type="button" class="x4-act-b" id="x4OaCost">Команда /cost</button>' +
+          '<button type="button" class="x4-act-b" id="x4OaSum">Копия сводки</button>' +
+        '</div>';
+      body.appendChild(box);
+      $("x4OaGive").addEventListener("click", ()=>x4Copy(x4FillTpl(give, o), "Текст выдачи скопирован"));
+      $("x4OaRev").addEventListener("click", ()=>x4Copy(x4FillTpl(rev, o), "Запрос отзыва скопирован"));
+      $("x4OaRet").addEventListener("click", ()=>x4Copy(x4FillTpl(ret, o), "Напоминание скопировано"));
+      $("x4OaCost").addEventListener("click", ()=>x4Copy("/cost " + x4Title(o) + " " + (cost!==null?cost:""), "Команда /cost скопирована"));
+      $("x4OaSum").addEventListener("click", ()=>{
+        const pf = x4EffProfit(o);
+        const s = [
+          "Заказ: " + x4Title(o),
+          "Покупатель: " + (x4Buyer(o) || "—"),
+          "Дата: " + x4Date(o) + " " + x4Time(o),
+          "Продажа: " + rub(x4Price(o)) + " | Закупка: " + (cost!==null?rub(cost):"не задана") + (pf!==null?(" | Прибыль: "+rub(pf)):"")
+        ].join("\n");
+        x4Copy(s, "Сводка заказа скопирована");
       });
-      x3ApplyPrefs();
-      const savedHex = localStorage.getItem("tokzy_x3_skin_hex");
-      if(savedHex){ try{ if(typeof applyTheme === "function") applyTheme("custom", savedHex, false); }catch(e){} document.documentElement.style.setProperty("--acc", savedHex); }
+      $("x4OaCalc").addEventListener("click", ()=>{
+        try{ if(typeof closeOrderSheet === "function") closeOrderSheet(); }catch(e){}
+        setTimeout(()=>{
+          if($("xSellIn")) $("xSellIn").value = String(Math.round(x4Price(o)));
+          if($("xBuyIn")) $("xBuyIn").value = cost !== null ? String(Math.round(cost*100)/100) : "";
+          const rubBtn = document.querySelector('#xCurChips .x-chip[data-cur="RUB"]');
+          if(rubBtn) rubBtn.click();
+          const b = $("bXCalc"); if(b) b.click();
+        }, 120);
+      });
+    }
+    if(typeof openOrderSheet === "function"){
+      const _x4OrigOOS = openOrderSheet;
+      openOrderSheet = function(o){ _x4OrigOOS(o); try{ x4EnhanceOrderSheet(o); }catch(e){} };
     }
 
-    // 16. FAB Speed Dial
-    const fabWrap = $("x3FabWrap"), fabBtn = $("x3FabBtn");
-    if(fabBtn && fabWrap){
-      fabBtn.addEventListener("click", e=>{ e.stopPropagation(); fabWrap.classList.toggle("open"); x3H("light"); });
-      document.addEventListener("click", e=>{ if(!fabWrap.contains(e.target)) fabWrap.classList.remove("open"); });
-      fabWrap.querySelectorAll("[data-x3a]").forEach(b=>b.addEventListener("click", function(){
-        const a = this.dataset.x3a;
-        fabWrap.classList.remove("open");
-        if(a==="spot") x3OpenSpot();
-        else if(a==="sim") x3OpenSim();
-        else if(a==="crm") x3OpenCrm();
-        else if(a==="rep") x3OpenRep();
-        else if(a==="fx") x3OpenFx();
-        else if(a==="notes") x3OpenNotes();
-      }));
-    }
+    // --- Wire triggers ---
+    if($("bX4Ios")) $("bX4Ios").addEventListener("click", ()=>x4Open("x4ThemeSheet"));
+    if($("rowX4Price")) $("rowX4Price").addEventListener("click", x4OpenPrice);
+    if($("rowX4Cap")) $("rowX4Cap").addEventListener("click", x4OpenCap);
+    if($("rowX4Tpl")) $("rowX4Tpl").addEventListener("click", x4OpenTpl);
+    if($("rowX4Ios")) $("rowX4Ios").addEventListener("click", ()=>x4Open("x4ThemeSheet"));
 
-    function x3RenderAllHome(){
-      x3EnsureHomeBlocks();
-      try{ x3RenderInsights(); }catch(e){}
-      try{ x3RenderPacing(); }catch(e){}
-      try{ x3RenderDonut(); }catch(e){}
-      try{ x3RenderMiniCal(); }catch(e){}
+    function x4Sync(){
+      x4EnsureDock();
+      x4RenderOrdStrips();
+      x4UpdateMissBadges();
+      x4UpdateIsland();
     }
     if(typeof renderProHome === "function"){
-      const _prevRPH = renderProHome;
-      renderProHome = function(){ _prevRPH(); x3RenderAllHome(); };
-    }
-    if(typeof rOrd === "function"){
-      const _prevRO = rOrd;
-      rOrd = function(){ _prevRO(); try{ x3RenderAnomalies(); }catch(e){} };
+      const _x4OrigRPH = renderProHome;
+      renderProHome = function(){ _x4OrigRPH(); try{ x4Sync(); }catch(e){} };
     }
 
-    x3InitStudio();
-    setTimeout(()=>{ x3RenderAllHome(); try{ x3RenderAnomalies(); }catch(e){} }, 780);
+    setTimeout(x4Sync, 750);
   }catch(e){
-    console.error("xUpgradePack3 error:", e);
+    console.error("x4ProIos error:", e);
   }
 })();
-/* X3_JS_END */
+/* X4_JS_END */
+
+
+
 
 
 
