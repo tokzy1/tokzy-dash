@@ -885,7 +885,7 @@ html,body{
 .lg-utabs{border-bottom:1px solid rgba(var(--acc-rgb),.32) !important;margin-bottom:13px !important;}
 .lg-seg > button, .lg-utabs > button{
   position:relative !important;z-index:3 !important;flex:1 1 0% !important;min-width:0 !important;height:36px !important;padding:0 6px !important;margin:0 !important;
-  border-radius:18px !important;background:transparent !important;border:0 !important;font-size:12.5px !important;font-weight:800 !important;
+  border-radius:18px !important;background:transparent !important;border:0 !important;font-size:11.5px !important;font-weight:800 !important;
   display:flex !important;align-items:center !important;justify-content:center !important;gap:5px !important;white-space:nowrap !important;
   color:#ffffff !important;opacity:.60;
   -webkit-tap-highlight-color:transparent !important;touch-action:none !important;
@@ -2026,6 +2026,7 @@ html,body{
 
 
 
+
 /* LIQUID_GLASS_JS_START */
 (function(){
   try{
@@ -2072,13 +2073,15 @@ html,body{
 
       var activeIdx = getActiveIdx();
       var hoverIdx = activeIdx;
-      var posX = 0, targetX = 0, velX = 0;
+      var posX = 0, targetX = 0, dragTargetX = 0, velX = 0;
       var dragScale = 1, targetScale = 1;
       var glintX = 0, targetGlintX = 0;
       var raf = 0;
       var pointerId = null, startClientX = 0, startClientY = 0, startPosX = 0;
       var lastClientX = 0, lastTime = 0, dragVel = 0;
-      var isDragging = false, canceled = false, suppressClickUntil = 0;
+      var isDragging = false, canceled = false;
+      var internalClick = false;
+      var suppressClickUntil = 0;
 
       function measure(snap){
         var rect = container.getBoundingClientRect();
@@ -2090,52 +2093,50 @@ html,body{
         targetX = pad + activeIdx * slotW;
         if(snap){
           posX = targetX;
+          dragTargetX = targetX;
           velX = 0;
           renderFrame();
         }
       }
 
-      // Точная физика кромки iOS 26 (только GPU transform + opacity, 0 лагов):
-      // Сильное искажение именно на краях стекла (absN ~ 0.68), в центре (absN -> 0) искажение исчезает!
+      // Мягкое оптическое искажение на кромке стекла (без резких скачков)
       function updateRefraction(curX){
         if(slotW <= 0) return;
         var lensCenter = curX + slotW * 0.5;
-        var halfLens = slotW * 0.62;
+        var halfLens = slotW * 0.65;
         for(var i = 0; i < N; i++){
           var btn = buttons[i];
           var btnCenter = pad + (i + 0.5) * slotW;
           var diff = btnCenter - lensCenter;
-          var norm = diff / halfLens;      // 0 = центр линзы, +-1 = внешняя кромка
+          var norm = diff / halfLens;
           var absN = Math.abs(norm);
 
           if(absN < 1.35){
             var sign = norm >= 0 ? 1 : -1;
-            // Колокол кромки: пик ровно на краю стекла (0.68), 0 в центре и 0 снаружи
-            var edge = Math.exp(-Math.pow((absN - 0.68) / 0.28, 2));
-            // Плавный вход внутрь линзы: 1 в центре, 0 снаружи
+            var edge = Math.exp(-Math.pow((absN - 0.68) / 0.30, 2));
             var inside = Math.max(0, 1 - absN * 0.85);
             inside = inside * inside * (3 - 2 * inside);
 
-            var shiftX = sign * edge * (isDock ? 9.5 : 7.5);
-            var skew = -sign * edge * (isDock ? 18 : 14);
-            var scX = 1 + edge * (isDock ? 0.24 : 0.18) + inside * (isDock ? 0.06 : 0.04);
-            var scY = 1 - edge * (isDock ? 0.16 : 0.12) + inside * (isDock ? 0.06 : 0.04);
+            var shiftX = sign * edge * (isDock ? 5.5 : 3.0);
+            var skew = -sign * edge * (isDock ? 12 : 7);
+            var scX = 1 + edge * (isDock ? 0.14 : 0.08) + inside * (isDock ? 0.05 : 0.03);
+            var scY = 1 - edge * (isDock ? 0.10 : 0.06) + inside * (isDock ? 0.05 : 0.03);
 
-            btn.style.transform = "translate3d(" + shiftX.toFixed(1) + "px,0,0) scale(" + scX.toFixed(3) + "," + scY.toFixed(3) + ") skewX(" + skew.toFixed(1) + "deg)";
-            btn.style.opacity = (0.56 + inside * 0.44).toFixed(2);
+            btn.style.transform = "translate3d(" + shiftX.toFixed(2) + "px,0,0) scale(" + scX.toFixed(3) + "," + scY.toFixed(3) + ") skewX(" + skew.toFixed(1) + "deg)";
+            btn.style.opacity = (0.58 + inside * 0.42).toFixed(2);
           }else{
             if(btn.style.transform !== "") btn.style.transform = "";
-            if(btn.style.opacity !== "0.56") btn.style.opacity = "0.56";
+            if(btn.style.opacity !== "0.58") btn.style.opacity = "0.58";
           }
         }
       }
 
       function renderFrame(){
         var speed = Math.abs(velX);
-        var stretch = Math.min(0.28, speed * 0.0125);
+        var stretch = Math.min(0.18, speed * 0.010);
         var sx = (dragScale + stretch).toFixed(4);
-        var sy = Math.max(0.80, dragScale - stretch * 0.45).toFixed(4);
-        var sk = Math.max(-7.5, Math.min(7.5, -velX * 0.18)).toFixed(2);
+        var sy = Math.max(0.86, dragScale - stretch * 0.42).toFixed(4);
+        var sk = Math.max(-5, Math.min(5, -velX * 0.12)).toFixed(2);
 
         lens.style.transform = "translate3d(" + posX.toFixed(2) + "px,0,0) scale(" + sx + "," + sy + ") skewX(" + sk + "deg)";
         glint.style.transform = "translate3d(" + glintX.toFixed(1) + "px,0,0)";
@@ -2146,21 +2147,26 @@ html,body{
       function tick(){
         raf = 0;
         if(isDragging){
-          velX += (dragVel - velX) * 0.40;
-          dragScale += (targetScale - dragScale) * 0.32;
-          glintX += (targetGlintX - glintX) * 0.32;
+          // Плавное вязкое следование за пальцем — убирает любые рывки и телепорты
+          var prevX = posX;
+          posX += (dragTargetX - posX) * 0.24;
+          velX = posX - prevX;
+          dragScale += (targetScale - dragScale) * 0.20;
+          glintX += (targetGlintX - glintX) * 0.22;
           renderFrame();
           raf = requestAnimationFrame(tick);
           return;
         }
-        var force = (targetX - posX) * 0.24;
-        velX = (velX + force) * 0.72;
+
+        // Медленная, гладкая пружина без жёстких скачков (критическое демпфирование)
+        var force = (targetX - posX) * 0.11;
+        velX = (velX + force) * 0.76;
         posX += velX;
-        dragScale += (1 - dragScale) * 0.24;
-        glintX += (0 - glintX) * 0.18;
+        dragScale += (1 - dragScale) * 0.16;
+        glintX += (0 - glintX) * 0.14;
         renderFrame();
 
-        if(Math.abs(targetX - posX) > 0.15 || Math.abs(velX) > 0.12 || Math.abs(1 - dragScale) > 0.005){
+        if(Math.abs(targetX - posX) > 0.12 || Math.abs(velX) > 0.08 || Math.abs(1 - dragScale) > 0.004){
           raf = requestAnimationFrame(tick);
         }else{
           posX = targetX; velX = 0; dragScale = 1; glintX = 0;
@@ -2177,14 +2183,17 @@ html,body{
         hoverIdx = idx;
         targetX = pad + activeIdx * slotW;
         ensureTick();
-        if(triggerNative){
-          suppressClickUntil = 0;
+        if(triggerNative && changed){
+          internalClick = true;
           buttons[idx].click();
+          internalClick = false;
         }
         if(changed) haptic("sel");
       }
 
+      // Надёжная блокировка дублирующего нативного click после pointerup
       container.addEventListener("click", function(e){
+        if(internalClick) return;
         if(Date.now() < suppressClickUntil){
           e.preventDefault();
           e.stopPropagation();
@@ -2197,11 +2206,10 @@ html,body{
         startClientX = clientX; startClientY = clientY;
         lastClientX = clientX; lastTime = performance.now();
         dragVel = 0; isDragging = false; canceled = false;
-        var rect = container.getBoundingClientRect();
-        var relX = clientX - rect.left;
-        var onLens = relX >= posX - 10 && relX <= posX + slotW + 10;
-        startPosX = onLens ? posX : Math.max(pad, Math.min(pad + (N - 1) * slotW, relX - slotW * 0.5));
-        targetScale = 1.06;
+        // Всегда начинаем от текущей позиции линзы — никаких телепортов!
+        startPosX = posX;
+        dragTargetX = posX;
+        targetScale = 1.045;
         lens.classList.add("is-dragging");
         ensureTick();
       }
@@ -2219,7 +2227,7 @@ html,body{
             ensureTick();
             return;
           }
-          if(Math.abs(dx) >= 5){
+          if(Math.abs(dx) >= 6){
             isDragging = true;
             haptic("light");
           }else{
@@ -2227,20 +2235,21 @@ html,body{
           }
         }
         var now = performance.now();
-        var dt = Math.max(8, now - lastTime);
+        var dt = Math.max(10, now - lastTime);
         dragVel = ((clientX - lastClientX) / dt) * 16;
         lastClientX = clientX; lastTime = now;
+
         var minX = pad, maxX = pad + (N - 1) * slotW;
         var nextX = startPosX + dx;
-        if(nextX < minX) nextX = minX - Math.pow(minX - nextX, 0.72) * 0.45;
-        else if(nextX > maxX) nextX = maxX + Math.pow(nextX - maxX, 0.72) * 0.45;
-        posX = nextX;
+        if(nextX < minX) nextX = minX - Math.pow(minX - nextX, 0.70) * 0.35;
+        else if(nextX > maxX) nextX = maxX + Math.pow(nextX - maxX, 0.70) * 0.35;
+        dragTargetX = nextX;
 
         var rect = container.getBoundingClientRect();
         var localOffset = (clientX - rect.left) - (posX + slotW * 0.5);
-        targetGlintX = Math.max(-slotW * 0.32, Math.min(slotW * 0.32, localOffset));
+        targetGlintX = Math.max(-slotW * 0.28, Math.min(slotW * 0.28, localOffset));
 
-        var curHover = Math.max(0, Math.min(N - 1, Math.round((posX - pad) / slotW)));
+        var curHover = Math.max(0, Math.min(N - 1, Math.round((dragTargetX - pad) / slotW)));
         if(curHover !== hoverIdx){ hoverIdx = curHover; haptic("sel"); }
         ensureTick();
       }
@@ -2255,18 +2264,16 @@ html,body{
           ensureTick();
           return;
         }
+        suppressClickUntil = Date.now() + 350;
         if(isDragging){
           isDragging = false;
-          suppressClickUntil = Date.now() + 260;
-          var projected = posX + dragVel * 5.0;
+          var projected = dragTargetX + Math.max(-slotW * 0.45, Math.min(slotW * 0.45, dragVel * 2.5));
           var targetIdx = Math.max(0, Math.min(N - 1, Math.round((projected - pad) / slotW)));
-          velX = dragVel * 0.85;
           selectIndex(targetIdx, true);
         }else{
           var rect = container.getBoundingClientRect();
           var relX = clientX - rect.left - pad;
           var tapIdx = Math.max(0, Math.min(N - 1, Math.floor(relX / Math.max(1, slotW))));
-          suppressClickUntil = Date.now() + 220;
           selectIndex(tapIdx, true);
         }
         pointerId = null;
@@ -2368,10 +2375,11 @@ html,body{
     if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
     else boot();
   }catch(e){
-    console.error("LiquidGlass v3 error:", e);
+    console.error("LiquidGlass v4 error:", e);
   }
 })();
 /* LIQUID_GLASS_JS_END */
+
 
 </script>
 </body>
