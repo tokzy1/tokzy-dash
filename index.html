@@ -965,6 +965,173 @@ html,body{
 }
 /* REV_PICS_CSS_END */
 
+
+/* PRO_SUITE_CSS_START */
+body.privacy-on #hdrBal,
+body.privacy-on #homeBal,
+body.privacy-on #homeDayRev,
+body.privacy-on #homeBezVal,
+body.privacy-on #kRev,
+body.privacy-on #kProf,
+body.privacy-on #kProfSub,
+body.privacy-on #kAvg,
+body.privacy-on #cMax,
+body.privacy-on #profBal,
+body.privacy-on #profBalCard,
+body.privacy-on #profBezCard,
+body.privacy-on .o-price,
+body.privacy-on .o-prof,
+body.privacy-on .pro-money{
+  filter:blur(7px) !important;
+  user-select:none !important;
+  transition:filter .18s ease;
+}
+body.amoled-on, body.amoled-on .bg-scene{
+  background:#000000 !important;
+}
+body.amoled-on .bg-grid, body.amoled-on .orb{
+  opacity:0 !important;
+}
+body.amoled-on .card, body.amoled-on .kcard, body.amoled-on .ocard, body.amoled-on .rcard, body.amoled-on .glist{
+  background:linear-gradient(165deg, rgba(255,255,255,.06) 0%, rgba(8,10,13,.94) 100%) !important;
+  border-color:rgba(var(--acc-rgb),.32) !important;
+}
+
+.pro-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+.pro-strip-box{
+  padding:7px 8px;border-radius:12px;text-align:center;
+  background:rgba(255,255,255,.04);border:1px solid rgba(var(--acc-rgb),.20);
+}
+.pro-strip-l{font-size:10px;color:var(--mut);font-weight:600;margin-bottom:2px}
+.pro-strip-v{font-size:12px;font-weight:800;color:#fff}
+
+.pro-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.pro-ht{font-size:13.5px;font-weight:800;display:flex;align-items:center;gap:7px;color:#fff}
+.pro-dot{width:8px;height:8px;border-radius:50%;background:rgb(var(--acc-rgb));box-shadow:0 0 10px rgba(var(--acc-rgb),.8)}
+.pro-pill{
+  font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px;cursor:pointer;
+  background:rgba(var(--acc-rgb),.18);border:1px solid rgba(var(--acc-rgb),.45);color:#fff;
+}
+.pro-bar-wrap{
+  height:12px;border-radius:999px;overflow:hidden;position:relative;
+  background:rgba(255,255,255,.08);border:1px solid rgba(var(--acc-rgb),.26);
+}
+.pro-bar-fill{
+  height:100%;border-radius:999px;transition:width .5s cubic-bezier(.22,1,.36,1);
+  background:linear-gradient(90deg, rgba(var(--acc-rgb),.75), rgb(var(--acc-rgb)), #fff);
+  box-shadow:0 0 16px rgba(var(--acc-rgb),.6);
+}
+.pro-gstats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}
+.pro-gbox{padding:8px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+.pro-gl{font-size:10px;color:var(--mut);font-weight:600}
+.pro-gv{font-size:12.5px;font-weight:800;color:#fff;margin-top:2px}
+
+.pro-seg-mini{display:flex;gap:4px;background:rgba(255,255,255,.06);padding:3px;border-radius:10px;border:1px solid rgba(var(--acc-rgb),.22)}
+.pro-seg-mini button{
+  border:0;background:transparent;color:var(--mut);font-size:11px;font-weight:700;padding:4px 8px;border-radius:7px;cursor:pointer;
+}
+.pro-seg-mini button.on{background:rgba(var(--acc-rgb),.32);color:#fff}
+
+.tp-row{display:flex;align-items:center;gap:9px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.tp-row:last-child{border-bottom:0;padding-bottom:0}
+.tp-img{width:38px;height:28px;border-radius:7px;object-fit:cover;flex-shrink:0;border:1px solid rgba(var(--acc-rgb),.32);background:rgba(255,255,255,.05)}
+.tp-mid{flex:1;min-width:0}
+.tp-name{font-size:12px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-sub{font-size:10.5px;color:var(--mut);margin-top:2px;display:flex;align-items:center;gap:6px}
+.tp-bar{height:4px;border-radius:4px;background:rgba(255,255,255,.07);margin-top:4px;overflow:hidden}
+.tp-bar i{display:block;height:100%;border-radius:4px;background:rgb(var(--acc-rgb))}
+.tp-r{text-align:right;flex-shrink:0}
+.tp-prof{font-size:12.5px;font-weight:800;color:var(--profit-col,#34d399)}
+.tp-marg{font-size:10px;font-weight:800;padding:1px 6px;border-radius:6px;display:inline-block;margin-top:2px}
+.tp-marg.ok{background:rgba(16,185,129,.18);color:#6ee7b7}
+.tp-marg.low{background:rgba(239,68,68,.22);color:#fca5a5}
+
+.hm-grid{display:grid;grid-template-columns:28px repeat(6,1fr);gap:4px;align-items:center}
+.hm-hdr{font-size:9.5px;color:var(--mut);text-align:center;font-weight:700}
+.hm-day{font-size:10.5px;color:var(--mut);font-weight:700}
+.hm-cell{
+  height:22px;border-radius:6px;display:grid;place-items:center;font-size:10px;font-weight:800;
+  color:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.05);
+}
+
+.pro-ord-tools{margin-bottom:10px}
+.pro-search-wrap{
+  display:flex;align-items:center;gap:8px;padding:0 12px;height:40px;border-radius:16px;margin-bottom:8px;
+  background:linear-gradient(165deg, rgba(255,255,255,.08), rgba(10,16,22,.78));
+  border:1px solid rgba(var(--acc-rgb),.32);color:var(--mut);
+}
+.pro-search-wrap input{
+  flex:1;background:transparent;border:0;outline:0;color:#fff;font-size:13px;font-weight:600;min-width:0;
+}
+.pro-search-wrap button{background:rgba(255,255,255,.12);border:0;color:#fff;width:22px;height:22px;border-radius:50%;font-size:11px;cursor:pointer}
+.pro-ofchips{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;padding-bottom:2px}
+.pro-ofchips::-webkit-scrollbar{display:none}
+.pro-ofchips .fchip{white-space:nowrap;flex-shrink:0}
+
+.rad-card{
+  padding:12px;border-radius:18px;margin-bottom:12px;
+  background:radial-gradient(120% 100% at 100% 0%, rgba(var(--acc-rgb),.18), transparent 60%), rgba(10,16,22,.82);
+  border:1px solid rgba(var(--acc-rgb),.36);
+}
+.rad-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.rad-row:last-child{border-bottom:0;padding-bottom:0}
+.rad-btn{
+  padding:5px 9px;border-radius:10px;border:1px solid rgba(var(--acc-rgb),.45);
+  background:rgba(var(--acc-rgb),.18);color:#fff;font-size:11px;font-weight:700;cursor:pointer;flex-shrink:0;
+}
+
+.ptr-ind{
+  position:fixed;top:0;left:50%;transform:translate(-50%,-100%);z-index:90;
+  padding:8px 16px;border-radius:999px;font-size:12px;font-weight:800;color:#fff;
+  background:rgba(12,20,28,.90);border:1px solid rgba(var(--acc-rgb),.55);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 8px 24px rgba(0,0,0,.5);transition:transform .16s ease;pointer-events:none;
+}
+.pro-back{
+  position:fixed;inset:0;z-index:110;background:rgba(0,0,0,.62);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+}
+.pro-sheet{
+  position:fixed;left:0;right:0;bottom:0;z-index:115;max-height:86vh;overflow-y:auto;
+  padding:10px 16px calc(22px + env(safe-area-inset-bottom,0px));
+  border-radius:28px 28px 0 0;
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(var(--acc-rgb),.22), transparent 65%),
+    linear-gradient(180deg, rgba(16,24,32,.96) 0%, rgba(8,12,18,.98) 100%);
+  border-top:1px solid rgba(var(--acc-rgb),.55);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.32), 0 -16px 40px rgba(0,0,0,.65);
+  animation:proSheetUp .24s cubic-bezier(.22,1,.36,1);
+}
+@keyframes proSheetUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.pro-handle{width:40px;height:4px;border-radius:4px;background:rgba(255,255,255,.28);margin:0 auto 12px}
+.sh-prod{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.sh-thumb{width:76px;height:56px;border-radius:14px;object-fit:cover;flex-shrink:0;border:1px solid rgba(var(--acc-rgb),.45);background:rgba(255,255,255,.05)}
+.sh-formula{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px;border-radius:16px;margin-bottom:12px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(var(--acc-rgb),.25);text-align:center;
+}
+.sh-buyer{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:16px;margin-bottom:12px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+}
+.sh-acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sh-btn{
+  padding:11px;border-radius:14px;border:1px solid rgba(var(--acc-rgb),.48);
+  background:rgba(var(--acc-rgb),.20);color:#fff;font-size:12.5px;font-weight:800;cursor:pointer;
+}
+.pro-modal{
+  position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:120;
+  width:min(92vw, 390px);padding:14px;border-radius:24px;
+  background:linear-gradient(165deg, rgba(16,24,32,.97), rgba(7,12,18,.98));
+  border:1px solid rgba(var(--acc-rgb),.55);box-shadow:0 20px 50px rgba(0,0,0,.75);
+}
+.pro-card-img{width:100%;border-radius:14px;display:block;border:1px solid rgba(255,255,255,.12)}
+.rev-sh-btn{
+  margin-left:auto;padding:3px 8px;border-radius:8px;font-size:10.5px;font-weight:700;cursor:pointer;
+  background:rgba(var(--acc-rgb),.18);border:1px solid rgba(var(--acc-rgb),.38);color:#fff;
+}
+/* PRO_SUITE_CSS_END */
+
 </style>
 </head>
 <body>
@@ -992,7 +1159,7 @@ html,body{
       </div>
     </div>
     <div class="hdr-r">
-      <button class="bal-pill" id="hdrBalBtn" type="button" title="Баланс">
+      <!-- PRO_PRIV_START --><button class="icon-chip" id="bPriv" type="button" title="Скрыть суммы" style="width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex-shrink:0"><svg id="privIc" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button><!-- PRO_PRIV_END --><button class="bal-pill" id="hdrBalBtn" type="button" title="Баланс">
         <span class="bal-ic">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><path d="M16 13h2"/></svg>
         </span>
@@ -1088,9 +1255,9 @@ html,body{
       </div>
       <div class="seg" id="segChart">
         <div class="seg-thumb"></div>
-        <button class="on" id="mMoney" type="button">
+        <button class="on" id="mProfit" type="button">Прибыль</button><button id="mMoney" type="button">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
-          Выручка и прибыль
+          Выручка
         </button>
         <button id="mSales" type="button">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
@@ -1103,7 +1270,7 @@ html,body{
         <span><i class="ldot" style="background:var(--acc2);color:var(--acc2)"></i>Выручка</span>
         <span><i class="ldot" id="legProfDot" style="background:var(--profit-col);color:var(--profit-col)"></i>Прибыль</span>
         <span><i class="ldot" style="background:#fff;color:#fff"></i>Выбранный день</span>
-      </div>
+      </div><!-- PRO_STRIP_START --><div class="pro-strip" id="profStrip"></div><!-- PRO_STRIP_END -->
     </div>
 
     <div class="sh">
@@ -1141,7 +1308,36 @@ html,body{
         <div class="ksub">На один заказ</div>
       </div>
     </div>
-  </section>
+  <!-- PRO_HOME_START -->
+<div class="card pro-card" id="goalCard" style="margin-top:12px">
+  <div class="pro-h">
+    <div class="pro-ht"><span class="pro-dot"></span>Цель прибыли на месяц</div>
+    <button class="pro-pill" id="bEditGoal" type="button">30 000 ₽ ✎</button>
+  </div>
+  <div class="pro-bar-wrap"><div class="pro-bar-fill" id="goalFill" style="width:0%"></div></div>
+  <div class="pro-gstats" id="goalStats"></div>
+</div>
+
+<div class="card pro-card" id="topProdCard" style="margin-top:12px">
+  <div class="pro-h">
+    <div class="pro-ht"><span class="pro-dot"></span>Топ «Кормильцы» (чистыми)</div>
+    <div class="pro-seg-mini">
+      <button class="on" id="tpMonth" type="button">Месяц</button>
+      <button id="tpAll" type="button">Всё время</button>
+    </div>
+  </div>
+  <div id="topProdList"></div>
+</div>
+
+<div class="card pro-card" id="heatCard" style="margin-top:12px">
+  <div class="pro-h">
+    <div class="pro-ht"><span class="pro-dot"></span>Пиковые часы продаж</div>
+    <span class="pro-pill" id="heatPeak">—</span>
+  </div>
+  <div id="heatGrid"></div>
+</div>
+<!-- PRO_HOME_END -->
+</section>
 
   <!-- ORDERS -->
   <section id="vOrd" class="hide">
@@ -1157,7 +1353,23 @@ html,body{
       <button class="utab" id="osMonth" type="button">За месяц <span class="ucnt num" id="osMonthC">0</span></button>
       <button class="utab" id="osRep" type="button">Клиенты 2+ <span class="ucnt num" id="osRepC">0</span></button>
     </div>
-    <div id="oL"></div>
+    <!-- PRO_ORD_START -->
+<div id="ordTools" class="pro-ord-tools">
+  <div class="pro-search-wrap">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    <input id="ordSearch" type="search" placeholder="Поиск по нику, товару, сумме..." autocomplete="off">
+    <button id="ordSearchClr" type="button" class="hide">✕</button>
+  </div>
+  <div class="fchips pro-ofchips" id="ordChips">
+    <button class="fchip on" data-of="all" type="button">Все <span class="fc num" id="ofAllC">0</span></button>
+    <button class="fchip" data-of="wait" type="button">Подтверждение <span class="fc num" id="ofWaitC">0</span></button>
+    <button class="fchip" data-of="nocost" type="button">Без закупки <span class="fc num" id="ofNoCostC">0</span></button>
+    <button class="fchip" data-of="low" type="button">Маржа &lt;10% <span class="fc num" id="ofLowC">0</span></button>
+  </div>
+</div>
+<div id="radarBox" class="hide"></div>
+<!-- PRO_ORD_END -->
+<div id="oL"></div>
   </section>
 
   <!-- REVIEWS -->
@@ -1290,13 +1502,42 @@ html,body{
       </div>
     </div>
 
-    <button class="act-btn" id="bRef" type="button">
+    <!-- PRO_PROF_START -->
+<div class="glist" style="margin-top:10px;margin-bottom:10px">
+  <div class="grow">
+    <div class="gl-l"><span class="gl-ic">🖤</span><div><div class="gl-t">Чистый AMOLED чёрный</div><div class="gl-s">Максимальный контраст стекла</div></div></div>
+    <button class="sw" id="swAmoled" type="button" aria-label="AMOLED режим"></button>
+  </div>
+  <div class="grow" id="rowShareDay" style="cursor:pointer">
+    <div class="gl-l"><span class="gl-ic">🖼️</span><div><div class="gl-t">Карточка статистики (PNG)</div><div class="gl-s">Готовая картинка дня в Liquid Glass</div></div></div>
+    <span class="pro-pill">Создать</span>
+  </div>
+</div>
+<!-- PRO_PROF_END -->
+<button class="act-btn" id="bRef" type="button">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 12a9 9 0 1 1-9-9c2.5 0 4.8 1 6.4 2.6L21 8"/><path d="M21 3v5h-5"/></svg>
       Обновить данные
     </button>
   </section>
 </div>
 
+<!-- PRO_MODALS_START -->
+<div id="ptrInd" class="ptr-ind"><span>↓ Потяни для обновления</span></div>
+<div id="ordSheetBack" class="pro-back hide"></div>
+<div id="ordSheet" class="pro-sheet hide" role="dialog">
+  <div class="pro-handle"></div>
+  <div id="ordSheetBody"></div>
+</div>
+<div id="cardModalBack" class="pro-back hide"></div>
+<div id="cardModal" class="pro-modal hide" role="dialog">
+  <div class="pro-h" style="margin-bottom:10px"><div class="pro-ht">Карточка Liquid Glass</div><button class="pro-pill" id="bCloseCard" type="button">✕</button></div>
+  <img id="cardPreviewImg" class="pro-card-img" alt="Preview">
+  <div style="display:flex;gap:8px;margin-top:10px">
+    <button class="act-btn" id="bDlCard" type="button" style="flex:1;margin:0">Скачать PNG</button>
+    <button class="act-btn" id="bShCard" type="button" style="flex:1;margin:0;background:rgba(var(--acc-rgb),.22)">Поделиться</button>
+  </div>
+</div>
+<!-- PRO_MODALS_END -->
 <div class="toast" id="toast"></div>
 
 <!-- Expressive Glowing Bottom Dock -->
@@ -2059,6 +2300,882 @@ html,body{
   addEventListener("resize",()=>{if(snowOn)initSnow();syncAllSliders();if(last&&view==="home")draw(last.days||[],last.sel,false);});
   requestAnimationFrame(syncAllSliders);
   load(false,true);
+
+
+/* PRO_SUITE_JS_START */
+(function initProSuite(){
+  try{
+    let proPack = null;
+    let proOrdFilt = "all";
+    let proOrdQ = "";
+    let proTpScope = "month";
+    let proCardDataUrl = "";
+    const MONTHLY_RE = /(месяц|month|chatgpt|claude|spotify|gemini|prime|ваучер на месяц|подписк)/i;
+
+    function proHaptic(kind){
+      try{
+        const hf = window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.HapticFeedback;
+        if(!hf) return;
+        if(kind === "sel") hf.selectionChanged();
+        else hf.impactOccurred(kind || "light");
+      }catch(e){}
+    }
+    function proCopy(txt, msg){
+      try{
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(txt).then(()=>showToast(msg||"Скопировано")).catch(()=>fbCopy(txt,msg));
+        }else fbCopy(txt,msg);
+      }catch(e){ fbCopy(txt,msg); }
+    }
+    function fbCopy(txt, msg){
+      const ta=document.createElement("textarea");
+      ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); }catch(e){}
+      ta.remove();
+      showToast(msg||"Скопировано");
+    }
+    function getGoal(){
+      try{ return Math.max(1000, Number(localStorage.getItem("tokzy_goal")) || 30000); }catch(e){ return 30000; }
+    }
+    function setGoal(v){
+      try{ localStorage.setItem("tokzy_goal", String(v)); }catch(e){}
+    }
+
+    // --- 11. Приватность ("Глаз") ---
+    let privOn = (function(){ try{ return localStorage.getItem("tokzy_priv")==="1"; }catch(e){ return false; } })();
+    function applyPriv(){
+      document.body.classList.toggle("privacy-on", privOn);
+      const ic = $("privIc");
+      if(ic){
+        ic.innerHTML = privOn
+          ? '<path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/>'
+          : '<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>';
+      }
+    }
+    if($("bPriv")){
+      $("bPriv").onclick = ()=>{
+        privOn = !privOn;
+        try{ localStorage.setItem("tokzy_priv", privOn?"1":"0"); }catch(e){}
+        applyPriv();
+        proHaptic("light");
+        showToast(privOn ? "Суммы скрыты" : "Суммы показаны");
+      };
+      applyPriv();
+    }
+
+    // --- 12. AMOLED режим ---
+    let amoledOn = (function(){ try{ return localStorage.getItem("tokzy_amoled")==="1"; }catch(e){ return false; } })();
+    function applyAmoled(){
+      document.body.classList.toggle("amoled-on", amoledOn);
+      if($("swAmoled")) $("swAmoled").classList.toggle("on", amoledOn);
+    }
+    if($("swAmoled")){
+      $("swAmoled").onclick = ()=>{
+        amoledOn = !amoledOn;
+        try{ localStorage.setItem("tokzy_amoled", amoledOn?"1":"0"); }catch(e){}
+        applyAmoled();
+        proHaptic("light");
+        showToast(amoledOn ? "AMOLED чёрный включён" : "Стандартный фон включён");
+      };
+      applyAmoled();
+    }
+
+    // --- 1. График "Только прибыль" (с прошлым месяцем, средним, лучшим днём и маржой) ---
+    function getPrevMonthDays(){
+      if(!proPack || !proPack.months || !cur) return [];
+      const parts = cur.split("-");
+      let y = Number(parts[0]), m = Number(parts[1]) - 1;
+      if(m < 1){ m = 12; y -= 1; }
+      const ym = y + "-" + String(m).padStart(2, "0");
+      return (proPack.months[ym] && proPack.months[ym].days) ? proPack.months[ym].days : [];
+    }
+
+    function renderProfitOnlyChart(days, sel, t){
+      const cv = $("cv"); if(!cv) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const W = cv.clientWidth || 320, H = cv.clientHeight || 185;
+      if(cv.width !== Math.round(W*dpr) || cv.height !== Math.round(H*dpr)){
+        cv.width = Math.round(W*dpr); cv.height = Math.round(H*dpr);
+      }
+      const ctx = cv.getContext("2d");
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, W, H);
+
+      const cs = getComputedStyle(document.documentElement);
+      const accRgb = (cs.getPropertyValue("--acc-rgb") || "16,185,129").trim();
+      const profCol = (cs.getPropertyValue("--profit-col") || "#10b981").trim();
+
+      const arr = days || [];
+      const prevArr = getPrevMonthDays();
+      const vals = arr.map(x => Number(x.profit) || 0);
+      const prevVals = prevArr.map(x => Number(x.profit) || 0);
+
+      let maxV = Math.max(100, ...vals, ...prevVals);
+      let minV = Math.min(0, ...vals);
+      const range = Math.max(1, maxV - minV);
+
+      const padL = 8, padR = 8, padT = 18, padB = 22;
+      const cw = W - padL - padR, ch = H - padT - padB;
+      const yOf = v => padT + ((maxV - v) / range) * ch;
+      const zeroY = yOf(0);
+
+      // Горизонтальная сетка
+      ctx.strokeStyle = "rgba(255,255,255,0.06)";
+      ctx.lineWidth = 1;
+      for(let g=0; g<=3; g++){
+        const gy = padT + (ch * g / 3);
+        ctx.beginPath(); ctx.moveTo(padL, gy); ctx.lineTo(W-padR, gy); ctx.stroke();
+      }
+
+      // Лучший день и средняя прибыль в день (среди дней с продажами)
+      let bestIdx = -1, bestVal = -Infinity, sumP = 0, activeDays = 0;
+      arr.forEach((x, idx)=>{
+        const v = Number(x.profit) || 0;
+        if(v > bestVal){ bestVal = v; bestIdx = idx; }
+        if((Number(x.n)||0) > 0 || v !== 0){ sumP += v; activeDays++; }
+      });
+      const avgP = activeDays > 0 ? sumP / activeDays : 0;
+
+      // Линия средней дневной прибыли
+      if(avgP > 0){
+        const ay = yOf(avgP);
+        ctx.save();
+        ctx.setLineDash([4, 4]);
+        ctx.strokeStyle = "rgba(" + accRgb + ",0.55)";
+        ctx.lineWidth = 1.2;
+        ctx.beginPath(); ctx.moveTo(padL, ay); ctx.lineTo(W-padR, ay); ctx.stroke();
+        ctx.restore();
+      }
+
+      // Пунктир прошлого месяца
+      if(prevVals.length > 1){
+        ctx.save();
+        ctx.setLineDash([3, 3]);
+        ctx.strokeStyle = "rgba(255,255,255,0.28)";
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        const stepP = cw / Math.max(1, arr.length);
+        for(let i=0; i<Math.min(arr.length, prevVals.length); i++){
+          const px = padL + (i + 0.5) * stepP;
+          const py = yOf(prevVals[i] * t);
+          if(i===0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Столбцы чистой прибыли
+      const n = Math.max(1, arr.length);
+      const slot = cw / n;
+      const bw = Math.max(3, Math.min(14, slot * 0.66));
+
+      for(let i=0; i<arr.length; i++){
+        const dObj = arr[i];
+        const v = (Number(dObj.profit) || 0) * t;
+        const x = padL + i * slot + (slot - bw) / 2;
+        const isSel = dObj.d === sel;
+        const isBest = i === bestIdx && bestVal > 0;
+
+        if(isSel){
+          ctx.fillStyle = "rgba(" + accRgb + ",0.16)";
+          rrect(ctx, padL + i*slot, padT - 4, slot, ch + 6, 6);
+          ctx.fill();
+        }
+
+        const yTop = v >= 0 ? yOf(v) : zeroY;
+        const bh = Math.max(v === 0 ? 1.5 : 3, Math.abs(yOf(v) - zeroY));
+
+        const grad = ctx.createLinearGradient(0, yTop, 0, yTop + bh);
+        if(v < 0){
+          grad.addColorStop(0, "#fb7185"); grad.addColorStop(1, "rgba(239,68,68,0.45)");
+        }else if(isBest){
+          grad.addColorStop(0, "#fde047"); grad.addColorStop(0.55, profCol); grad.addColorStop(1, "rgba(" + accRgb + ",0.35)");
+        }else if(isSel){
+          grad.addColorStop(0, "#ffffff"); grad.addColorStop(0.4, profCol); grad.addColorStop(1, "rgba(" + accRgb + ",0.45)");
+        }else{
+          grad.addColorStop(0, profCol); grad.addColorStop(1, "rgba(" + accRgb + ",0.25)");
+        }
+        ctx.fillStyle = grad;
+        rrect(ctx, x, yTop, bw, bh, Math.min(4, bw/2));
+        ctx.fill();
+
+        if(isBest && t > 0.85){
+          ctx.fillStyle = "#fde047";
+          ctx.beginPath(); ctx.arc(x + bw/2, Math.max(7, yTop - 6), 2.8, 0, Math.PI*2); ctx.fill();
+        }
+        if(dObj.d === 1 || dObj.d % 5 === 0 || dObj.d === arr.length || isSel){
+          ctx.fillStyle = isSel ? "#ffffff" : "rgba(200,220,235,0.48)";
+          ctx.font = (isSel ? "800 " : "600 ") + "10px system-ui,sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText(String(dObj.d), padL + (i + 0.5)*slot, H - 5);
+        }
+      }
+      ctx.restore();
+
+      // Обновляем бейдж максимума, подсказку и полоску сводки
+      if($("cMax")) $("cMax").textContent = "Пик: " + (bestVal > 0 ? "+" : "") + rub(Math.max(0, bestVal));
+      const selObj = arr.find(x => x.d === sel) || {d:sel, rev:0, profit:0, n:0};
+      const marg = selObj.rev > 0 ? ((selObj.profit / selObj.rev) * 100).toFixed(1) : "0.0";
+      const avgOrdP = selObj.n > 0 ? selObj.profit / selObj.n : 0;
+      if($("cTip")){
+        $("cTip").innerHTML = sel + "-е: <b class=\"pro-money\" style=\"color:var(--profit-col,#34d399)\">" +
+          (selObj.profit >= 0 ? "+" : "") + rub(selObj.profit) + "</b> · " + selObj.n + " зак. · маржа " + marg + "% (ср. <span class=\"pro-money\">+" + rub(avgOrdP) + "</span>)";
+      }
+      if($("cLeg")){
+        $("cLeg").innerHTML =
+          '<span><i class="ldot" style="background:var(--profit-col,#10b981)"></i>Чистая прибыль</span>' +
+          '<span><i class="ldot" style="background:#fde047"></i>Лучший день</span>' +
+          '<span><i class="ldot" style="background:rgba(255,255,255,.45)"></i>Прошлый мес.</span>';
+      }
+      if($("profStrip")){
+        const prevSum = prevVals.slice(0, Math.min(prevVals.length, sel || arr.length)).reduce((a,b)=>a+b, 0);
+        const curSumToSel = vals.slice(0, sel || arr.length).reduce((a,b)=>a+b, 0);
+        let diffTxt = "—";
+        if(prevSum > 0){
+          const pct = Math.round(((curSumToSel - prevSum) / prevSum) * 100);
+          diffTxt = (pct >= 0 ? "+" : "") + pct + "%";
+        }
+        $("profStrip").style.display = "grid";
+        $("profStrip").innerHTML =
+          '<div class="pro-strip-box"><div class="pro-strip-l">Лучший день</div><div class="pro-strip-v pro-money">' +
+            (bestIdx >= 0 && bestVal > 0 ? (arr[bestIdx].d + "-е · +" + rub(bestVal)) : "—") + '</div></div>' +
+          '<div class="pro-strip-box"><div class="pro-strip-l">Средняя / день</div><div class="pro-strip-v pro-money">+' + rub(avgP) + '</div></div>' +
+          '<div class="pro-strip-box"><div class="pro-strip-l">К прошл. мес.</div><div class="pro-strip-v">' + diffTxt + '</div></div>';
+      }
+    }
+
+    const _origLegHtml = $("cLeg") ? $("cLeg").innerHTML : "";
+    function setChartMode(m){
+      mode = m;
+      if($("mProfit")) $("mProfit").classList.toggle("on", m === "profit");
+      if($("mMoney"))  $("mMoney").classList.toggle("on",  m === "money");
+      if($("mSales"))  $("mSales").classList.toggle("on",  m === "sales");
+      if(m !== "profit"){
+        if($("cLeg") && _origLegHtml) $("cLeg").innerHTML = _origLegHtml;
+        if($("profStrip")) $("profStrip").style.display = "none";
+      }
+      try{ syncSlider($("segChart"), ".seg-thumb", "button.on"); }catch(e){}
+      if(last) draw(last.days || [], last.sel, true);
+    }
+    if($("mProfit")) $("mProfit").onclick = ()=>setChartMode("profit");
+    if($("mMoney"))  $("mMoney").onclick  = ()=>setChartMode("money");
+    if($("mSales"))  $("mSales").onclick  = ()=>setChartMode("sales");
+    mode = "profit";
+
+    if(typeof renderChartFrame === "function"){
+      const _origRCF = renderChartFrame;
+      renderChartFrame = function(days, sel, t){
+        if(mode === "profit") return renderProfitOnlyChart(days, sel, t);
+        return _origRCF(days, sel, t);
+      };
+    }
+
+    // --- 2, 3, 6. Рендер Главной: Цель месяца, Топ "Кормильцы", Тепловая карта ---
+    function getAllPackOrders(){
+      if(proPack && proPack.months){
+        const out = [];
+        Object.values(proPack.months).forEach(m => { if(m && m.orders) out.push(...m.orders); });
+        return out;
+      }
+      return (last && last.month_orders) ? last.month_orders : [];
+    }
+
+    function renderGoalCard(){
+      if(!last || !$("goalCard")) return;
+      const goal = getGoal();
+      const curProf = Number(last.m_profit) || 0;
+      const days = last.days || [];
+      const totalDays = days.length || 30;
+      const todayIso = new Date(Date.now() + 3*3600*1000).toISOString().slice(0, 10);
+      const curYm = (last.date || todayIso).slice(0, 7);
+      const elapsed = curYm === todayIso.slice(0, 7) ? Math.max(1, Number(todayIso.slice(8, 10))) : totalDays;
+      const remDays = Math.max(1, totalDays - elapsed + 1);
+      const pct = Math.max(0, Math.min(100, (curProf / goal) * 100));
+      const forecast = (curProf / elapsed) * totalDays;
+      const needTotal = Math.max(0, goal - curProf);
+      const needToday = needTotal / remDays;
+
+      $("bEditGoal").textContent = rub(goal) + " ✎";
+      $("goalFill").style.width = pct.toFixed(1) + "%";
+      $("goalStats").innerHTML =
+        '<div class="pro-gbox"><div class="pro-gl">Выполнено</div><div class="pro-gv"><span class="pro-money">' + rub(curProf) + '</span> (' + pct.toFixed(0) + '%)</div></div>' +
+        '<div class="pro-gbox"><div class="pro-gl">Прогноз мес.</div><div class="pro-gv pro-money" style="color:' + (forecast >= goal ? '#34d399' : '#fbbf24') + '">' + rub(forecast) + '</div></div>' +
+        '<div class="pro-gbox"><div class="pro-gl">Норма/день</div><div class="pro-gv pro-money">' + (needTotal <= 0 ? 'Цель взята!' : '+' + rub(needToday)) + '</div></div>';
+    }
+    if($("bEditGoal")){
+      $("bEditGoal").onclick = ()=>{
+        const val = prompt("Укажи цель чистой прибыли на месяц (₽):", String(getGoal()));
+        if(val === null) return;
+        const num = Number(String(val).replace(/[^\d.]/g, ""));
+        if(num >= 500){
+          setGoal(Math.round(num));
+          renderGoalCard();
+          showToast("Цель обновлена: " + rub(Math.round(num)));
+        }
+      };
+    }
+
+    function renderTopProducts(){
+      if(!last || !$("topProdList")) return;
+      const srcOrders = proTpScope === "all" ? getAllPackOrders() : (last.month_orders || last.orders || []);
+      const map = new Map();
+      srcOrders.forEach(o=>{
+        const key = (o.title || "?").trim();
+        let e = map.get(key);
+        if(!e){ e = {title:key, n:0, rev:0, prof:0, knownRev:0, pic:o.pic||""}; map.set(key, e); }
+        e.n += 1;
+        e.rev += Number(o.price) || 0;
+        if(o.profit != null){ e.prof += Number(o.profit) || 0; e.knownRev += Number(o.price) || 0; }
+        if(!e.pic && o.pic) e.pic = o.pic;
+      });
+      const list = Array.from(map.values()).sort((a,b)=>b.prof - a.prof || b.rev - a.rev).slice(0, 7);
+      if(!list.length){
+        $("topProdList").innerHTML = '<div style="font-size:12px;color:var(--mut);text-align:center;padding:8px">Нет данных за период</div>';
+        return;
+      }
+      const maxP = Math.max(1, list[0].prof);
+      $("topProdList").innerHTML = list.map(it=>{
+        const marg = it.knownRev > 0 ? (it.prof / it.knownRev) * 100 : null;
+        const w = Math.max(4, Math.min(100, (Math.max(0, it.prof) / maxP) * 100));
+        const img = it.pic ? '<img class="tp-img" referrerpolicy="no-referrer" src="'+esc(it.pic)+'" loading="lazy" onerror="this.style.display=\'none\'">' : '';
+        const mTag = marg === null
+          ? '<span class="tp-marg low">нет закупки</span>'
+          : '<span class="tp-marg ' + (marg < 10 ? 'low' : 'ok') + '">' + marg.toFixed(1) + '%</span>';
+        return '<div class="tp-row">' + img +
+          '<div class="tp-mid">' +
+            '<div class="tp-name">' + esc(it.title) + '</div>' +
+            '<div class="tp-sub"><span>' + it.n + ' шт.</span><span class="pro-money">оборот ' + rub(it.rev) + '</span></div>' +
+            '<div class="tp-bar"><i style="width:' + w.toFixed(1) + '%"></i></div>' +
+          '</div>' +
+          '<div class="tp-r">' +
+            '<div class="tp-prof pro-money">' + (it.prof >= 0 ? '+' : '') + rub(it.prof) + '</div>' + mTag +
+          '</div></div>';
+      }).join("");
+    }
+    if($("tpMonth") && $("tpAll")){
+      $("tpMonth").onclick = ()=>{ proTpScope="month"; $("tpMonth").classList.add("on"); $("tpAll").classList.remove("on"); renderTopProducts(); };
+      $("tpAll").onclick   = ()=>{ proTpScope="all";   $("tpAll").classList.add("on");   $("tpMonth").classList.remove("on"); renderTopProducts(); };
+    }
+
+    function renderHeatmap(){
+      if(!$("heatGrid")) return;
+      const all = getAllPackOrders();
+      const grid = Array.from({length:7}, ()=>Array(6).fill(0));
+      let maxC = 0, peakD = 0, peakB = 0;
+      all.forEach(o=>{
+        let wd = o.wd, hr = o.hr;
+        if(wd == null && o.d){
+          const dt = new Date(o.d + "T12:00:00");
+          wd = (dt.getDay() + 6) % 7;
+        }
+        if(hr == null && o.t){ hr = Number(String(o.t).split(":")[0]) || 0; }
+        if(wd >= 0 && wd < 7 && hr >= 0 && hr < 24){
+          const b = Math.floor(hr / 4);
+          grid[wd][b]++;
+          if(grid[wd][b] > maxC){ maxC = grid[wd][b]; peakD = wd; peakB = b; }
+        }
+      });
+      const dNames = ["Пн","Вт","Ср","Чт","Пт","Сб","Вс"];
+      const bNames = ["00–04","04–08","08–12","12–16","16–20","20–24"];
+      if($("heatPeak")) $("heatPeak").textContent = maxC > 0 ? (dNames[peakD] + " " + bNames[peakB] + " (" + maxC + ")") : "Нет данных";
+      let html = '<div class="hm-grid"><div></div>' + bNames.map(x=>'<div class="hm-hdr">'+x.slice(0,2)+'</div>').join("");
+      for(let d=0; d<7; d++){
+        html += '<div class="hm-day">' + dNames[d] + '</div>';
+        for(let b=0; b<6; b++){
+          const c = grid[d][b];
+          const a = maxC > 0 ? (c === 0 ? 0.04 : 0.14 + (c / maxC) * 0.78) : 0.04;
+          html += '<div class="hm-cell" style="background:rgba(var(--acc-rgb),' + a.toFixed(2) + ')">' + (c || '') + '</div>';
+        }
+      }
+      html += '</div>';
+      $("heatGrid").innerHTML = html;
+    }
+
+    function renderProHome(){
+      renderGoalCard();
+      renderTopProducts();
+      renderHeatmap();
+    }
+
+    if(typeof buildFromStatic === "function"){
+      const _origBFS = buildFromStatic;
+      buildFromStatic = function(pack, ds){
+        proPack = pack;
+        return _origBFS(pack, ds);
+      };
+    }
+    if(typeof renderKPI === "function"){
+      const _origRKPI = renderKPI;
+      renderKPI = function(){
+        _origRKPI();
+        try{ renderProHome(); }catch(e){ console.error(e); }
+      };
+    }
+
+    // --- 5, 7, 9. Заказы: Поиск, Фильтры, Радар продлений, Стеклянная шторка заказа ---
+    function getBuyerStats(name){
+      const all = getAllPackOrders();
+      const key = (name || "").trim().toLowerCase();
+      let n = 0, sum = 0, prof = 0;
+      all.forEach(o=>{
+        if((o.buyer || "").trim().toLowerCase() === key){
+          n++; sum += Number(o.price)||0;
+          if(o.profit != null) prof += Number(o.profit)||0;
+        }
+      });
+      return {n, sum, prof};
+    }
+
+    function openOrderSheet(o){
+      if(!o || !$("ordSheet")) return;
+      proHaptic("light");
+      const bs = getBuyerStats(o.buyer);
+      const price = Number(o.price) || 0;
+      const cost = o.cost != null ? Number(o.cost) : (o.profit != null ? price - Number(o.profit) : null);
+      const prof = o.profit != null ? Number(o.profit) : null;
+      const marg = (prof != null && price > 0) ? ((prof / price) * 100).toFixed(1) : null;
+      const bname = o.buyer || "Покупатель";
+      const avFb = '<span style="font-weight:800;font-size:13px;color:#fff">' + esc(initials(bname)) + '</span>';
+      const avIn = o.bpic ? '<img class="o-av-img" referrerpolicy="no-referrer" src="'+esc(o.bpic)+'" onerror="this.remove()">'+avFb : avFb;
+      const thumb = o.pic ? '<img class="sh-thumb" referrerpolicy="no-referrer" src="'+esc(o.pic)+'" onerror="this.style.display=\'none\'">' : '';
+
+      $("ordSheetBody").innerHTML =
+        '<div class="sh-prod">' + thumb +
+          '<div style="min-width:0;flex:1">' +
+            '<div style="font-size:14px;font-weight:800;color:#fff;line-height:1.3">' + esc(o.title || "Товар") + '</div>' +
+            '<div style="font-size:11.5px;color:var(--mut);margin-top:4px">' + esc(o.dt || o.d || "") + ' · ' + (o.status==="confirmation" ? "🟡 Подтверждение" : "🟢 Выполнен") + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="sh-formula">' +
+          '<div><div class="pro-gl">Продажа</div><div class="pro-gv pro-money">' + rub(price) + '</div></div>' +
+          '<div><div class="pro-gl">Закупка</div><div class="pro-gv pro-money">' + (cost != null ? rub(cost) : '<span style="color:#fca5a5">не задана</span>') + '</div></div>' +
+          '<div><div class="pro-gl">Чистая прибыль</div><div class="pro-gv pro-money" style="color:' + (prof != null && prof >= 0 ? '#34d399' : '#fca5a5') + '">' +
+            (prof != null ? ((prof>=0?'+':'') + rub(prof) + ' (' + marg + '%)') : '—') + '</div></div>' +
+        '</div>' +
+        '<div class="sh-buyer">' +
+          '<div style="display:flex;align-items:center;gap:10px;min-width:0">' +
+            '<div class="o-ic" style="width:40px;height:40px;border-radius:50%;background:' + hashGrad(bname) + '">' + avIn + '</div>' +
+            '<div style="min-width:0">' +
+              '<div style="font-size:13.5px;font-weight:800;color:#fff;overflow:hidden;text-overflow:ellipsis">' + esc(bname) + '</div>' +
+              '<div style="font-size:11px;color:var(--mut)">Заказов у тебя: <b>' + bs.n + '</b> · на <span class="pro-money">' + rub(bs.sum) + '</span></div>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="sh-acts">' +
+          '<button class="sh-btn" id="shCopyNick" type="button">📋 Скопировать ник</button>' +
+          '<button class="sh-btn" id="shCopyCost" type="button">💰 Команда закупки</button>' +
+        '</div>';
+
+      $("shCopyNick").onclick = ()=>proCopy(bname, "Ник скопирован: " + bname);
+      $("shCopyCost").onclick = ()=>{
+        const shortName = (o.title || "").replace(/[^\wа-яА-ЯёЁ0-9 +\-]/g, " ").replace(/\s+/g, " ").trim().slice(0, 32);
+        proCopy("/cost " + shortName + " = ", "Скопировано! Вставь в чат с ботом и допиши цену");
+      };
+
+      $("ordSheetBack").classList.remove("hide");
+      $("ordSheet").classList.remove("hide");
+    }
+    function closeOrderSheet(){
+      if($("ordSheetBack")) $("ordSheetBack").classList.add("hide");
+      if($("ordSheet")) $("ordSheet").classList.add("hide");
+    }
+    if($("ordSheetBack")) $("ordSheetBack").onclick = closeOrderSheet;
+
+    function renderRadar(){
+      const box = $("radarBox");
+      if(!box) return;
+      const all = getAllPackOrders();
+      const nowMs = Date.now();
+      const dayMs = 86400000;
+
+      // 1. Скоро продление (месячные товары 22..35 дней назад, по последнему заказу клиента)
+      const lastSub = new Map();
+      all.forEach(o=>{
+        if(!MONTHLY_RE.test(o.title || "")) return;
+        const ts = Date.parse((o.d || "") + "T12:00:00Z");
+        if(!ts) return;
+        const key = (o.buyer || "").trim().toLowerCase();
+        if(!key) return;
+        const prev = lastSub.get(key);
+        if(!prev || ts > prev.ts) lastSub.set(key, {buyer:o.buyer, title:o.title, ts});
+      });
+      const renewals = [];
+      lastSub.forEach(v=>{
+        const daysAgo = Math.floor((nowMs - v.ts) / dayMs);
+        if(daysAgo >= 22 && daysAgo <= 38) renewals.push({...v, daysAgo});
+      });
+      renewals.sort((a,b)=>a.daysAgo - b.daysAgo);
+
+      // 2. Постоянники 3+, которые давно не заходили (>14 дней)
+      const sleeping = [];
+      (last && last.repeat_buyers || []).forEach(rb=>{
+        if(rb.n < 3 || !rb.last_ts) return;
+        const daysAgo = Math.floor((nowMs - rb.last_ts * 1000) / dayMs);
+        if(daysAgo >= 14) sleeping.push({buyer:rb.name, n:rb.n, sum:rb.sum, daysAgo});
+      });
+      sleeping.sort((a,b)=>b.sum - a.sum);
+
+      if(!renewals.length && !sleeping.length){
+        box.classList.add("hide");
+        return;
+      }
+      box.classList.remove("hide");
+      let html = "";
+      if(renewals.length){
+        html += '<div class="rad-card"><div class="pro-h" style="margin-bottom:6px"><div class="pro-ht">🔥 Скоро продление (' + renewals.length + ')</div></div>';
+        html += renewals.slice(0, 6).map((r,i)=>
+          '<div class="rad-row"><div style="min-width:0"><div style="font-size:12.5px;font-weight:800;color:#fff">' + esc(r.buyer) +
+          ' <span style="color:var(--mut);font-weight:600">· ' + r.daysAgo + ' дн. назад</span></div>' +
+          '<div style="font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + esc(r.title) + '</div></div>' +
+          '<button class="rad-btn" data-rad-r="' + i + '" type="button">Текст</button></div>'
+        ).join("") + '</div>';
+      }
+      if(sleeping.length){
+        html += '<div class="rad-card"><div class="pro-h" style="margin-bottom:6px"><div class="pro-ht">💤 Постоянники 3+ давно не заходили (' + sleeping.length + ')</div></div>';
+        html += sleeping.slice(0, 6).map((s,i)=>
+          '<div class="rad-row"><div style="min-width:0"><div style="font-size:12.5px;font-weight:800;color:#fff">' + esc(s.buyer) +
+          ' <span style="color:var(--mut);font-weight:600">· ' + s.n + ' зак.</span></div>' +
+          '<div style="font-size:11px;color:var(--mut)">Не был ' + s.daysAgo + ' дн. · <span class="pro-money">' + rub(s.sum) + '</span></div></div>' +
+          '<button class="rad-btn" data-rad-s="' + i + '" type="button">Напомнить</button></div>'
+        ).join("") + '</div>';
+      }
+      box.innerHTML = html;
+      box.querySelectorAll("[data-rad-r]").forEach(btn=>{
+        btn.onclick = ()=>{
+          const r = renewals[Number(btn.dataset.radR)];
+          proCopy("Привет! Скоро заканчивается твоя подписка (" + r.title + "). Если нужно продлить без очереди — пиши в TOKZY SHOP, сделаю быстро!", "Текст продления скопирован!");
+        };
+      });
+      box.querySelectorAll("[data-rad-s]").forEach(btn=>{
+        btn.onclick = ()=>{
+          const s = sleeping[Number(btn.dataset.radS)];
+          proCopy("Привет, " + s.buyer + "! Давно не виделись в TOKZY SHOP — для постоянных клиентов сейчас всё выдаём максимально быстро. Если нужно пополнение, заглядывай!", "Напоминание скопировано!");
+        };
+      });
+    }
+
+    function filterOrderArr(arr){
+      const q = proOrdQ.trim().toLowerCase();
+      return (arr || []).filter(o=>{
+        if(proOrdFilt === "wait" && o.status !== "confirmation") return false;
+        if(proOrdFilt === "nocost" && o.profit != null) return false;
+        if(proOrdFilt === "low"){
+          if(o.profit == null || !o.price) return false;
+          if((o.profit / o.price) * 100 >= 10) return false;
+        }
+        if(q){
+          const hay = ((o.buyer||"") + " " + (o.title||"") + " " + (o.price||"")).toLowerCase();
+          if(!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    if(typeof rOrd === "function"){
+      const _origROrd = rOrd;
+      rOrd = function(){
+        const isRep = $("osRep") && $("osRep").classList.contains("on");
+        const isDay = $("osDay") && $("osDay").classList.contains("on");
+        if($("ordTools")) $("ordTools").classList.toggle("hide", !!isRep);
+        if(isRep){
+          renderRadar();
+          return _origROrd();
+        }
+        if($("radarBox")) $("radarBox").classList.add("hide");
+        if(!last) return _origROrd();
+
+        const origD = last.orders || [], origM = last.month_orders || origD;
+        const base = isDay ? origD : origM;
+        if($("ofAllC"))    $("ofAllC").textContent = String(base.length);
+        if($("ofWaitC"))   $("ofWaitC").textContent = String(base.filter(o=>o.status==="confirmation").length);
+        if($("ofNoCostC")) $("ofNoCostC").textContent = String(base.filter(o=>o.profit==null).length);
+        if($("ofLowC"))    $("ofLowC").textContent = String(base.filter(o=>o.profit!=null && o.price>0 && (o.profit/o.price)*100 < 10).length);
+
+        const filtD = filterOrderArr(origD);
+        const filtM = filterOrderArr(origM);
+        const shown = isDay ? filtD : filtM;
+
+        // Восстанавливаем порядок группировки по датам для точного биндинга шторки
+        const byD = new Map();
+        shown.forEach(o=>{ const k=o.d||""; if(!byD.has(k)) byD.set(k,[]); byD.get(k).push(o); });
+        const flatShown = [];
+        byD.forEach(v => flatShown.push(...v));
+
+        last.orders = filtD;
+        last.month_orders = filtM;
+        try{
+          _origROrd();
+        }finally{
+          last.orders = origD;
+          last.month_orders = origM;
+          if($("osDayC"))   $("osDayC").textContent = String(origD.length);
+          if($("osMonthC")) $("osMonthC").textContent = String(origM.length);
+        }
+
+        const cards = $("oL") ? $("oL").querySelectorAll(".ocard") : [];
+        cards.forEach((el, idx)=>{
+          if(flatShown[idx]){
+            el.style.cursor = "pointer";
+            el.onclick = ()=>openOrderSheet(flatShown[idx]);
+          }
+        });
+      };
+    }
+
+    if($("ordSearch")){
+      $("ordSearch").addEventListener("input", e=>{
+        proOrdQ = e.target.value || "";
+        if($("ordSearchClr")) $("ordSearchClr").classList.toggle("hide", !proOrdQ);
+        rOrd();
+      });
+    }
+    if($("ordSearchClr")){
+      $("ordSearchClr").onclick = ()=>{
+        proOrdQ = "";
+        if($("ordSearch")) $("ordSearch").value = "";
+        $("ordSearchClr").classList.add("hide");
+        rOrd();
+      };
+    }
+    if($("ordChips")){
+      $("ordChips").querySelectorAll("[data-of]").forEach(btn=>{
+        btn.onclick = ()=>{
+          proOrdFilt = btn.dataset.of || "all";
+          $("ordChips").querySelectorAll("[data-of]").forEach(b=>b.classList.toggle("on", b===btn));
+          proHaptic("sel");
+          rOrd();
+        };
+      });
+    }
+
+    // --- 12b. Генератор Liquid Glass PNG карточек (статистика дня + 5★ отзывы) ---
+    function wrapText(ctx, text, x, y, maxW, lh, maxLines){
+      const words = String(text||"").split(/\s+/);
+      let line = "", lines = [];
+      for(let i=0; i<words.length; i++){
+        const test = line ? line + " " + words[i] : words[i];
+        if(ctx.measureText(test).width > maxW && line){
+          lines.push(line); line = words[i];
+          if(lines.length >= maxLines - 1) break;
+        }else line = test;
+      }
+      if(line) lines.push(line);
+      lines.forEach((l, idx)=>ctx.fillText(l, x, y + idx * lh));
+      return lines.length;
+    }
+
+    function openCardModal(dataUrl){
+      proCardDataUrl = dataUrl;
+      if($("cardPreviewImg")) $("cardPreviewImg").src = dataUrl;
+      if($("cardModalBack")) $("cardModalBack").classList.remove("hide");
+      if($("cardModal")) $("cardModal").classList.remove("hide");
+    }
+    function closeCardModal(){
+      if($("cardModalBack")) $("cardModalBack").classList.add("hide");
+      if($("cardModal")) $("cardModal").classList.add("hide");
+    }
+    if($("bCloseCard")) $("bCloseCard").onclick = closeCardModal;
+    if($("cardModalBack")) $("cardModalBack").onclick = closeCardModal;
+    if($("bDlCard")){
+      $("bDlCard").onclick = ()=>{
+        if(!proCardDataUrl) return;
+        const a = document.createElement("a");
+        a.href = proCardDataUrl; a.download = "tokzy-card-" + Date.now() + ".png";
+        a.click();
+        showToast("PNG сохранён");
+      };
+    }
+    if($("bShCard")){
+      $("bShCard").onclick = async ()=>{
+        if(!proCardDataUrl) return;
+        try{
+          const blob = await (await fetch(proCardDataUrl)).blob();
+          const file = new File([blob], "tokzy-shop.png", {type:"image/png"});
+          if(navigator.canShare && navigator.canShare({files:[file]})){
+            await navigator.share({files:[file], title:"TOKZY SHOP"});
+            return;
+          }
+        }catch(e){}
+        $("bDlCard").click();
+      };
+    }
+
+    function makeGlassBase(W, H){
+      const cv = document.createElement("canvas");
+      cv.width = W; cv.height = H;
+      const ctx = cv.getContext("2d");
+      const acc = (getComputedStyle(document.documentElement).getPropertyValue("--acc-rgb") || "16,185,129").trim();
+      ctx.fillStyle = "#060b10"; ctx.fillRect(0,0,W,H);
+      const g1 = ctx.createRadialGradient(W*0.15, H*0.1, 40, W*0.15, H*0.1, W*0.8);
+      g1.addColorStop(0, "rgba("+acc+",0.42)"); g1.addColorStop(1, "transparent");
+      ctx.fillStyle = g1; ctx.fillRect(0,0,W,H);
+      const g2 = ctx.createRadialGradient(W*0.88, H*0.88, 40, W*0.88, H*0.88, W*0.75);
+      g2.addColorStop(0, "rgba("+acc+",0.30)"); g2.addColorStop(1, "transparent");
+      ctx.fillStyle = g2; ctx.fillRect(0,0,W,H);
+
+      // Стеклянная карточка по центру
+      const pad = 64;
+      ctx.fillStyle = "rgba(14,22,30,0.72)";
+      rrect(ctx, pad, pad, W-pad*2, H-pad*2, 48); ctx.fill();
+      ctx.strokeStyle = "rgba("+acc+",0.65)"; ctx.lineWidth = 3;
+      rrect(ctx, pad, pad, W-pad*2, H-pad*2, 48); ctx.stroke();
+      return {cv, ctx, acc, pad};
+    }
+
+    function genStatsCard(){
+      if(!last) return;
+      const W=1080, H=1080, {cv, ctx, acc, pad} = makeGlassBase(W, H);
+      const dObj = (last.days||[]).find(x=>x.d===last.sel) || {rev:0,profit:0,n:0};
+      ctx.fillStyle = "#ffffff"; ctx.font = "900 54px system-ui,sans-serif";
+      ctx.fillText("TOKZY SHOP", pad+56, pad+116);
+      ctx.fillStyle = "rgba(210,230,242,0.68)"; ctx.font = "700 30px system-ui,sans-serif";
+      ctx.fillText("Итоги за " + (last.date || ""), pad+56, pad+166);
+
+      const boxes = [
+        {l:"ЧИСТАЯ ПРИБЫЛЬ", v:"+" + rub(dObj.profit||0), c:"#34d399"},
+        {l:"ВЫРУЧКА ЗА ДЕНЬ", v:rub(dObj.rev||0), c:"#ffffff"},
+        {l:"УСПЕШНЫХ ЗАКАЗОВ", v:String(dObj.n||0) + " шт.", c:"#ffffff"},
+        {l:"ПРИБЫЛЬ ЗА МЕСЯЦ", v:"+" + rub(last.m_profit||0), c:"rgb("+acc+")"}
+      ];
+      boxes.forEach((b, i)=>{
+        const col = i % 2, row = Math.floor(i / 2);
+        const bx = pad + 56 + col * 432, by = pad + 240 + row * 260;
+        ctx.fillStyle = "rgba(255,255,255,0.05)";
+        rrect(ctx, bx, by, 408, 224, 32); ctx.fill();
+        ctx.strokeStyle = "rgba("+acc+",0.32)"; ctx.lineWidth = 2;
+        rrect(ctx, bx, by, 408, 224, 32); ctx.stroke();
+        ctx.fillStyle = "rgba(200,220,235,0.65)"; ctx.font = "700 24px system-ui,sans-serif";
+        ctx.fillText(b.l, bx+32, by+64);
+        ctx.fillStyle = b.c; ctx.font = "900 54px system-ui,sans-serif";
+        ctx.fillText(b.v, bx+32, by+156);
+      });
+
+      ctx.fillStyle = "rgba(200,220,235,0.55)"; ctx.font = "700 28px system-ui,sans-serif";
+      ctx.fillText("Liquid Glass Analytics · Bezsmertny.com", pad+56, H-pad-52);
+      openCardModal(cv.toDataURL("image/png"));
+    }
+    if($("rowShareDay")) $("rowShareDay").onclick = genStatsCard;
+
+    function genReviewCard(r){
+      const W=1080, H=1080, {cv, ctx, acc, pad} = makeGlassBase(W, H);
+      ctx.fillStyle = "#ffffff"; ctx.font = "900 46px system-ui,sans-serif";
+      ctx.fillText("TOKZY SHOP", pad+56, pad+108);
+      ctx.fillStyle = "rgba("+acc+",1)"; ctx.font = "800 28px system-ui,sans-serif";
+      ctx.fillText("ПРОВЕРЕННЫЙ ОТЗЫВ", pad+56, pad+150);
+
+      // Звёзды
+      const v = Math.max(1, Math.min(5, Number(r.v)||5));
+      ctx.fillStyle = "#fde047"; ctx.font = "900 68px system-ui,sans-serif";
+      ctx.fillText("★".repeat(v) + "☆".repeat(5-v), pad+56, pad+260);
+
+      // Текст отзыва
+      ctx.fillStyle = "#ffffff"; ctx.font = "700 44px system-ui,sans-serif";
+      wrapText(ctx, "«" + (r.c || "Отличный продавец, всё быстро!") + "»", pad+56, pad+360, W-pad*2-112, 62, 6);
+
+      // Автор и товар
+      ctx.fillStyle = "rgba(255,255,255,0.06)";
+      rrect(ctx, pad+56, H-pad-230, W-pad*2-112, 140, 28); ctx.fill();
+      ctx.fillStyle = "#ffffff"; ctx.font = "800 34px system-ui,sans-serif";
+      ctx.fillText(r.a || "Покупатель", pad+90, H-pad-166);
+      ctx.fillStyle = "rgba(200,220,235,0.72)"; ctx.font = "600 26px system-ui,sans-serif";
+      ctx.fillText((r.item || "Цифровой товар").slice(0, 48), pad+90, H-pad-120);
+
+      openCardModal(cv.toDataURL("image/png"));
+    }
+
+    if(typeof rRev === "function"){
+      const _origRRev = rRev;
+      rRev = function(){
+        _origRRev();
+        if(!last || !$("rL")) return;
+        const isDay = $("rsDay") && $("rsDay").classList.contains("on");
+        const base = isDay ? (last.reviews||[]) : (last.month_reviews||last.reviews||[]);
+        const isPosF = $("rfPos") && $("rfPos").classList.contains("on");
+        const isNegF = $("rfNeg") && $("rfNeg").classList.contains("on");
+        const list = isPosF ? base.filter(r=>(Number(r.v)||5)>=4) : (isNegF ? base.filter(r=>(Number(r.v)||5)<4) : base);
+        const cards = $("rL").querySelectorAll(".rcard");
+        cards.forEach((el, i)=>{
+          const r = list[i];
+          const rateRow = el.querySelector(".r-rate");
+          if(r && rateRow && !rateRow.querySelector(".rev-sh-btn")){
+            const btn = document.createElement("button");
+            btn.type = "button"; btn.className = "rev-sh-btn"; btn.textContent = "🖼️ Карточка";
+            btn.onclick = ev=>{ ev.stopPropagation(); genReviewCard(r); };
+            rateRow.appendChild(btn);
+          }
+        });
+      };
+    }
+
+    // --- 10. Pull-to-Refresh + свайпы между вкладками ---
+    let ptrY0 = 0, ptrPulling = false, swX0 = 0, swY0 = 0, swActive = false;
+    const ptrEl = $("ptrInd");
+    const tabBtns = [$("tHome"), $("tOrd"), $("tRev"), $("tProf")].filter(Boolean);
+
+    document.addEventListener("touchstart", e=>{
+      if(!e.touches || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      const tgt = e.target;
+      if(tgt && tgt.closest && tgt.closest(".lg-dock,.lg-seg,.lg-utabs,.pro-ofchips,input,canvas,.pro-sheet,.pro-modal")){
+        swActive = false; ptrPulling = false; return;
+      }
+      swX0 = t.clientX; swY0 = t.clientY; swActive = true;
+      if(window.scrollY <= 2){ ptrY0 = t.clientY; ptrPulling = true; }
+    }, {passive:true});
+
+    document.addEventListener("touchmove", e=>{
+      if(!ptrPulling || !e.touches || e.touches.length !== 1) return;
+      const dy = e.touches[0].clientY - ptrY0;
+      if(dy > 14 && window.scrollY <= 2 && ptrEl){
+        const shift = Math.min(72, dy * 0.45);
+        ptrEl.style.transform = "translate(-50%," + (shift - 10) + "px)";
+        ptrEl.innerHTML = dy > 105 ? "<span>↻ Отпусти для обновления</span>" : "<span>↓ Потяни для обновления</span>";
+      }else if(dy < 0){
+        ptrPulling = false;
+        if(ptrEl) ptrEl.style.transform = "translate(-50%,-100%)";
+      }
+    }, {passive:true});
+
+    document.addEventListener("touchend", e=>{
+      const t = e.changedTouches && e.changedTouches[0];
+      if(ptrPulling && t){
+        const dy = t.clientY - ptrY0;
+        if(ptrEl) ptrEl.style.transform = "translate(-50%,-100%)";
+        if(dy > 105 && window.scrollY <= 4 && typeof load === "function"){
+          proHaptic("medium");
+          showToast("Обновляю данные…");
+          load(true, true);
+        }
+      }
+      ptrPulling = false;
+
+      if(swActive && t && tabBtns.length === 4){
+        const dx = t.clientX - swX0, dy = t.clientY - swY0;
+        if(Math.abs(dx) > 72 && Math.abs(dx) > Math.abs(dy) * 1.9){
+          const curIdx = tabBtns.findIndex(b => b.classList.contains("on") || b.classList.contains("active"));
+          if(curIdx >= 0){
+            const nextIdx = dx < 0 ? Math.min(3, curIdx + 1) : Math.max(0, curIdx - 1);
+            if(nextIdx !== curIdx){
+              tabBtns[nextIdx].click();
+              proHaptic("sel");
+            }
+          }
+        }
+      }
+      swActive = false;
+    }, {passive:true});
+
+    if(typeof last !== "undefined" && last){
+      try{ renderProHome(); draw(last.days||[], last.sel, false); }catch(e){}
+    }
+  }catch(e){
+    console.error("PRO Suite error:", e);
+  }
+})();
+/* PRO_SUITE_JS_END */
+
 })();
 
 
