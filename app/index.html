@@ -769,59 +769,56 @@ html,body{
 
 
 
+
+
 /* LIQUID_GLASS_CSS_START */
-/* === Apple Liquid Glass v2: 60FPS + Theme Color (--acc-rgb) + Lens Refraction === */
+/* === Apple Liquid Glass v3: Zero-Lag GPU + iOS 26 Edge Refraction + Theme Color === */
 .hdr{
   background:
     radial-gradient(120% 140% at 50% -40%, rgba(var(--acc-rgb),.18), transparent 65%),
-    linear-gradient(180deg, rgba(10,16,22,.82) 0%, rgba(7,12,18,.68) 100%) !important;
-  backdrop-filter:blur(20px) saturate(165%) !important;
-  -webkit-backdrop-filter:blur(20px) saturate(165%) !important;
+    linear-gradient(180deg, rgba(10,16,22,.86) 0%, rgba(7,12,18,.74) 100%) !important;
+  backdrop-filter:blur(12px) !important;
+  -webkit-backdrop-filter:blur(12px) !important;
   border-bottom:1px solid rgba(var(--acc-rgb),.28) !important;
-  box-shadow:inset 0 -1px 0 rgba(255,255,255,.08), 0 8px 24px rgba(0,0,0,.32) !important;
+  box-shadow:inset 0 -1px 0 rgba(255,255,255,.08), 0 8px 20px rgba(0,0,0,.32) !important;
 }
 .bal-pill, .av-btn, .pill-badge{
   background:linear-gradient(165deg, rgba(255,255,255,.14) 0%, rgba(var(--acc-rgb),.16) 100%) !important;
   border:1px solid rgba(var(--acc-rgb),.38) !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.32), 0 4px 14px rgba(0,0,0,.26) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.32), 0 4px 12px rgba(0,0,0,.24) !important;
 }
-
-/* Карточки: без тяжёлого backdrop-filter на скролле, но со стеклянным объёмом и цветом темы */
 .hero, .kcard, .card, .ch-card, .chart-card, .ocard, .rcard, .pcard, .gcard, .pm-card,
 .rep-card, .rep-kpi, .theme-card, .datebar > button, .datebar > div{
   background:
     radial-gradient(110% 95% at 100% 0%, rgba(var(--acc-rgb),.13), transparent 58%),
-    linear-gradient(160deg, rgba(255,255,255,.08) 0%, rgba(12,20,26,.68) 48%, rgba(7,12,18,.84) 100%) !important;
+    linear-gradient(160deg, rgba(255,255,255,.08) 0%, rgba(12,20,26,.72) 48%, rgba(7,12,18,.86) 100%) !important;
   border:1px solid rgba(var(--acc-rgb),.24) !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 10px 24px rgba(0,0,0,.30) !important;
-  transition:transform .16s ease, border-color .16s ease;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 8px 20px rgba(0,0,0,.28) !important;
+  transition:transform .14s ease, border-color .14s ease;
 }
 .kcard:active, .rep-card:active, .ocard:active, .rcard:active, .datebar > button:active{
   transform:scale(.982);
   border-color:rgba(var(--acc-rgb),.55) !important;
 }
-
-/* Фильтры (2+ / 3+ / 4+ и Все / Позитивные / Негативные) */
 .fchip, .rep-fb{
-  background:linear-gradient(165deg, rgba(255,255,255,.08), rgba(10,16,22,.72)) !important;
+  background:linear-gradient(165deg, rgba(255,255,255,.08), rgba(10,16,22,.76)) !important;
   border:1px solid rgba(var(--acc-rgb),.26) !important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.15) !important;
   border-radius:14px !important;
-  transition:transform .14s ease, border-color .16s ease !important;
+  transition:transform .12s ease, border-color .14s ease !important;
 }
 .fchip:active, .rep-fb:active{transform:scale(.95)}
 .fchip.on, .rep-fb.on{
-  background:
-    radial-gradient(120% 100% at 50% 0%, rgba(255,255,255,.26), rgba(var(--acc-rgb),.28) 60%, rgba(10,18,24,.45) 100%) !important;
-  border-color:rgba(var(--acc-rgb),.75) !important;
+  background:radial-gradient(120% 100% at 50% 0%, rgba(255,255,255,.26), rgba(var(--acc-rgb),.30) 60%, rgba(10,18,24,.45) 100%) !important;
+  border-color:rgba(var(--acc-rgb),.78) !important;
   color:#fff !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.45), 0 4px 16px rgba(var(--acc-rgb),.32) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45), 0 4px 14px rgba(var(--acc-rgb),.32) !important;
 }
 
-/* Нижняя панель (Dock) */
+/* Нижняя панель (Dock) — лёгкий GPU-слой без фризов */
 .lg-dock-wrap{
   padding:8px 12px calc(12px + env(safe-area-inset-bottom,0px)) !important;
-  background:linear-gradient(180deg, rgba(4,8,12,0) 0%, rgba(4,8,12,.68) 65%, rgba(3,6,10,.92) 100%) !important;
+  background:linear-gradient(180deg, rgba(4,8,12,0) 0%, rgba(4,8,12,.70) 65%, rgba(3,6,10,.94) 100%) !important;
   pointer-events:none;
 }
 .lg-dock{
@@ -833,20 +830,18 @@ html,body{
   border-radius:32px !important;
   background:
     radial-gradient(120% 140% at 50% -30%, rgba(var(--acc-rgb),.20), transparent 62%),
-    linear-gradient(165deg, rgba(16,24,30,.70) 0%, rgba(7,12,16,.84) 100%) !important;
-  backdrop-filter:blur(22px) saturate(180%) !important;
-  -webkit-backdrop-filter:blur(22px) saturate(180%) !important;
-  border:1px solid rgba(var(--acc-rgb),.34) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255,255,255,.26),
-    inset 0 -1px 0 rgba(var(--acc-rgb),.20),
-    0 16px 36px rgba(0,0,0,.55) !important;
+    linear-gradient(165deg, rgba(16,24,30,.78) 0%, rgba(7,12,16,.88) 100%) !important;
+  backdrop-filter:blur(12px) !important;
+  -webkit-backdrop-filter:blur(12px) !important;
+  border:1px solid rgba(var(--acc-rgb),.36) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.28), inset 0 -1px 0 rgba(var(--acc-rgb),.22), 0 14px 32px rgba(0,0,0,.55) !important;
   overflow:hidden !important;
   touch-action:none !important;
   user-select:none !important;
   -webkit-user-select:none !important;
   pointer-events:auto !important;
   contain:layout paint;
+  transform:translateZ(0);
 }
 .lg-dock::before, .lg-seg::before, .lg-utabs::before{
   content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:0;
@@ -857,12 +852,19 @@ html,body{
   position:relative !important;z-index:3 !important;background:transparent !important;border:0 !important;box-shadow:none !important;
   display:flex !important;flex-direction:column !important;align-items:center !important;justify-content:center !important;gap:4px !important;
   height:60px !important;padding:6px 2px !important;border-radius:26px !important;
-  color:rgba(220,235,242,.56) !important;-webkit-tap-highlight-color:transparent !important;touch-action:none !important;cursor:pointer;
+  color:#ffffff !important;opacity:.56;
+  -webkit-tap-highlight-color:transparent !important;touch-action:none !important;cursor:pointer;
   will-change:transform,opacity;
+  transform-origin:center center;
 }
 .lg-dock > button svg{
   width:22px !important;height:22px !important;
+  color:#d9eef8;
+  transition:color .18s ease;
   will-change:transform;
+}
+.lg-dock > button.on svg, .lg-dock > button.active svg{
+  color:var(--acc-soft, rgb(var(--acc-rgb))) !important;
 }
 .lg-dock > button, .lg-dock > button span{font-weight:700 !important;letter-spacing:.1px;}
 
@@ -871,67 +873,69 @@ html,body{
   position:relative !important;display:flex !important;align-items:stretch !important;gap:0 !important;padding:4px !important;border-radius:22px !important;
   background:
     radial-gradient(120% 140% at 50% -40%, rgba(var(--acc-rgb),.18), transparent 65%),
-    linear-gradient(165deg, rgba(16,24,30,.66) 0%, rgba(7,12,16,.82) 100%) !important;
-  backdrop-filter:blur(18px) saturate(170%) !important;
-  -webkit-backdrop-filter:blur(18px) saturate(170%) !important;
-  border:1px solid rgba(var(--acc-rgb),.30) !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.22), 0 8px 20px rgba(0,0,0,.30) !important;
+    linear-gradient(165deg, rgba(16,24,30,.74) 0%, rgba(7,12,16,.86) 100%) !important;
+  backdrop-filter:blur(10px) !important;
+  -webkit-backdrop-filter:blur(10px) !important;
+  border:1px solid rgba(var(--acc-rgb),.32) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22), 0 8px 18px rgba(0,0,0,.28) !important;
   overflow:hidden !important;touch-action:none !important;user-select:none !important;-webkit-user-select:none !important;
   contain:layout paint;
+  transform:translateZ(0);
 }
-.lg-utabs{border-bottom:1px solid rgba(var(--acc-rgb),.30) !important;margin-bottom:13px !important;}
+.lg-utabs{border-bottom:1px solid rgba(var(--acc-rgb),.32) !important;margin-bottom:13px !important;}
 .lg-seg > button, .lg-utabs > button{
   position:relative !important;z-index:3 !important;flex:1 1 0% !important;min-width:0 !important;height:36px !important;padding:0 6px !important;margin:0 !important;
   border-radius:18px !important;background:transparent !important;border:0 !important;font-size:12.5px !important;font-weight:800 !important;
   display:flex !important;align-items:center !important;justify-content:center !important;gap:5px !important;white-space:nowrap !important;
-  color:rgba(220,235,242,.62) !important;-webkit-tap-highlight-color:transparent !important;touch-action:none !important;
-  will-change:transform;
+  color:#ffffff !important;opacity:.60;
+  -webkit-tap-highlight-color:transparent !important;touch-action:none !important;
+  will-change:transform,opacity;
+  transform-origin:center center;
 }
 .lg-utabs > button::after{display:none !important;}
-.lg-utabs > button .ucnt{background:rgba(255,255,255,.10) !important;color:#fff !important;border:1px solid rgba(255,255,255,.14);}
+.lg-utabs > button .ucnt{background:rgba(255,255,255,.12) !important;color:#fff !important;border:1px solid rgba(255,255,255,.14);}
 
-/* Жидкая стеклянная линза (чистый GPU, без вложенного backdrop-filter, цвет от --acc-rgb) */
+/* Стеклянная линза (чистый GPU, цвет от --acc-rgb) */
 .lg-lens{
   position:absolute;top:6px;bottom:6px;left:0;border-radius:26px;z-index:2;pointer-events:none;
   will-change:transform;transform-origin:center center;overflow:hidden;
   background:
-    radial-gradient(130% 110% at 50% 0%, rgba(255,255,255,.32) 0%, rgba(var(--acc-rgb),.28) 46%, rgba(var(--acc-rgb),.10) 100%),
+    radial-gradient(130% 110% at 50% 0%, rgba(255,255,255,.34) 0%, rgba(var(--acc-rgb),.30) 46%, rgba(var(--acc-rgb),.10) 100%),
     linear-gradient(180deg, rgba(255,255,255,.18) 0%, rgba(var(--acc-rgb),.12) 55%, rgba(255,255,255,.06) 100%);
-  border:1px solid rgba(var(--acc-rgb),.72);
+  border:1.2px solid rgba(var(--acc-rgb),.78);
   box-shadow:
-    inset 0 1.5px 1px rgba(255,255,255,.68),
-    inset 0 -1.5px 1px rgba(var(--acc-rgb),.55),
-    inset 0 0 14px rgba(var(--acc-rgb),.26),
-    0 6px 18px rgba(var(--acc-rgb),.34);
+    inset 0 1.5px 1px rgba(255,255,255,.72),
+    inset 0 -1.5px 1px rgba(var(--acc-rgb),.58),
+    inset 0 0 14px rgba(var(--acc-rgb),.28),
+    0 6px 18px rgba(var(--acc-rgb),.36);
 }
 .lg-seg .lg-lens, .lg-utabs .lg-lens{top:4px;bottom:4px;border-radius:18px;}
 .lg-lens::before{
   content:"";position:absolute;inset:1px 6px auto 6px;height:44%;border-radius:22px 22px 50% 50%;
-  background:linear-gradient(180deg, rgba(255,255,255,.48) 0%, rgba(255,255,255,.04) 100%);
+  background:linear-gradient(180deg, rgba(255,255,255,.52) 0%, rgba(255,255,255,.04) 100%);
   pointer-events:none;
 }
 .lg-lens::after{
   content:"";position:absolute;inset:0;border-radius:inherit;
-  background:radial-gradient(70% 55% at 50% 100%, rgba(var(--acc-rgb),.42), transparent 74%);
+  background:radial-gradient(70% 55% at 50% 100%, rgba(var(--acc-rgb),.44), transparent 74%);
   pointer-events:none;
 }
-/* Подвижный блик внутри линзы (двигается через transform — 0 лагов) */
 .lg-glint{
-  position:absolute;top:-20%;bottom:-20%;left:50%;width:55%;margin-left:-27.5%;
-  background:radial-gradient(50% 50% at 50% 35%, rgba(255,255,255,.45), transparent 72%);
+  position:absolute;top:-20%;bottom:-20%;left:50%;width:56%;margin-left:-28%;
+  background:radial-gradient(50% 50% at 50% 35%, rgba(255,255,255,.48), transparent 72%);
   pointer-events:none;will-change:transform;
 }
 .lg-lens.is-dragging{
-  border-color:rgba(255,255,255,.85);
+  border-color:rgba(255,255,255,.88);
   box-shadow:
-    inset 0 2px 1.5px rgba(255,255,255,.85),
-    inset 0 -1.5px 1.5px rgba(var(--acc-rgb),.72),
-    inset 0 0 20px rgba(var(--acc-rgb),.36),
-    0 8px 24px rgba(var(--acc-rgb),.46);
+    inset 0 2px 1.5px rgba(255,255,255,.88),
+    inset 0 -1.5px 1.5px rgba(var(--acc-rgb),.75),
+    inset 0 0 22px rgba(var(--acc-rgb),.40),
+    0 8px 24px rgba(var(--acc-rgb),.48);
 }
 .lg-ambient{
-  position:absolute;top:-10px;bottom:-10px;left:0;border-radius:999px;z-index:1;pointer-events:none;will-change:transform;
-  background:radial-gradient(58% 58% at 50% 42%, rgba(var(--acc-rgb),.34), rgba(var(--acc-rgb),.10) 56%, transparent 78%);
+  position:absolute;top:-8px;bottom:-8px;left:0;border-radius:999px;z-index:1;pointer-events:none;will-change:transform;
+  background:radial-gradient(58% 58% at 50% 42%, rgba(var(--acc-rgb),.32), rgba(var(--acc-rgb),.08) 58%, transparent 78%);
 }
 /* LIQUID_GLASS_CSS_END */
 
@@ -2019,6 +2023,9 @@ html,body{
 
 
 
+
+
+
 /* LIQUID_GLASS_JS_START */
 (function(){
   try{
@@ -2053,7 +2060,6 @@ html,body{
       container.insertBefore(lens, container.firstChild);
       container.insertBefore(ambient, container.firstChild);
 
-      var svgs = buttons.map(function(b){ return b.querySelector("svg"); });
       var N = buttons.length;
       var slotW = 0, trackW = 0;
 
@@ -2089,53 +2095,47 @@ html,body{
         }
       }
 
-      // Эффект преломления и увеличения объектов под линзой (как на iOS 26)
+      // Точная физика кромки iOS 26 (только GPU transform + opacity, 0 лагов):
+      // Сильное искажение именно на краях стекла (absN ~ 0.68), в центре (absN -> 0) искажение исчезает!
       function updateRefraction(curX){
         if(slotW <= 0) return;
         var lensCenter = curX + slotW * 0.5;
-        var lensR = slotW * 0.85;
+        var halfLens = slotW * 0.62;
         for(var i = 0; i < N; i++){
           var btn = buttons[i];
           var btnCenter = pad + (i + 0.5) * slotW;
-          var diff = btnCenter - lensCenter; // отрицательное = слева от центра линзы, положительное = справа
-          var norm = diff / lensR;           // -1..1 внутри зоны линзы
+          var diff = btnCenter - lensCenter;
+          var norm = diff / halfLens;      // 0 = центр линзы, +-1 = внешняя кромка
           var absN = Math.abs(norm);
 
-          if(absN < 1){
-            var p = 1 - absN;
-            var eased = p * p * (3 - 2 * p); // 0 на краю, 1 в центре линзы
-            // Физика выпуклой линзы: края слегка раздвигаются и искажаются, центр увеличивается
-            var refractX = Math.sin(norm * Math.PI) * (isDock ? 4.5 : 3.2);
-            var refractSkew = Math.sin(norm * Math.PI) * (isDock ? -5.5 : -3.5);
-            var btnScale = 1 + eased * (isDock ? 0.09 : 0.06);
+          if(absN < 1.35){
+            var sign = norm >= 0 ? 1 : -1;
+            // Колокол кромки: пик ровно на краю стекла (0.68), 0 в центре и 0 снаружи
+            var edge = Math.exp(-Math.pow((absN - 0.68) / 0.28, 2));
+            // Плавный вход внутрь линзы: 1 в центре, 0 снаружи
+            var inside = Math.max(0, 1 - absN * 0.85);
+            inside = inside * inside * (3 - 2 * inside);
 
-            btn.style.transform = "translate3d(" + refractX.toFixed(2) + "px,0,0) scale(" + btnScale.toFixed(3) + ") skewX(" + refractSkew.toFixed(2) + "deg)";
-            btn.style.opacity = (0.58 + eased * 0.42).toFixed(3);
-            btn.style.setProperty("color", eased > 0.45 ? "#ffffff" : "rgba(225,240,248," + (0.62 + eased * 0.38).toFixed(2) + ")", "important");
+            var shiftX = sign * edge * (isDock ? 9.5 : 7.5);
+            var skew = -sign * edge * (isDock ? 18 : 14);
+            var scX = 1 + edge * (isDock ? 0.24 : 0.18) + inside * (isDock ? 0.06 : 0.04);
+            var scY = 1 - edge * (isDock ? 0.16 : 0.12) + inside * (isDock ? 0.06 : 0.04);
 
-            if(isDock && svgs[i]){
-              var iconScale = 1 + eased * 0.16;
-              svgs[i].style.transform = "scale(" + iconScale.toFixed(3) + ")";
-              svgs[i].style.color = eased > 0.35 ? "var(--acc-soft, rgb(var(--acc-rgb)))" : "";
-            }
+            btn.style.transform = "translate3d(" + shiftX.toFixed(1) + "px,0,0) scale(" + scX.toFixed(3) + "," + scY.toFixed(3) + ") skewX(" + skew.toFixed(1) + "deg)";
+            btn.style.opacity = (0.56 + inside * 0.44).toFixed(2);
           }else{
             if(btn.style.transform !== "") btn.style.transform = "";
-            btn.style.opacity = "0.58";
-            btn.style.setProperty("color", "rgba(220,235,242,.58)", "important");
-            if(isDock && svgs[i]){
-              if(svgs[i].style.transform !== "") svgs[i].style.transform = "";
-              if(svgs[i].style.color !== "") svgs[i].style.color = "";
-            }
+            if(btn.style.opacity !== "0.56") btn.style.opacity = "0.56";
           }
         }
       }
 
       function renderFrame(){
         var speed = Math.abs(velX);
-        var stretch = Math.min(0.26, speed * 0.012);
+        var stretch = Math.min(0.28, speed * 0.0125);
         var sx = (dragScale + stretch).toFixed(4);
-        var sy = Math.max(0.82, dragScale - stretch * 0.44).toFixed(4);
-        var sk = Math.max(-7, Math.min(7, -velX * 0.17)).toFixed(2);
+        var sy = Math.max(0.80, dragScale - stretch * 0.45).toFixed(4);
+        var sk = Math.max(-7.5, Math.min(7.5, -velX * 0.18)).toFixed(2);
 
         lens.style.transform = "translate3d(" + posX.toFixed(2) + "px,0,0) scale(" + sx + "," + sy + ") skewX(" + sk + "deg)";
         glint.style.transform = "translate3d(" + glintX.toFixed(1) + "px,0,0)";
@@ -2146,9 +2146,9 @@ html,body{
       function tick(){
         raf = 0;
         if(isDragging){
-          velX += (dragVel - velX) * 0.38;
-          dragScale += (targetScale - dragScale) * 0.30;
-          glintX += (targetGlintX - glintX) * 0.30;
+          velX += (dragVel - velX) * 0.40;
+          dragScale += (targetScale - dragScale) * 0.32;
+          glintX += (targetGlintX - glintX) * 0.32;
           renderFrame();
           raf = requestAnimationFrame(tick);
           return;
@@ -2157,7 +2157,7 @@ html,body{
         velX = (velX + force) * 0.72;
         posX += velX;
         dragScale += (1 - dragScale) * 0.24;
-        glintX += (0 - glintX) * 0.16;
+        glintX += (0 - glintX) * 0.18;
         renderFrame();
 
         if(Math.abs(targetX - posX) > 0.15 || Math.abs(velX) > 0.12 || Math.abs(1 - dragScale) > 0.005){
@@ -2368,7 +2368,7 @@ html,body{
     if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
     else boot();
   }catch(e){
-    console.error("LiquidGlass v2 error:", e);
+    console.error("LiquidGlass v3 error:", e);
   }
 })();
 /* LIQUID_GLASS_JS_END */
