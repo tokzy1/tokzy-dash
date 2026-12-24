@@ -1392,23 +1392,6 @@ html,body{
 
 <script>
 
-/* DBG_ERR_START */
-(function(){
-  function showErr(msg){
-    var el = document.querySelector(".load-t") || document.body;
-    var box = document.getElementById("dbgErrBox");
-    if(!box){
-      box = document.createElement("div");
-      box.id = "dbgErrBox";
-      box.style.cssText = "position:fixed;left:12px;right:12px;top:76px;z-index:99999;background:rgba(120,10,20,.92);color:#fff;padding:10px 12px;border-radius:12px;font:12px/1.35 monospace;word-break:break-word;border:1px solid #ff6b6b";
-      document.body.appendChild(box);
-    }
-    box.textContent = "ERR: " + msg;
-  }
-  window.addEventListener("error", function(e){ showErr((e.message||e) + " (line " + (e.lineno||"?") + ")"); });
-  window.addEventListener("unhandledrejection", function(e){ showErr("Promise: " + (e.reason && e.reason.message || e.reason || "err")); });
-})();
-/* DBG_ERR_END */
 
 
 (function(){
@@ -1933,16 +1916,6 @@ html,body{
         b.innerHTML=fltBar+summary+'<div class="lst">'+cards+'</div>';
       }
       b.querySelectorAll(".rep-fb").forEach(btn=>{btn.onclick=()=>{window._repMin=Number(btn.dataset.min)||2;rOrd();};});
-      return;
-    }
-      const totSum=repArr.reduce((s,x)=>s+(Number(x.sum)||0),0);
-      const totOrd=repArr.reduce((s,x)=>s+(Number(x.n)||0),0);
-      const summary='<div class="rep-sum"><div class="rep-kpi"><div class="rep-kl">Постоянных (2+)</div><div class="rep-kv num">'+repArr.length+' чел. · '+totOrd+' шт.</div></div><div class="rep-kpi"><div class="rep-kl">Сумма от них</div><div class="rep-kv num">'+rub(totSum)+'</div></div></div>';
-      const cards=repArr.map(u=>{
-        const rows=(u.items||[]).map(it=>'<div class="rep-it"><span class="rep-it-t">'+esc(it.title)+'</span><span class="rep-it-r num">'+it.n+' шт · '+rub(it.sum)+'</span></div>').join("");
-        return '<div class="rep-card"><div class="rep-head"><div class="r-av"><div class="av" style="background:'+hashGrad(u.name)+';color:#fff">'+esc(initials(u.name))+'</div></div><div class="rep-mid"><div class="rep-name">'+esc(u.name)+'</div><div class="rep-sub num">'+u.n+' зак. · последний '+esc(u.last_dt||"—")+'</div></div><div class="rep-right"><div class="rep-total num">'+rub(u.sum)+'</div>'+(u.profit>0?'<div class="rep-prof num">+'+rub(u.profit)+'</div>':"")+'</div></div><div class="rep-items">'+rows+'</div></div>';
-      }).join("");
-      b.innerHTML=summary+'<div class="lst">'+cards+'</div>';
       return;
     }
     const arr=ordScope==="month"?mArr:dArr;
