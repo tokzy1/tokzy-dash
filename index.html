@@ -1582,301 +1582,289 @@ body.ios-light .x4-seg button.on{background:#FFF;color:#000;box-shadow:0 2px 6px
 /* Order Quick Dupe Box */
 .x4-dupe-box{border-radius:14px;padding:9px 11px;background:rgba(255,159,10,.1);border:0.5px solid rgba(255,159,10,.3);margin-bottom:9px;font-size:11.5px}
 /* X4_CSS_END */
-/* X5_CSS_START */
+
+
+
+/* X6_CSS_START */
 :root{
-  --lg-ang: 132deg;
-  --lg-lx: 28%;
-  --lg-ly: 16%;
-  --lg-tx: 0px;
-  --lg-ty: 0px;
-  --lg-blur: 18px;
-  --lg-sat: 235%;
-  --lg-bri: 1.09;
-  --lg-con: 1.06;
-  --lg-fill: linear-gradient(var(--lg-ang), rgba(255,255,255,.15) 0%, rgba(255,255,255,.045) 42%, rgba(255,255,255,.02) 68%, rgba(255,255,255,.10) 100%);
-  --lg-fill-strong: linear-gradient(var(--lg-ang), rgba(255,255,255,.19) 0%, rgba(255,255,255,.065) 45%, rgba(255,255,255,.035) 72%, rgba(255,255,255,.13) 100%);
-  --lg-fill-sheet: linear-gradient(160deg, rgba(28,30,38,.62) 0%, rgba(16,18,24,.72) 55%, rgba(24,27,36,.66) 100%);
-  --lg-rim: rgba(255,255,255,.34);
-  --lg-rim-hi: rgba(255,255,255,.68);
-  --lg-rim-lo: rgba(255,255,255,.12);
-  --lg-chroma-a: rgba(90,200,250,.22);
-  --lg-chroma-b: rgba(191,90,242,.18);
-  --lg-sh: 0 12px 34px rgba(0,0,0,.28), 0 2px 8px rgba(0,0,0,.16);
+  --x6-ang: 135deg;
+  --x6-lx: 24%;
+  --x6-ly: 14%;
+  --x6-px: 0px;
+  --x6-py: 0px;
 }
 
-body.ios-light{
-  --lg-bri: 1.05;
-  --lg-con: 1.04;
-  --lg-sat: 220%;
-  --lg-fill: linear-gradient(var(--lg-ang), rgba(255,255,255,.66) 0%, rgba(255,255,255,.36) 46%, rgba(255,255,255,.26) 72%, rgba(255,255,255,.56) 100%);
-  --lg-fill-strong: linear-gradient(var(--lg-ang), rgba(255,255,255,.78) 0%, rgba(255,255,255,.46) 48%, rgba(255,255,255,.34) 75%, rgba(255,255,255,.68) 100%);
-  --lg-fill-sheet: linear-gradient(165deg, rgba(255,255,255,.78) 0%, rgba(242,242,247,.72) 60%, rgba(255,255,255,.82) 100%);
-  --lg-rim: rgba(255,255,255,.88);
-  --lg-rim-hi: rgba(255,255,255,1);
-  --lg-rim-lo: rgba(60,60,67,.14);
-  --lg-chroma-a: rgba(10,132,255,.16);
-  --lg-chroma-b: rgba(255,55,95,.12);
-  --lg-sh: 0 10px 28px rgba(0,0,0,.09), 0 2px 6px rgba(0,0,0,.05);
+/* Layer 0: Luminous Vibrancy Backdrop + Light Grid (makes glass unmistakably visible) */
+.x6-stage{
+  position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+  background:#05070d;
+}
+body.ios-light .x6-stage{background:#e9eef7}
+.x6-blob{
+  position:absolute;border-radius:50%;filter:blur(52px);will-change:transform;
+  transform:translate3d(calc(var(--x6-px) * -1.8), calc(var(--x6-py) * -1.8), 0);
+  transition:transform .12s linear;
+}
+.x6-blob.b1{
+  width:86vw;height:86vw;max-width:460px;max-height:460px;top:-14%;left:-18%;
+  background:radial-gradient(circle, color-mix(in srgb, var(--acc,#10b981) 82%, #38bdf8 25%) 0%, transparent 68%);
+  opacity:.72;
+}
+.x6-blob.b2{
+  width:82vw;height:82vw;max-width:440px;max-height:440px;bottom:6%;right:-20%;
+  background:radial-gradient(circle, color-mix(in srgb, var(--acc,#10b981) 45%, #a855f7 65%) 0%, transparent 68%);
+  opacity:.64;
+}
+.x6-blob.b3{
+  width:68vw;height:68vw;max-width:360px;max-height:360px;top:38%;left:18%;
+  background:radial-gradient(circle, rgba(56,189,248,.58) 0%, rgba(251,146,60,.28) 45%, transparent 72%);
+  opacity:.52;
+}
+body.ios-light .x6-blob{opacity:.48}
+.x6-grid{
+  position:absolute;inset:-40px;
+  background-image:
+    linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
+  background-size:28px 28px;
+  transform:translate3d(calc(var(--x6-px) * -.7), calc(var(--x6-py) * -.7), 0);
+  mask-image:radial-gradient(ellipse 90% 80% at 50% 45%, #000 35%, transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 90% 80% at 50% 45%, #000 35%, transparent 100%);
+}
+body.ios-light .x6-grid{
+  background-image:
+    linear-gradient(rgba(15,23,42,.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15,23,42,.06) 1px, transparent 1px);
 }
 
-/* Vibrant luminous backdrop so Vibrance + Refraction visibly glow through the glass */
-body.x5-lg-on .x-aurora{
-  opacity: .92 !important;
-  filter: saturate(155%) contrast(1.06);
-  transform: translate3d(calc(var(--lg-tx) * -1.4), calc(var(--lg-ty) * -1.4), 0) scale(1.04);
-  transition: transform .12s linear;
-}
-body.x5-lg-on.ios-light .x-aurora{ opacity: .62 !important; mix-blend-mode: normal; }
-body.x5-lg-on.ios-oled .x-aurora{ opacity: .52 !important; }
+html body.x6-lg{background:transparent !important}
+html body.x6-lg .x-aurora{opacity:0 !important}
 
-/* Layer 1 + 3 + 4: Crystal Gaussian Blur + Vibrance + Optical Edge Refraction on EVERY surface */
-body.x5-lg-on :is(
+/* Core Liquid Glass: Crystal Low-Blur + Real SVG Lens Refraction + Vibrancy + Specular Rim */
+html body.x6-lg :is(
   .card, .pro-card, .glist, .x4-card, .x2-vip, .x2-rep, .rad-card
 ){
-  position: relative;
-  overflow: hidden;
-  background: var(--lg-fill) !important;
-  backdrop-filter: blur(var(--lg-blur)) saturate(var(--lg-sat)) brightness(var(--lg-bri)) contrast(var(--lg-con)) !important;
-  -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(var(--lg-sat)) brightness(var(--lg-bri)) contrast(var(--lg-con)) !important;
-  border: 0.75px solid var(--lg-rim) !important;
+  position:relative !important;
+  overflow:hidden !important;
+  background:linear-gradient(var(--x6-ang),
+    rgba(255,255,255,.16) 0%,
+    rgba(255,255,255,.04) 44%,
+    rgba(255,255,255,.02) 66%,
+    rgba(255,255,255,.13) 100%) !important;
+  backdrop-filter:url(#x6LgLens) blur(7px) saturate(260%) brightness(1.12) contrast(1.06) !important;
+  -webkit-backdrop-filter:blur(7px) saturate(260%) brightness(1.12) contrast(1.06) !important;
+  border:1px solid rgba(255,255,255,.34) !important;
   box-shadow:
-    inset 0 1.25px 0 var(--lg-rim-hi),
-    inset 0 -1px 0 var(--lg-rim-lo),
-    inset 1px 0 0 var(--lg-chroma-a),
-    inset -1px 0 0 var(--lg-chroma-b),
-    inset 0 0 18px rgba(255,255,255,.06),
-    var(--lg-sh) !important;
+    inset 0 1.5px 0 rgba(255,255,255,.82),
+    inset 0 -1.5px 0 rgba(255,255,255,.22),
+    inset 1.5px 0 0 rgba(90,200,250,.38),
+    inset -1.5px 0 0 rgba(191,90,242,.32),
+    inset 0 0 24px color-mix(in srgb, var(--acc,#10b981) 14%, rgba(255,255,255,.06)),
+    0 14px 36px rgba(0,0,0,.32) !important;
 }
 
-body.x5-lg-on .card.hero{
-  background: linear-gradient(var(--lg-ang), color-mix(in srgb, var(--acc, #0A84FF) 20%, rgba(255,255,255,.16)) 0%, rgba(255,255,255,.05) 48%, rgba(255,255,255,.03) 72%, color-mix(in srgb, var(--acc, #0A84FF) 14%, rgba(255,255,255,.12)) 100%) !important;
-}
-body.x5-lg-on.ios-light .card.hero{
-  background: linear-gradient(var(--lg-ang), rgba(255,255,255,.78) 0%, color-mix(in srgb, var(--acc, #0A84FF) 14%, rgba(255,255,255,.46)) 52%, rgba(255,255,255,.68) 100%) !important;
-}
-
-/* Layer 2 + 5: Moving Specular Rim & Light Mesh (shifts with phone tilt / touch) */
-body.x5-lg-on :is(.card, .pro-card, .glist, .x4-card, .x2-vip, .x2-rep, .x4-dock-btn, .bnav)::before{
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 1.15px;
-  pointer-events: none;
-  z-index: 2;
-  background: conic-gradient(
-    from var(--lg-ang) at var(--lg-lx) var(--lg-ly),
-    rgba(255,255,255,.78) 0deg,
-    rgba(255,255,255,.12) 65deg,
-    rgba(90,200,250,.38) 135deg,
-    rgba(255,255,255,.08) 195deg,
-    rgba(255,255,255,.62) 255deg,
-    rgba(191,90,242,.30) 310deg,
-    rgba(255,255,255,.78) 360deg
-  );
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  opacity: .85;
+html body.x6-lg.ios-light :is(
+  .card, .pro-card, .glist, .x4-card, .x2-vip, .x2-rep, .rad-card
+){
+  background:linear-gradient(var(--x6-ang),
+    rgba(255,255,255,.62) 0%,
+    rgba(255,255,255,.26) 46%,
+    rgba(255,255,255,.18) 68%,
+    rgba(255,255,255,.54) 100%) !important;
+  border:1px solid rgba(255,255,255,.88) !important;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255,255,255,1),
+    inset 0 -1.5px 0 rgba(255,255,255,.55),
+    inset 1.5px 0 0 rgba(10,132,255,.24),
+    inset -1.5px 0 0 rgba(255,55,95,.18),
+    0 10px 28px rgba(15,23,42,.10) !important;
 }
 
-/* Specular light sheen + micro noise mesh across glass body */
-body.x5-lg-on :is(.card, .pro-card, .glist, .x4-card, .x2-vip, .x2-rep)::after{
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  z-index: 1;
-  opacity: 1 !important;
+/* Specular moving glare ring (Layer 2: Light Mesh) */
+html body.x6-lg :is(
+  .card, .pro-card, .glist, .x4-card, .x2-vip, .x2-rep, .bnav, .x4-dock-btn
+)::before{
+  content:"" !important;
+  position:absolute !important;
+  inset:0 !important;
+  border-radius:inherit !important;
+  padding:1.3px !important;
+  pointer-events:none !important;
+  z-index:2 !important;
+  background:conic-gradient(
+    from var(--x6-ang) at var(--x6-lx) var(--x6-ly),
+    rgba(255,255,255,.95) 0deg,
+    rgba(255,255,255,.10) 58deg,
+    rgba(90,200,250,.55) 130deg,
+    rgba(255,255,255,.06) 190deg,
+    rgba(255,255,255,.85) 255deg,
+    rgba(191,90,242,.45) 315deg,
+    rgba(255,255,255,.95) 360deg
+  ) !important;
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
+  -webkit-mask-composite:xor !important;
+  mask-composite:exclude !important;
+  opacity:.92 !important;
+}
+
+/* Inner glass specular sheen */
+html body.x6-lg :is(.card, .pro-card, .glist, .x4-card, .x2-vip, .x2-rep)::after{
+  content:"" !important;
+  position:absolute !important;
+  inset:0 !important;
+  border-radius:inherit !important;
+  pointer-events:none !important;
+  z-index:1 !important;
+  opacity:1 !important;
   background:
-    radial-gradient(240px circle at var(--lg-lx) var(--lg-ly), rgba(255,255,255,.20), rgba(255,255,255,.03) 44%, transparent 72%),
-    linear-gradient(var(--lg-ang), rgba(255,255,255,.09) 0%, transparent 34%, transparent 68%, rgba(255,255,255,.06) 100%) !important;
-  mix-blend-mode: overlay;
-}
-body.x5-lg-on .card.x-lit::after,
-body.x5-lg-on .pro-card.x-lit::after{
-  background:
-    radial-gradient(220px circle at var(--gx, var(--lg-lx)) var(--gy, var(--lg-ly)), rgba(255,255,255,.36), rgba(255,255,255,.06) 46%, transparent 72%),
-    linear-gradient(var(--lg-ang), rgba(255,255,255,.11) 0%, transparent 38%, rgba(255,255,255,.07) 100%) !important;
+    radial-gradient(210px circle at var(--x6-lx) var(--x6-ly), rgba(255,255,255,.28), rgba(255,255,255,.04) 45%, transparent 72%),
+    linear-gradient(180deg, rgba(255,255,255,.14) 0%, transparent 26%, transparent 78%, rgba(255,255,255,.09) 100%) !important;
 }
 
-/* Sub-cards, tiles, orders, reviews, rows */
-body.x5-lg-on :is(
+/* Smaller glass elements: KPI tiles, orders, reviews, rows, dock buttons */
+html body.x6-lg :is(
   .kcard, .x-pchip, .x2-stat, .x2-vc, .x-ach, .pro-gbox, .pro-strip-box,
   .x4-tile, .x4-dock-btn, .x4-row, .ord, .rev, .x4-grp, .bez-strip
 ){
-  position: relative;
-  background: var(--lg-fill-strong) !important;
-  backdrop-filter: blur(14px) saturate(215%) brightness(var(--lg-bri)) !important;
-  -webkit-backdrop-filter: blur(14px) saturate(215%) brightness(var(--lg-bri)) !important;
-  border: 0.65px solid var(--lg-rim) !important;
+  background:linear-gradient(var(--x6-ang), rgba(255,255,255,.17), rgba(255,255,255,.04) 55%, rgba(255,255,255,.12)) !important;
+  backdrop-filter:url(#x6LgLensSm) blur(6px) saturate(240%) brightness(1.10) !important;
+  -webkit-backdrop-filter:blur(6px) saturate(240%) brightness(1.10) !important;
+  border:0.85px solid rgba(255,255,255,.32) !important;
   box-shadow:
-    inset 0 1px 0 var(--lg-rim-hi),
-    inset 0 -0.75px 0 var(--lg-rim-lo),
-    inset 0.75px 0 0 var(--lg-chroma-a),
-    0 5px 16px rgba(0,0,0,.14) !important;
+    inset 0 1.2px 0 rgba(255,255,255,.78),
+    inset 0 -1px 0 rgba(255,255,255,.18),
+    inset 1px 0 0 rgba(90,200,250,.28),
+    0 6px 18px rgba(0,0,0,.20) !important;
+}
+html body.x6-lg.ios-light :is(
+  .kcard, .x-pchip, .x2-stat, .x2-vc, .x-ach, .pro-gbox, .pro-strip-box,
+  .x4-tile, .x4-dock-btn, .x4-row, .ord, .rev, .x4-grp, .bez-strip
+){
+  background:linear-gradient(var(--x6-ang), rgba(255,255,255,.68), rgba(255,255,255,.32) 55%, rgba(255,255,255,.58)) !important;
+  border:0.85px solid rgba(255,255,255,.9) !important;
 }
 
-/* Header, Floating Bottom Dock, Dynamic Island */
-body.x5-lg-on .hdr{
-  background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.04)) !important;
-  backdrop-filter: blur(22px) saturate(240%) brightness(1.06) !important;
-  -webkit-backdrop-filter: blur(22px) saturate(240%) brightness(1.06) !important;
-  border-bottom: 0.75px solid var(--lg-rim) !important;
-  box-shadow: inset 0 -0.75px 0 rgba(255,255,255,.14), 0 8px 24px rgba(0,0,0,.18) !important;
+/* Header, Floating Bottom Navigation Dock, Liquid Pill */
+html body.x6-lg .hdr{
+  background:linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,.04)) !important;
+  backdrop-filter:url(#x6LgLensSm) blur(10px) saturate(250%) brightness(1.08) !important;
+  -webkit-backdrop-filter:blur(10px) saturate(250%) brightness(1.08) !important;
+  border-bottom:1px solid rgba(255,255,255,.34) !important;
+  box-shadow:inset 0 -1px 0 rgba(255,255,255,.26), 0 8px 24px rgba(0,0,0,.22) !important;
 }
-body.x5-lg-on.ios-light .hdr{
-  background: linear-gradient(180deg, rgba(255,255,255,.72), rgba(255,255,255,.46)) !important;
+html body.x6-lg .bnav{
+  position:relative !important;
+  overflow:hidden !important;
+  background:linear-gradient(var(--x6-ang), rgba(255,255,255,.20), rgba(255,255,255,.05) 50%, rgba(255,255,255,.16)) !important;
+  backdrop-filter:url(#x6LgLens) blur(8px) saturate(280%) brightness(1.14) contrast(1.08) !important;
+  -webkit-backdrop-filter:blur(8px) saturate(280%) brightness(1.14) contrast(1.08) !important;
+  border:1px solid rgba(255,255,255,.46) !important;
+  box-shadow:
+    inset 0 1.8px 0 rgba(255,255,255,.92),
+    inset 0 -1.5px 0 rgba(255,255,255,.26),
+    inset 1.5px 0 0 rgba(90,200,250,.45),
+    inset -1.5px 0 0 rgba(191,90,242,.38),
+    0 18px 44px rgba(0,0,0,.42) !important;
+}
+html body.x6-lg .bnav-ind,
+html body.x6-lg .lg-pill{
+  background:linear-gradient(var(--x6-ang), rgba(255,255,255,.40), rgba(255,255,255,.14) 55%, rgba(255,255,255,.32)) !important;
+  border:1px solid rgba(255,255,255,.78) !important;
+  box-shadow:
+    inset 0 1.5px 1px rgba(255,255,255,.98),
+    inset 0 -1.5px 2px rgba(0,0,0,.16),
+    0 4px 16px color-mix(in srgb, var(--acc,#10b981) 38%, rgba(0,0,0,.24)) !important;
+  backdrop-filter:url(#x6LgLensSm) blur(4px) saturate(260%) brightness(1.18) !important;
+  -webkit-backdrop-filter:blur(4px) saturate(260%) brightness(1.18) !important;
 }
 
-body.x5-lg-on .bnav{
-  position: relative;
-  overflow: hidden;
-  background: var(--lg-fill-strong) !important;
-  backdrop-filter: blur(24px) saturate(250%) brightness(1.10) contrast(1.06) !important;
-  -webkit-backdrop-filter: blur(24px) saturate(250%) brightness(1.10) contrast(1.06) !important;
-  border: 0.85px solid var(--lg-rim) !important;
+/* Pills, Buttons, Chips, Segments, Inputs */
+html body.x6-lg :is(
+  .icon-chip, .bal-pill, .chip-btn, .fchip, .pro-pill, .x4-pill, .x4-chip,
+  .pill-badge, .x4-btn-g, .x4-act-b, .x-pre-btn, .x-chip, .seg, .utabs, .x4-seg,
+  .x4-inp, .x-inp, .x4-ta, #ordSearch, .din
+){
+  background:linear-gradient(var(--x6-ang), rgba(255,255,255,.18), rgba(255,255,255,.05) 55%, rgba(255,255,255,.14)) !important;
+  backdrop-filter:url(#x6LgLensSm) blur(6px) saturate(240%) brightness(1.10) !important;
+  -webkit-backdrop-filter:blur(6px) saturate(240%) brightness(1.10) !important;
+  border:0.9px solid rgba(255,255,255,.38) !important;
   box-shadow:
-    inset 0 1.5px 0 var(--lg-rim-hi),
-    inset 0 -1px 0 var(--lg-rim-lo),
-    inset 1px 0 0 var(--lg-chroma-a),
-    inset -1px 0 0 var(--lg-chroma-b),
-    0 16px 40px rgba(0,0,0,.38) !important;
+    inset 0 1.2px 0 rgba(255,255,255,.82),
+    inset 0 -1px 0 rgba(255,255,255,.18),
+    0 4px 14px rgba(0,0,0,.18) !important;
 }
-body.x5-lg-on .bnav-ind,
-body.x5-lg-on .lg-pill{
-  background: linear-gradient(var(--lg-ang), rgba(255,255,255,.32), rgba(255,255,255,.12) 55%, rgba(255,255,255,.24)) !important;
-  border: 0.75px solid rgba(255,255,255,.55) !important;
+
+/* Active Vibrancy Glass Pills */
+html body.x6-lg :is(.fchip.on, .x4-chip.on, .x4-pill.acc, .x-chip.on, .act-btn, .x4-btn-p, .x4-act-b.pri){
+  background:linear-gradient(var(--x6-ang),
+    color-mix(in srgb, var(--acc,#10b981) 82%, #fff 24%) 0%,
+    color-mix(in srgb, var(--acc,#10b981) 62%, transparent) 55%,
+    color-mix(in srgb, var(--acc,#10b981) 86%, #fff 12%) 100%) !important;
+  border:1px solid rgba(255,255,255,.72) !important;
   box-shadow:
     inset 0 1.5px 1px rgba(255,255,255,.85),
-    inset 0 -1px 2px rgba(0,0,0,.18),
-    0 4px 14px color-mix(in srgb, var(--acc, #0A84FF) 32%, rgba(0,0,0,.22)) !important;
-  backdrop-filter: blur(10px) saturate(240%) brightness(1.15) !important;
-  -webkit-backdrop-filter: blur(10px) saturate(240%) brightness(1.15) !important;
+    inset 0 -1.5px 2px rgba(0,0,0,.18),
+    0 8px 24px color-mix(in srgb, var(--acc,#10b981) 52%, transparent) !important;
+  color:#FFF !important;
 }
 
-/* Liquid Glass Pills, Chips, Buttons, Inputs, Segments */
-body.x5-lg-on :is(
-  .icon-chip, .bal-pill, .chip-btn, .fchip, .pro-pill, .x4-pill, .x4-chip,
-  .pill-badge, .x4-btn-g, .x4-act-b, .x-pre-btn, .x-chip, .seg, .utabs, .x4-seg
-){
-  background: var(--lg-fill-strong) !important;
-  backdrop-filter: blur(14px) saturate(230%) brightness(1.08) !important;
-  -webkit-backdrop-filter: blur(14px) saturate(230%) brightness(1.08) !important;
-  border: 0.7px solid var(--lg-rim) !important;
+/* Bottom Sheets & Modals */
+html body.x6-lg :is(.pro-sheet, .pro-modal, .x4-sheet){
+  background:linear-gradient(165deg, rgba(24,28,38,.56) 0%, rgba(12,14,22,.64) 60%, rgba(26,30,42,.58) 100%) !important;
+  backdrop-filter:url(#x6LgLens) blur(16px) saturate(260%) brightness(1.08) !important;
+  -webkit-backdrop-filter:blur(16px) saturate(260%) brightness(1.08) !important;
+  border-top:1.25px solid rgba(255,255,255,.68) !important;
   box-shadow:
-    inset 0 1px 0 var(--lg-rim-hi),
-    inset 0 -0.75px 0 var(--lg-rim-lo),
-    0 4px 12px rgba(0,0,0,.14) !important;
-  transition: transform .18s cubic-bezier(.22,1.35,.36,1), box-shadow .18s ease, background .2s ease !important;
+    inset 0 1.5px 0 rgba(255,255,255,.85),
+    inset 1.5px 0 0 rgba(90,200,250,.35),
+    inset -1.5px 0 0 rgba(191,90,242,.30),
+    0 -22px 60px rgba(0,0,0,.52) !important;
 }
-body.x5-lg-on :is(
-  .icon-chip, .bal-pill, .chip-btn, .fchip, .pro-pill, .x4-pill, .x4-chip,
-  .x4-btn-g, .x4-act-b, .x4-dock-btn, .act-btn, .x4-btn-p
-):active{
-  transform: scale(.93) !important;
-  box-shadow:
-    inset 0 1.5px 2px rgba(255,255,255,.85),
-    0 0 18px color-mix(in srgb, var(--acc, #0A84FF) 45%, rgba(255,255,255,.25)) !important;
+html body.x6-lg.ios-light :is(.pro-sheet, .pro-modal, .x4-sheet){
+  background:linear-gradient(165deg, rgba(255,255,255,.74) 0%, rgba(240,244,252,.66) 60%, rgba(255,255,255,.78) 100%) !important;
 }
 
-/* Active vibrant glass pills & primary buttons */
-body.x5-lg-on :is(.fchip.on, .x4-chip.on, .x4-pill.acc, .x-chip.on, .act-btn, .x4-btn-p, .x4-act-b.pri){
-  background: linear-gradient(var(--lg-ang),
-    color-mix(in srgb, var(--acc, #0A84FF) 88%, #fff 18%) 0%,
-    color-mix(in srgb, var(--acc, #0A84FF) 74%, transparent) 55%,
-    color-mix(in srgb, var(--acc, #0A84FF) 92%, #000 8%) 100%) !important;
-  border: 0.8px solid rgba(255,255,255,.52) !important;
+/* Dynamic Island Liquid Glass */
+html body.x6-lg .x4-island{
+  background:linear-gradient(var(--x6-ang), rgba(14,18,28,.72), rgba(0,0,0,.82) 55%, rgba(28,34,48,.76)) !important;
+  backdrop-filter:url(#x6LgLensSm) blur(10px) saturate(260%) !important;
+  -webkit-backdrop-filter:blur(10px) saturate(260%) !important;
+  border:1px solid rgba(255,255,255,.45) !important;
   box-shadow:
-    inset 0 1.5px 1px rgba(255,255,255,.68),
-    inset 0 -1px 2px rgba(0,0,0,.22),
-    0 8px 22px color-mix(in srgb, var(--acc, #0A84FF) 42%, transparent) !important;
-  color: #FFF !important;
-}
-
-body.x5-lg-on :is(.x4-inp, .x-inp, .x4-ta, #ordSearch, .din){
-  background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.04)) !important;
-  backdrop-filter: blur(12px) saturate(200%) !important;
-  -webkit-backdrop-filter: blur(12px) saturate(200%) !important;
-  border: 0.7px solid var(--lg-rim) !important;
-  box-shadow: inset 0 1px 1px rgba(255,255,255,.26), inset 0 -1px 0 rgba(0,0,0,.15) !important;
-}
-body.x5-lg-on.ios-light :is(.x4-inp, .x-inp, .x4-ta, #ordSearch, .din){
-  background: linear-gradient(180deg, rgba(255,255,255,.72), rgba(255,255,255,.46)) !important;
-}
-
-/* Liquid Glass Bottom Sheets & Modals */
-body.x5-lg-on :is(.pro-sheet, .pro-modal, .x4-sheet){
-  background: var(--lg-fill-sheet) !important;
-  backdrop-filter: blur(30px) saturate(250%) brightness(1.06) !important;
-  -webkit-backdrop-filter: blur(30px) saturate(250%) brightness(1.06) !important;
-  border-top: 1px solid var(--lg-rim-hi) !important;
-  box-shadow:
-    inset 0 1.5px 0 var(--lg-rim-hi),
-    inset 1px 0 0 var(--lg-chroma-a),
-    inset -1px 0 0 var(--lg-chroma-b),
-    0 -22px 60px rgba(0,0,0,.48) !important;
-}
-
-/* Liquid Glass Dynamic Island */
-body.x5-lg-on .x4-island{
-  background: linear-gradient(var(--lg-ang), rgba(14,16,22,.82), rgba(0,0,0,.90) 60%, rgba(28,32,44,.84)) !important;
-  backdrop-filter: blur(22px) saturate(240%) !important;
-  -webkit-backdrop-filter: blur(22px) saturate(240%) !important;
-  border: 0.85px solid rgba(255,255,255,.32) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255,255,255,.55),
-    inset 0 -1px 0 rgba(255,255,255,.10),
+    inset 0 1.2px 0 rgba(255,255,255,.75),
+    inset 0 -1px 0 rgba(255,255,255,.16),
     0 12px 32px rgba(0,0,0,.55) !important;
 }
-
-/* iOS 26 Liquid Glass Switch thumb stretch on tap */
-body.x5-lg-on .sw:active::after{
-  width: 33px !important;
-}
-body.x5-lg-on .sw.on:active::after{
-  transform: translateX(14px) !important;
-}
-
-/* Interactive Glass Lens Droplet on press */
-#x5LensDrop{
-  position: fixed;
-  width: 78px;
-  height: 78px;
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 260;
-  opacity: 0;
-  transform: translate3d(-50%, -50%, 0) scale(.55);
-  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.52), rgba(255,255,255,.10) 48%, rgba(90,200,250,.18) 76%, transparent 100%);
-  border: 1px solid rgba(255,255,255,.65);
-  backdrop-filter: blur(4px) saturate(260%) brightness(1.18) contrast(1.12);
-  -webkit-backdrop-filter: blur(4px) saturate(260%) brightness(1.18) contrast(1.12);
-  box-shadow: inset 0 2px 4px rgba(255,255,255,.85), inset 0 -2px 6px rgba(191,90,242,.26), 0 8px 24px rgba(0,0,0,.22);
-  transition: opacity .26s ease, transform .32s cubic-bezier(.22,1.25,.36,1);
-}
-#x5LensDrop.show{
-  opacity: 1;
-  transform: translate3d(-50%, -50%, 0) scale(1.12);
-}
-/* X5_CSS_END */
-
+/* X6_CSS_END */
 
 </style>
 </head>
 <body>
-<!-- X5_SVG_START -->
-<svg width="0" height="0" style="position:fixed;pointer-events:none;opacity:0" aria-hidden="true">
+<!-- X6_SVG_START -->
+<svg width="0" height="0" style="position:fixed;left:-9999px;top:-9999px;pointer-events:none" aria-hidden="true">
   <defs>
-    <filter id="x5LgDistort" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
-      <feTurbulence type="fractalNoise" baseFrequency="0.014 0.014" numOctaves="2" seed="7" result="noise"/>
-      <feGaussianBlur in="noise" stdDeviation="1.6" result="softNoise"/>
-      <feDisplacementMap in="SourceGraphic" in2="softNoise" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="x6LgLens" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.012" numOctaves="2" seed="3" result="turb"/>
+      <feGaussianBlur in="turb" stdDeviation="2.2" result="softMap"/>
+      <feDisplacementMap in="SourceGraphic" in2="softMap" scale="11" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="x6LgLensSm" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018 0.018" numOctaves="2" seed="9" result="turb"/>
+      <feGaussianBlur in="turb" stdDeviation="1.6" result="softMap"/>
+      <feDisplacementMap in="SourceGraphic" in2="softMap" scale="8" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
 </svg>
-<!-- X5_SVG_END -->
+<!-- X6_SVG_END -->
+<!-- X6_BG_START -->
+<div class="x6-stage" aria-hidden="true">
+  <div class="x6-blob b1"></div>
+  <div class="x6-blob b2"></div>
+  <div class="x6-blob b3"></div>
+  <div class="x6-grid"></div>
+</div>
+<!-- X6_BG_END -->
+
 <!-- X_BG_START -->
 <div class="x-aurora" aria-hidden="true"><div class="x-orb o1"></div><div class="x-orb o2"></div><div class="x-orb o3"></div></div>
 <canvas id="xConfetti" class="hide"></canvas>
@@ -5224,121 +5212,7 @@ body.x5-lg-on .sw.on:active::after{
 })();
 /* X4_JS_END */
 
-/* X5_JS_START */
-(function x5LiquidGlassEngine(){
-  try{
-    const root = document.documentElement;
-    document.body.classList.add("x5-lg-on");
 
-    // Create floating optical lens droplet for tactile glass feedback
-    let drop = document.getElementById("x5LensDrop");
-    if(!drop){
-      drop = document.createElement("div");
-      drop.id = "x5LensDrop";
-      document.body.appendChild(drop);
-    }
-
-    // Smooth physics state for 60fps light-mesh & parallax updates
-    let curAng = 132, tgtAng = 132;
-    let curLx = 28, tgtLx = 28;
-    let curLy = 16, tgtLy = 16;
-    let curTx = 0, tgtTx = 0;
-    let curTy = 0, tgtTy = 0;
-    let rafId = 0, dropTimer = 0;
-
-    function tick(){
-      curAng += (tgtAng - curAng) * 0.14;
-      curLx  += (tgtLx  - curLx)  * 0.14;
-      curLy  += (tgtLy  - curLy)  * 0.14;
-      curTx  += (tgtTx  - curTx)  * 0.14;
-      curTy  += (tgtTy  - curTy)  * 0.14;
-
-      root.style.setProperty("--lg-ang", curAng.toFixed(1) + "deg");
-      root.style.setProperty("--lg-lx",  curLx.toFixed(1) + "%");
-      root.style.setProperty("--lg-ly",  curLy.toFixed(1) + "%");
-      root.style.setProperty("--lg-tx",  curTx.toFixed(1) + "px");
-      root.style.setProperty("--lg-ty",  curTy.toFixed(1) + "px");
-
-      const diff = Math.abs(tgtAng - curAng) + Math.abs(tgtLx - curLx) + Math.abs(tgtLy - curLy);
-      if(diff > 0.15) rafId = requestAnimationFrame(tick);
-      else rafId = 0;
-    }
-    function wake(){ if(!rafId) rafId = requestAnimationFrame(tick); }
-
-    // Layer 5: Real Phone Tilt (Gyroscope / DeviceOrientation)
-    function onOrient(e){
-      if(e.gamma == null && e.beta == null) return;
-      const g = Math.max(-45, Math.min(45, Number(e.gamma) || 0));
-      const b = Math.max(-45, Math.min(45, (Number(e.beta) || 35) - 35));
-      tgtLx = 50 + (g / 45) * 42;
-      tgtLy = 30 + (b / 45) * 42;
-      tgtAng = 132 + g * 1.65 + b * 0.65;
-      tgtTx = (g / 45) * 14;
-      tgtTy = (b / 45) * 10;
-      wake();
-    }
-    if(window.DeviceOrientationEvent){
-      window.addEventListener("deviceorientation", onOrient, {passive:true});
-    }
-
-    // Touch / Pointer refraction + lens droplet
-    document.addEventListener("pointerdown", function(e){
-      const w = window.innerWidth || 390, h = window.innerHeight || 844;
-      const nx = (e.clientX / w) * 100;
-      const ny = (e.clientY / h) * 100;
-      tgtLx = Math.max(6, Math.min(94, nx));
-      tgtLy = Math.max(6, Math.min(94, ny));
-      tgtAng = 90 + (nx - 50) * 1.4 + (ny - 50) * 0.5;
-      wake();
-
-      if(drop){
-        drop.style.left = e.clientX + "px";
-        drop.style.top  = e.clientY + "px";
-        drop.classList.add("show");
-        clearTimeout(dropTimer);
-        dropTimer = setTimeout(()=>drop.classList.remove("show"), 260);
-      }
-    }, {passive:true});
-
-    document.addEventListener("pointermove", function(e){
-      if(e.buttons === 0 && e.pointerType === "mouse") return;
-      const w = window.innerWidth || 390, h = window.innerHeight || 844;
-      tgtLx = Math.max(6, Math.min(94, (e.clientX / w) * 100));
-      tgtLy = Math.max(6, Math.min(94, (e.clientY / h) * 100));
-      tgtAng = 95 + (tgtLx - 50) * 1.25;
-      wake();
-    }, {passive:true});
-
-    // Scroll refraction shimmer
-    window.addEventListener("scroll", function(){
-      const sy = window.scrollY || 0;
-      tgtAng = 122 + ((sy * 0.18) % 90);
-      tgtLy = 18 + Math.sin(sy * 0.008) * 18;
-      wake();
-    }, {passive:true});
-
-    // Respect blur slider from iPhone customization sheet
-    const blurRng = document.getElementById("x4BlurRng");
-    if(blurRng){
-      const syncB = () => {
-        const v = Math.max(6, Math.min(36, Number(blurRng.value) || 18));
-        root.style.setProperty("--lg-blur", v + "px");
-      };
-      blurRng.addEventListener("input", syncB);
-      syncB();
-    }
-
-    // Ensure luminous mesh wallpaper is active by default for maximum Liquid Glass depth
-    try{
-      if(!localStorage.getItem("tokzy_x4_wp")){
-        localStorage.setItem("tokzy_x4_wp", "mesh");
-      }
-    }catch(e){}
-  }catch(e){
-    console.error("x5LiquidGlassEngine error:", e);
-  }
-})();
-/* X5_JS_END */
 
 
 
@@ -6170,6 +6044,74 @@ body.x5-lg-on .sw.on:active::after{
 })();
 /* LIQUID_GLASS_JS_END */
 
+
+
+/* X6_JS_START */
+(function x6TrueLiquidGlass(){
+  try{
+    const root = document.documentElement;
+    document.body.classList.add("x6-lg");
+
+    let ang = 135, tAng = 135;
+    let lx = 24, tLx = 24;
+    let ly = 14, tLy = 14;
+    let px = 0, tPx = 0;
+    let py = 0, tPy = 0;
+    let raf = 0;
+
+    function step(){
+      ang += (tAng - ang) * 0.16;
+      lx  += (tLx  - lx)  * 0.16;
+      ly  += (tLy  - ly)  * 0.16;
+      px  += (tPx  - px)  * 0.16;
+      py  += (tPy  - py)  * 0.16;
+      root.style.setProperty("--x6-ang", ang.toFixed(1) + "deg");
+      root.style.setProperty("--x6-lx",  lx.toFixed(1)  + "%");
+      root.style.setProperty("--x6-ly",  ly.toFixed(1)  + "%");
+      root.style.setProperty("--x6-px",  px.toFixed(1)  + "px");
+      root.style.setProperty("--x6-py",  py.toFixed(1)  + "px");
+      if(Math.abs(tAng-ang)+Math.abs(tLx-lx)+Math.abs(tLy-ly) > 0.15){
+        raf = requestAnimationFrame(step);
+      } else raf = 0;
+    }
+    function wake(){ if(!raf) raf = requestAnimationFrame(step); }
+
+    if(window.DeviceOrientationEvent){
+      window.addEventListener("deviceorientation", function(e){
+        if(e.gamma == null && e.beta == null) return;
+        const g = Math.max(-45, Math.min(45, Number(e.gamma) || 0));
+        const b = Math.max(-45, Math.min(45, (Number(e.beta) || 35) - 35));
+        tLx = 50 + (g / 45) * 44;
+        tLy = 32 + (b / 45) * 44;
+        tAng = 135 + g * 1.9 + b * 0.7;
+        tPx = (g / 45) * 18;
+        tPy = (b / 45) * 14;
+        wake();
+      }, {passive:true});
+    }
+
+    document.addEventListener("pointermove", function(e){
+      const w = window.innerWidth || 390, h = window.innerHeight || 844;
+      tLx = Math.max(5, Math.min(95, (e.clientX / w) * 100));
+      tLy = Math.max(5, Math.min(95, (e.clientY / h) * 100));
+      tAng = 100 + (tLx - 50) * 1.6;
+      tPx = ((e.clientX / w) - 0.5) * 20;
+      tPy = ((e.clientY / h) - 0.5) * 16;
+      wake();
+    }, {passive:true});
+
+    window.addEventListener("scroll", function(){
+      const sy = window.scrollY || 0;
+      tAng = 120 + ((sy * 0.25) % 120);
+      tLy = 16 + Math.sin(sy * 0.01) * 22;
+      tPy = Math.sin(sy * 0.008) * 12;
+      wake();
+    }, {passive:true});
+  }catch(e){
+    console.error("x6TrueLiquidGlass error:", e);
+  }
+})();
+/* X6_JS_END */
 
 </script>
 </body>
