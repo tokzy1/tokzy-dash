@@ -1391,6 +1391,26 @@ html,body{
 </nav>
 
 <script>
+
+/* DBG_ERR_START */
+(function(){
+  function showErr(msg){
+    var el = document.querySelector(".load-t") || document.body;
+    var box = document.getElementById("dbgErrBox");
+    if(!box){
+      box = document.createElement("div");
+      box.id = "dbgErrBox";
+      box.style.cssText = "position:fixed;left:12px;right:12px;top:76px;z-index:99999;background:rgba(120,10,20,.92);color:#fff;padding:10px 12px;border-radius:12px;font:12px/1.35 monospace;word-break:break-word;border:1px solid #ff6b6b";
+      document.body.appendChild(box);
+    }
+    box.textContent = "ERR: " + msg;
+  }
+  window.addEventListener("error", function(e){ showErr((e.message||e) + " (line " + (e.lineno||"?") + ")"); });
+  window.addEventListener("unhandledrejection", function(e){ showErr("Promise: " + (e.reason && e.reason.message || e.reason || "err")); });
+})();
+/* DBG_ERR_END */
+
+
 (function(){
   const tg = window.Telegram && window.Telegram.WebApp;
   if(tg){try{tg.ready();tg.expand();}catch(e){}}
